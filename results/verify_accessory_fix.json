@@ -1,0 +1,460 @@
+{
+  "script": "~/workspace/UniRig/fix_accessory_skin.py",
+  "note": "v2 runs (neck bone included in the search; braids found only after the neck fix).",
+  "characters": {
+    "nhanvat1": {
+      "input": "/home/hatch/workspace/UniRig/results/nhanvat1_rigged.glb",
+      "output": "/tmp/nhanvat1_rigged_accfix2.glb",
+      "bone_count": 30,
+      "mapping": {
+        "root": "bone_0",
+        "hips": "bone_1",
+        "spine": [
+          "bone_1",
+          "bone_2",
+          "bone_3",
+          "bone_4"
+        ],
+        "chest": "bone_4",
+        "head": "bone_21",
+        "neck": null,
+        "legs": {
+          "R": [
+            "bone_22",
+            "bone_23",
+            "bone_24",
+            "bone_25"
+          ],
+          "L": [
+            "bone_26",
+            "bone_27",
+            "bone_28",
+            "bone_29"
+          ]
+        },
+        "arms": {
+          "R": [
+            "bone_5",
+            "bone_6",
+            "bone_7",
+            "bone_8"
+          ],
+          "L": [
+            "bone_13",
+            "bone_14",
+            "bone_15",
+            "bone_16"
+          ]
+        }
+      },
+      "height_m": 1.0,
+      "accessory_fix": {
+        "shoulder_z": 0.4863,
+        "knee_z": 0.123,
+        "head_accessory_reassigned": 345,
+        "tail_reassigned": 0,
+        "braid_reassigned": 0,
+        "head_accessory_verts": [
+          29,
+          30,
+          52,
+          67,
+          210
+        ],
+        "tail_verts": [],
+        "braid_verts": []
+      },
+      "deformation_test": {
+        "head_accessory_follow_head": {
+          "verts_tested": 345,
+          "verts_moved_over_5mm": 308,
+          "mean_displacement_m": 0.0161,
+          "max_displacement_m": 0.0525
+        },
+        "tail_follow_hips": null,
+        "braid_follow_head": null
+      },
+      "output_glb": "/home/hatch/workspace/UniRig/results/fixed/nhanvat1_accfix.glb",
+      "output_size_bytes": 2791384,
+      "output_md5": "12fe0f1d0c96d55d07ad471c027879b7"
+    },
+    "nhanvat2": {
+      "input": "/home/hatch/workspace/nhanvat23/nhanvat2_Rigged.glb",
+      "output": "/tmp/nhanvat2_accfix2.glb",
+      "bone_count": 21,
+      "mapping": {
+        "root": "Hips",
+        "hips": "Hips",
+        "spine": [
+          "Hips",
+          "Spine",
+          "Spine1"
+        ],
+        "chest": "Spine1",
+        "head": "Head",
+        "neck": "Neck",
+        "legs": {
+          "L": [
+            "LeftUpLeg",
+            "LeftLeg",
+            "LeftFoot",
+            "LeftToeBase"
+          ],
+          "R": [
+            "RightUpLeg",
+            "RightLeg",
+            "RightFoot",
+            "RightToeBase"
+          ]
+        },
+        "arms": {
+          "L": [
+            "LeftShoulder",
+            "LeftArm",
+            "LeftForeArm",
+            "LeftHand"
+          ],
+          "R": [
+            "RightShoulder",
+            "RightArm",
+            "RightForeArm",
+            "RightHand"
+          ]
+        }
+      },
+      "height_m": 1.0,
+      "accessory_fix": {
+        "shoulder_z": 0.7,
+        "knee_z": 0.27,
+        "head_accessory_reassigned": 0,
+        "tail_reassigned": 0,
+        "braid_reassigned": 26,
+        "head_accessory_verts": [],
+        "tail_verts": [],
+        "braid_verts": [
+          37335,
+          37357,
+          37382,
+          37383,
+          37403
+        ]
+      },
+      "deformation_test": {
+        "head_accessory_follow_head": null,
+        "tail_follow_hips": null,
+        "braid_follow_head": {
+          "verts_tested": 26,
+          "verts_moved_over_5mm": 26,
+          "mean_displacement_m": 0.0616,
+          "max_displacement_m": 0.0659
+        }
+      },
+      "output_glb": "/home/hatch/workspace/UniRig/results/fixed/nhanvat2_accfix.glb",
+      "output_size_bytes": 3198668,
+      "output_md5": "244d6cd7e9833fae1b64e6c2670f84c1"
+    },
+    "nhanvat3": {
+      "input": "/home/hatch/workspace/nhanvat23/nhanvat3_Rigged.glb",
+      "output": "/tmp/nhanvat3_Rigged_accfix2.glb",
+      "bone_count": 21,
+      "mapping": {
+        "root": "Hips",
+        "hips": "Hips",
+        "spine": [
+          "Hips",
+          "Spine",
+          "Spine1"
+        ],
+        "chest": "Spine1",
+        "head": "Head",
+        "neck": "Neck",
+        "legs": {
+          "R": [
+            "LeftUpLeg",
+            "LeftLeg",
+            "LeftFoot",
+            "LeftToeBase"
+          ],
+          "L": [
+            "RightUpLeg",
+            "RightLeg",
+            "RightFoot",
+            "RightToeBase"
+          ]
+        },
+        "arms": {
+          "R": [
+            "LeftShoulder",
+            "LeftArm",
+            "LeftForeArm",
+            "LeftHand"
+          ],
+          "L": [
+            "RightShoulder",
+            "RightArm",
+            "RightForeArm",
+            "RightHand"
+          ]
+        }
+      },
+      "height_m": 1.0,
+      "accessory_fix": {
+        "shoulder_z": 0.7,
+        "knee_z": 0.27,
+        "head_accessory_reassigned": 0,
+        "tail_reassigned": 0,
+        "braid_reassigned": 54,
+        "head_accessory_verts": [],
+        "tail_verts": [],
+        "braid_verts": [
+          19930,
+          19931,
+          19932,
+          20270,
+          20290
+        ]
+      },
+      "deformation_test": {
+        "head_accessory_follow_head": null,
+        "tail_follow_hips": null,
+        "braid_follow_head": {
+          "verts_tested": 54,
+          "verts_moved_over_5mm": 54,
+          "mean_displacement_m": 0.0484,
+          "max_displacement_m": 0.0525
+        }
+      },
+      "output_glb": "/home/hatch/workspace/UniRig/results/fixed/nhanvat3_accfix.glb",
+      "output_size_bytes": 3259808,
+      "output_md5": "e40f74d6b3cf799c9b59df2e190ba260"
+    }
+  },
+  "combined_files": {
+    "nhanvat1": {
+      "input": "/tmp/nhanvat1_rigged_robefix2.glb",
+      "output": "/tmp/nhanvat1_combined.glb",
+      "bone_count": 30,
+      "mapping": {
+        "root": "bone_0",
+        "hips": "bone_1",
+        "spine": [
+          "bone_1",
+          "bone_2",
+          "bone_3",
+          "bone_4"
+        ],
+        "chest": "bone_4",
+        "head": "bone_21",
+        "neck": null,
+        "legs": {
+          "R": [
+            "bone_22",
+            "bone_23",
+            "bone_24",
+            "bone_25"
+          ],
+          "L": [
+            "bone_26",
+            "bone_27",
+            "bone_28",
+            "bone_29"
+          ]
+        },
+        "arms": {
+          "R": [
+            "bone_5",
+            "bone_6",
+            "bone_7",
+            "bone_8"
+          ],
+          "L": [
+            "bone_13",
+            "bone_14",
+            "bone_15",
+            "bone_16"
+          ]
+        }
+      },
+      "height_m": 1.0,
+      "accessory_fix": {
+        "shoulder_z": 0.4863,
+        "knee_z": 0.123,
+        "head_accessory_reassigned": 345,
+        "tail_reassigned": 0,
+        "braid_reassigned": 0,
+        "head_accessory_verts": [
+          29,
+          30,
+          52,
+          67,
+          210
+        ],
+        "tail_verts": [],
+        "braid_verts": []
+      },
+      "deformation_test": {
+        "head_accessory_follow_head": {
+          "verts_tested": 345,
+          "verts_moved_over_5mm": 308,
+          "mean_displacement_m": 0.0161,
+          "max_displacement_m": 0.0525
+        },
+        "tail_follow_hips": null,
+        "braid_follow_head": null
+      },
+      "output_glb": "/home/hatch/workspace/UniRig/results/fixed/nhanvat1_combined.glb",
+      "output_size_bytes": 2791796,
+      "output_md5": "57cb6f623523d7ca699c1272ec3c3884"
+    },
+    "nhanvat2": {
+      "input": "/tmp/nhanvat2_Rigged_robefix2.glb",
+      "output": "/tmp/nhanvat2_combined.glb",
+      "bone_count": 21,
+      "mapping": {
+        "root": "Hips",
+        "hips": "Hips",
+        "spine": [
+          "Hips",
+          "Spine",
+          "Spine1"
+        ],
+        "chest": "Spine1",
+        "head": "Head",
+        "neck": "Neck",
+        "legs": {
+          "L": [
+            "LeftUpLeg",
+            "LeftLeg",
+            "LeftFoot",
+            "LeftToeBase"
+          ],
+          "R": [
+            "RightUpLeg",
+            "RightLeg",
+            "RightFoot",
+            "RightToeBase"
+          ]
+        },
+        "arms": {
+          "L": [
+            "LeftShoulder",
+            "LeftArm",
+            "LeftForeArm",
+            "LeftHand"
+          ],
+          "R": [
+            "RightShoulder",
+            "RightArm",
+            "RightForeArm",
+            "RightHand"
+          ]
+        }
+      },
+      "height_m": 1.0,
+      "accessory_fix": {
+        "shoulder_z": 0.7,
+        "knee_z": 0.27,
+        "head_accessory_reassigned": 0,
+        "tail_reassigned": 0,
+        "braid_reassigned": 26,
+        "head_accessory_verts": [],
+        "tail_verts": [],
+        "braid_verts": [
+          37337,
+          37359,
+          37384,
+          37385,
+          37405
+        ]
+      },
+      "deformation_test": {
+        "head_accessory_follow_head": null,
+        "tail_follow_hips": null,
+        "braid_follow_head": {
+          "verts_tested": 26,
+          "verts_moved_over_5mm": 26,
+          "mean_displacement_m": 0.0616,
+          "max_displacement_m": 0.0659
+        }
+      },
+      "output_glb": "/home/hatch/workspace/UniRig/results/fixed/nhanvat2_combined.glb",
+      "output_size_bytes": 3198640,
+      "output_md5": "c1179f67c013a2ed46885239bd342fe8"
+    },
+    "nhanvat3": {
+      "input": "/tmp/nhanvat3_Rigged_robefix2.glb",
+      "output": "/tmp/nhanvat3_combined.glb",
+      "bone_count": 21,
+      "mapping": {
+        "root": "Hips",
+        "hips": "Hips",
+        "spine": [
+          "Hips",
+          "Spine",
+          "Spine1"
+        ],
+        "chest": "Spine1",
+        "head": "Head",
+        "neck": "Neck",
+        "legs": {
+          "R": [
+            "LeftUpLeg",
+            "LeftLeg",
+            "LeftFoot",
+            "LeftToeBase"
+          ],
+          "L": [
+            "RightUpLeg",
+            "RightLeg",
+            "RightFoot",
+            "RightToeBase"
+          ]
+        },
+        "arms": {
+          "R": [
+            "LeftShoulder",
+            "LeftArm",
+            "LeftForeArm",
+            "LeftHand"
+          ],
+          "L": [
+            "RightShoulder",
+            "RightArm",
+            "RightForeArm",
+            "RightHand"
+          ]
+        }
+      },
+      "height_m": 1.0,
+      "accessory_fix": {
+        "shoulder_z": 0.7,
+        "knee_z": 0.27,
+        "head_accessory_reassigned": 0,
+        "tail_reassigned": 0,
+        "braid_reassigned": 54,
+        "head_accessory_verts": [],
+        "tail_verts": [],
+        "braid_verts": [
+          19931,
+          19932,
+          19933,
+          20271,
+          20291
+        ]
+      },
+      "deformation_test": {
+        "head_accessory_follow_head": null,
+        "tail_follow_hips": null,
+        "braid_follow_head": {
+          "verts_tested": 54,
+          "verts_moved_over_5mm": 54,
+          "mean_displacement_m": 0.0484,
+          "max_displacement_m": 0.0525
+        }
+      },
+      "output_glb": "/home/hatch/workspace/UniRig/results/fixed/nhanvat3_combined.glb",
+      "output_size_bytes": 3259952,
+      "output_md5": "974f96a88c8c0dd5f0d9784bca5e51a3"
+    }
+  }
+}

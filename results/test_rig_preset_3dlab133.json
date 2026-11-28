@@ -1,0 +1,923 @@
+{
+  "file": "/home/hatch/workspace/UniRig/skeletons/chibi_3dlab133_rigged.glb",
+  "mesh": "tripo_node_3b2897b3-61d2-409d-9b02-f1a416d5c124",
+  "armature": "chibi_3dlab133",
+  "bone_count": 133,
+  "vert_count": 35153,
+  "score_total": 69,
+  "score_max": 100,
+  "verdict": "FAIL",
+  "pass_threshold": 70,
+  "critical_failures": [],
+  "sections": {
+    "bone_structure": {
+      "score": 15,
+      "max": 15,
+      "bone_count": 133,
+      "roots": [
+        "Root"
+      ],
+      "issues": []
+    },
+    "skin_weights": {
+      "score": 15,
+      "max": 20,
+      "vert_count": 35153,
+      "unweighted_verts": 0,
+      "bad_weight_sum_verts": 0,
+      "max_weight_sum_deviation": 0.0,
+      "verts_over_4_influences": 0,
+      "unused_bones": [
+        "HeadTop",
+        "Jaw",
+        "LeftAnkle",
+        "LeftBigToe1",
+        "LeftBigToe2",
+        "LeftBigToeTip",
+        "LeftCalcaneus",
+        "LeftCollarbone",
+        "LeftEar",
+        "LeftEye",
+        "LeftEyebrow",
+        "LeftForearmTwist01",
+        "LeftForearmTwist02",
+        "LeftIndex3",
+        "LeftIndexTip",
+        "LeftIndexToe1",
+        "LeftIndexToe2",
+        "LeftIndexToeTip",
+        "LeftMidFoot",
+        "LeftMiddle1",
+        "LeftMiddle2",
+        "LeftMiddle3",
+        "LeftMiddleTip",
+        "LeftMiddleToe1",
+        "LeftMiddleToe2",
+        "LeftMiddleToeTip",
+        "LeftPinky1",
+        "LeftPinky2",
+        "LeftPinky3",
+        "LeftPinkyTip",
+        "LeftPinkyToe1",
+        "LeftPinkyToe2",
+        "LeftPinkyToeTip",
+        "LeftRing1",
+        "LeftRing2",
+        "LeftRing3",
+        "LeftRingTip",
+        "LeftRingToe1",
+        "LeftRingToe2",
+        "LeftRingToeTip",
+        "LeftShinTwist",
+        "LeftTalus",
+        "LeftThighTwist",
+        "LeftThumb3",
+        "LeftThumbTip",
+        "LeftUpperArmTwist01",
+        "LeftUpperArmTwist02",
+        "LeftWrist",
+        "Neck01",
+        "Neck02",
+        "Neck03",
+        "Nose",
+        "RightAnkle",
+        "RightBigToe1",
+        "RightBigToe2",
+        "RightBigToeTip",
+        "RightCalcaneus",
+        "RightCollarbone",
+        "RightEar",
+        "RightEye",
+        "RightEyebrow",
+        "RightForearmTwist01",
+        "RightForearmTwist02",
+        "RightIndex3",
+        "RightIndexTip",
+        "RightIndexToe1",
+        "RightIndexToe2",
+        "RightIndexToeTip",
+        "RightMidFoot",
+        "RightMiddle1",
+        "RightMiddle2",
+        "RightMiddle3",
+        "RightMiddleTip",
+        "RightMiddleToe1",
+        "RightMiddleToe2",
+        "RightMiddleToeTip",
+        "RightPinky1",
+        "RightPinky2",
+        "RightPinky3",
+        "RightPinkyTip",
+        "RightPinkyToe1",
+        "RightPinkyToe2",
+        "RightPinkyToeTip",
+        "RightRing1",
+        "RightRing2",
+        "RightRing3",
+        "RightRingTip",
+        "RightRingToe1",
+        "RightRingToe2",
+        "RightRingToeTip",
+        "RightShinTwist",
+        "RightTalus",
+        "RightThighTwist",
+        "RightThumb3",
+        "RightThumbTip",
+        "RightUpperArmTwist01",
+        "RightUpperArmTwist02",
+        "RightWrist",
+        "Spine03",
+        "Tail1",
+        "Tail2",
+        "Tail3",
+        "UpperChest"
+      ],
+      "bones_dominating_most": [],
+      "issues": [
+        {
+          "code": "unused_bones",
+          "detail": "103 bones drive no verts: ['HeadTop', 'Jaw', 'LeftAnkle', 'LeftBigToe1', 'LeftBigToe2', 'LeftBigToeTip', 'LeftCalcaneus', 'LeftCollarbone', 'LeftEar', 'LeftEye', 'LeftEyebrow', 'LeftForearmTwist01']",
+          "fix": "Give these bones some weight, or remove them if they are truly decorative."
+        }
+      ]
+    },
+    "joint_in_mesh": {
+      "score": 18,
+      "max": 20,
+      "radius_strict_m": 0.05,
+      "radius_lenient_m": 0.15,
+      "joints_outside_mesh": [],
+      "joints_inside_wide_part": [
+        "Root",
+        "Spine03",
+        "Chest",
+        "UpperChest",
+        "Neck01",
+        "Neck02",
+        "Neck03",
+        "LeftUpperArmTwist02",
+        "LeftForearm",
+        "LeftForearmTwist01",
+        "LeftForearmTwist02",
+        "LeftThumb1",
+        "LeftThumb2",
+        "LeftThumb3",
+        "LeftThumbTip",
+        "LeftIndex1",
+        "LeftIndex2",
+        "LeftIndex3",
+        "LeftIndexTip",
+        "LeftMiddle1",
+        "LeftMiddle2",
+        "LeftMiddle3",
+        "LeftMiddleTip",
+        "LeftRing1",
+        "LeftRing2",
+        "LeftRing3",
+        "LeftRingTip",
+        "LeftPinky2",
+        "LeftPinky3",
+        "LeftPinkyTip",
+        "RightUpperArmTwist02",
+        "RightForearm",
+        "RightThumb1",
+        "RightThumb2",
+        "RightThumb3",
+        "RightThumbTip",
+        "RightIndex1",
+        "RightIndex2",
+        "RightIndex3",
+        "RightIndexTip",
+        "RightMiddle1",
+        "RightMiddle2",
+        "RightMiddle3",
+        "RightMiddleTip",
+        "RightRing1",
+        "RightRing2",
+        "RightRing3",
+        "RightRingTip",
+        "RightPinky2",
+        "RightPinky3",
+        "RightPinkyTip",
+        "LeftBall",
+        "LeftBigToe1",
+        "LeftBigToe2",
+        "LeftBigToeTip",
+        "LeftIndexToe1",
+        "LeftIndexToe2",
+        "LeftIndexToeTip",
+        "LeftMiddleToe1",
+        "LeftMiddleToe2",
+        "LeftMiddleToeTip",
+        "LeftRingToe1",
+        "LeftRingToe2",
+        "LeftRingToeTip",
+        "LeftPinkyToe1",
+        "LeftPinkyToe2",
+        "LeftPinkyToeTip",
+        "RightBall",
+        "RightBigToe1",
+        "RightBigToe2",
+        "RightBigToeTip",
+        "RightIndexToe1",
+        "RightIndexToe2",
+        "RightIndexToeTip",
+        "RightMiddleToe1",
+        "RightMiddleToe2",
+        "RightMiddleToeTip",
+        "RightRingToe1",
+        "RightRingToe2",
+        "RightRingToeTip",
+        "RightPinkyToe1",
+        "RightPinkyToe2",
+        "RightPinkyToeTip",
+        "Tail1"
+      ],
+      "joints_weakly_surrounded": [
+        {
+          "bone": "Spine02",
+          "verts": 7
+        },
+        {
+          "bone": "RightPinky1",
+          "verts": 8
+        }
+      ],
+      "verts_within_radius_per_joint": {
+        "Root": {
+          "within_0.05m": 0,
+          "within_0.15m": 1508
+        },
+        "Pelvis": {
+          "within_0.05m": 82,
+          "within_0.15m": 4180
+        },
+        "Spine01": {
+          "within_0.05m": 173,
+          "within_0.15m": 3491
+        },
+        "Spine02": {
+          "within_0.05m": 7,
+          "within_0.15m": 2811
+        },
+        "Spine03": {
+          "within_0.05m": 0,
+          "within_0.15m": 2523
+        },
+        "Chest": {
+          "within_0.05m": 0,
+          "within_0.15m": 2703
+        },
+        "UpperChest": {
+          "within_0.05m": 0,
+          "within_0.15m": 3107
+        },
+        "Neck01": {
+          "within_0.05m": 0,
+          "within_0.15m": 3374
+        },
+        "Neck02": {
+          "within_0.05m": 0,
+          "within_0.15m": 3570
+        },
+        "Neck03": {
+          "within_0.05m": 0,
+          "within_0.15m": 3676
+        },
+        "Head": {
+          "within_0.05m": 218,
+          "within_0.15m": 3828
+        },
+        "HeadTop": {
+          "within_0.05m": 53,
+          "within_0.15m": 2168
+        },
+        "Jaw": {
+          "within_0.05m": 447,
+          "within_0.15m": 3860
+        },
+        "LeftEye": {
+          "within_0.05m": 458,
+          "within_0.15m": 3762
+        },
+        "RightEye": {
+          "within_0.05m": 412,
+          "within_0.15m": 3760
+        },
+        "LeftEyebrow": {
+          "within_0.05m": 331,
+          "within_0.15m": 3481
+        },
+        "RightEyebrow": {
+          "within_0.05m": 333,
+          "within_0.15m": 3471
+        },
+        "LeftEar": {
+          "within_0.05m": 32,
+          "within_0.15m": 2603
+        },
+        "RightEar": {
+          "within_0.05m": 30,
+          "within_0.15m": 2504
+        },
+        "Nose": {
+          "within_0.05m": 333,
+          "within_0.15m": 4021
+        },
+        "LeftCollarbone": {
+          "within_0.05m": 31,
+          "within_0.15m": 3055
+        },
+        "LeftShoulder": {
+          "within_0.05m": 117,
+          "within_0.15m": 2010
+        },
+        "LeftUpperArm": {
+          "within_0.05m": 82,
+          "within_0.15m": 1641
+        },
+        "LeftUpperArmTwist01": {
+          "within_0.05m": 40,
+          "within_0.15m": 1970
+        },
+        "LeftUpperArmTwist02": {
+          "within_0.05m": 0,
+          "within_0.15m": 2246
+        },
+        "LeftForearm": {
+          "within_0.05m": 0,
+          "within_0.15m": 2653
+        },
+        "LeftForearmTwist01": {
+          "within_0.05m": 0,
+          "within_0.15m": 3338
+        },
+        "LeftForearmTwist02": {
+          "within_0.05m": 0,
+          "within_0.15m": 3259
+        },
+        "LeftWrist": {
+          "within_0.05m": 34,
+          "within_0.15m": 3165
+        },
+        "LeftHand": {
+          "within_0.05m": 70,
+          "within_0.15m": 3124
+        },
+        "LeftThumb1": {
+          "within_0.05m": 0,
+          "within_0.15m": 1473
+        },
+        "LeftThumb2": {
+          "within_0.05m": 0,
+          "within_0.15m": 1217
+        },
+        "LeftThumb3": {
+          "within_0.05m": 0,
+          "within_0.15m": 881
+        },
+        "LeftThumbTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 667
+        },
+        "LeftIndex1": {
+          "within_0.05m": 0,
+          "within_0.15m": 1830
+        },
+        "LeftIndex2": {
+          "within_0.05m": 0,
+          "within_0.15m": 1543
+        },
+        "LeftIndex3": {
+          "within_0.05m": 0,
+          "within_0.15m": 1131
+        },
+        "LeftIndexTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 797
+        },
+        "LeftMiddle1": {
+          "within_0.05m": 0,
+          "within_0.15m": 2239
+        },
+        "LeftMiddle2": {
+          "within_0.05m": 0,
+          "within_0.15m": 1868
+        },
+        "LeftMiddle3": {
+          "within_0.05m": 0,
+          "within_0.15m": 1670
+        },
+        "LeftMiddleTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 1309
+        },
+        "LeftRing1": {
+          "within_0.05m": 0,
+          "within_0.15m": 2623
+        },
+        "LeftRing2": {
+          "within_0.05m": 0,
+          "within_0.15m": 2270
+        },
+        "LeftRing3": {
+          "within_0.05m": 0,
+          "within_0.15m": 1986
+        },
+        "LeftRingTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 1683
+        },
+        "LeftPinky1": {
+          "within_0.05m": 38,
+          "within_0.15m": 2960
+        },
+        "LeftPinky2": {
+          "within_0.05m": 0,
+          "within_0.15m": 2687
+        },
+        "LeftPinky3": {
+          "within_0.05m": 0,
+          "within_0.15m": 2266
+        },
+        "LeftPinkyTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 1964
+        },
+        "RightCollarbone": {
+          "within_0.05m": 32,
+          "within_0.15m": 2839
+        },
+        "RightShoulder": {
+          "within_0.05m": 131,
+          "within_0.15m": 1650
+        },
+        "RightUpperArm": {
+          "within_0.05m": 89,
+          "within_0.15m": 1283
+        },
+        "RightUpperArmTwist01": {
+          "within_0.05m": 41,
+          "within_0.15m": 1406
+        },
+        "RightUpperArmTwist02": {
+          "within_0.05m": 0,
+          "within_0.15m": 1669
+        },
+        "RightForearm": {
+          "within_0.05m": 0,
+          "within_0.15m": 2052
+        },
+        "RightForearmTwist01": {
+          "within_0.05m": 17,
+          "within_0.15m": 3003
+        },
+        "RightForearmTwist02": {
+          "within_0.05m": 16,
+          "within_0.15m": 3064
+        },
+        "RightWrist": {
+          "within_0.05m": 49,
+          "within_0.15m": 3051
+        },
+        "RightHand": {
+          "within_0.05m": 86,
+          "within_0.15m": 3015
+        },
+        "RightThumb1": {
+          "within_0.05m": 0,
+          "within_0.15m": 1453
+        },
+        "RightThumb2": {
+          "within_0.05m": 0,
+          "within_0.15m": 1154
+        },
+        "RightThumb3": {
+          "within_0.05m": 0,
+          "within_0.15m": 850
+        },
+        "RightThumbTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 647
+        },
+        "RightIndex1": {
+          "within_0.05m": 0,
+          "within_0.15m": 1775
+        },
+        "RightIndex2": {
+          "within_0.05m": 0,
+          "within_0.15m": 1448
+        },
+        "RightIndex3": {
+          "within_0.05m": 0,
+          "within_0.15m": 1047
+        },
+        "RightIndexTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 758
+        },
+        "RightMiddle1": {
+          "within_0.05m": 0,
+          "within_0.15m": 2171
+        },
+        "RightMiddle2": {
+          "within_0.05m": 0,
+          "within_0.15m": 1766
+        },
+        "RightMiddle3": {
+          "within_0.05m": 0,
+          "within_0.15m": 1518
+        },
+        "RightMiddleTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 1236
+        },
+        "RightRing1": {
+          "within_0.05m": 0,
+          "within_0.15m": 2513
+        },
+        "RightRing2": {
+          "within_0.05m": 0,
+          "within_0.15m": 2122
+        },
+        "RightRing3": {
+          "within_0.05m": 0,
+          "within_0.15m": 1853
+        },
+        "RightRingTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 1586
+        },
+        "RightPinky1": {
+          "within_0.05m": 8,
+          "within_0.15m": 2797
+        },
+        "RightPinky2": {
+          "within_0.05m": 0,
+          "within_0.15m": 2578
+        },
+        "RightPinky3": {
+          "within_0.05m": 0,
+          "within_0.15m": 2152
+        },
+        "RightPinkyTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 1831
+        },
+        "LeftThigh": {
+          "within_0.05m": 385,
+          "within_0.15m": 5206
+        },
+        "LeftThighTwist": {
+          "within_0.05m": 334,
+          "within_0.15m": 4541
+        },
+        "LeftShin": {
+          "within_0.05m": 340,
+          "within_0.15m": 2680
+        },
+        "LeftShinTwist": {
+          "within_0.05m": 158,
+          "within_0.15m": 3240
+        },
+        "LeftAnkle": {
+          "within_0.05m": 156,
+          "within_0.15m": 2398
+        },
+        "LeftFoot": {
+          "within_0.05m": 105,
+          "within_0.15m": 2015
+        },
+        "LeftTalus": {
+          "within_0.05m": 135,
+          "within_0.15m": 2271
+        },
+        "LeftMidFoot": {
+          "within_0.05m": 30,
+          "within_0.15m": 1819
+        },
+        "LeftBall": {
+          "within_0.05m": 0,
+          "within_0.15m": 1179
+        },
+        "LeftBigToe1": {
+          "within_0.05m": 0,
+          "within_0.15m": 730
+        },
+        "LeftBigToe2": {
+          "within_0.05m": 0,
+          "within_0.15m": 328
+        },
+        "LeftBigToeTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 238
+        },
+        "LeftIndexToe1": {
+          "within_0.05m": 0,
+          "within_0.15m": 745
+        },
+        "LeftIndexToe2": {
+          "within_0.05m": 0,
+          "within_0.15m": 338
+        },
+        "LeftIndexToeTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 239
+        },
+        "LeftMiddleToe1": {
+          "within_0.05m": 0,
+          "within_0.15m": 741
+        },
+        "LeftMiddleToe2": {
+          "within_0.05m": 0,
+          "within_0.15m": 326
+        },
+        "LeftMiddleToeTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 236
+        },
+        "LeftRingToe1": {
+          "within_0.05m": 0,
+          "within_0.15m": 698
+        },
+        "LeftRingToe2": {
+          "within_0.05m": 0,
+          "within_0.15m": 308
+        },
+        "LeftRingToeTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 228
+        },
+        "LeftPinkyToe1": {
+          "within_0.05m": 0,
+          "within_0.15m": 642
+        },
+        "LeftPinkyToe2": {
+          "within_0.05m": 0,
+          "within_0.15m": 302
+        },
+        "LeftPinkyToeTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 211
+        },
+        "LeftCalcaneus": {
+          "within_0.05m": 195,
+          "within_0.15m": 2175
+        },
+        "RightThigh": {
+          "within_0.05m": 313,
+          "within_0.15m": 4921
+        },
+        "RightThighTwist": {
+          "within_0.05m": 300,
+          "within_0.15m": 4285
+        },
+        "RightShin": {
+          "within_0.05m": 364,
+          "within_0.15m": 2595
+        },
+        "RightShinTwist": {
+          "within_0.05m": 193,
+          "within_0.15m": 3282
+        },
+        "RightAnkle": {
+          "within_0.05m": 165,
+          "within_0.15m": 2401
+        },
+        "RightFoot": {
+          "within_0.05m": 102,
+          "within_0.15m": 2013
+        },
+        "RightTalus": {
+          "within_0.05m": 143,
+          "within_0.15m": 2283
+        },
+        "RightMidFoot": {
+          "within_0.05m": 36,
+          "within_0.15m": 1833
+        },
+        "RightBall": {
+          "within_0.05m": 0,
+          "within_0.15m": 1187
+        },
+        "RightBigToe1": {
+          "within_0.05m": 0,
+          "within_0.15m": 735
+        },
+        "RightBigToe2": {
+          "within_0.05m": 0,
+          "within_0.15m": 302
+        },
+        "RightBigToeTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 229
+        },
+        "RightIndexToe1": {
+          "within_0.05m": 0,
+          "within_0.15m": 734
+        },
+        "RightIndexToe2": {
+          "within_0.05m": 0,
+          "within_0.15m": 318
+        },
+        "RightIndexToeTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 226
+        },
+        "RightMiddleToe1": {
+          "within_0.05m": 0,
+          "within_0.15m": 718
+        },
+        "RightMiddleToe2": {
+          "within_0.05m": 0,
+          "within_0.15m": 299
+        },
+        "RightMiddleToeTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 221
+        },
+        "RightRingToe1": {
+          "within_0.05m": 0,
+          "within_0.15m": 669
+        },
+        "RightRingToe2": {
+          "within_0.05m": 0,
+          "within_0.15m": 282
+        },
+        "RightRingToeTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 215
+        },
+        "RightPinkyToe1": {
+          "within_0.05m": 0,
+          "within_0.15m": 621
+        },
+        "RightPinkyToe2": {
+          "within_0.05m": 0,
+          "within_0.15m": 273
+        },
+        "RightPinkyToeTip": {
+          "within_0.05m": 0,
+          "within_0.15m": 196
+        },
+        "RightCalcaneus": {
+          "within_0.05m": 186,
+          "within_0.15m": 2171
+        },
+        "Tail1": {
+          "within_0.05m": 0,
+          "within_0.15m": 4748
+        },
+        "Tail2": {
+          "within_0.05m": 280,
+          "within_0.15m": 3687
+        },
+        "Tail3": {
+          "within_0.05m": 20,
+          "within_0.15m": 1730
+        }
+      },
+      "issues": [
+        {
+          "code": "joint_inside_wide_part",
+          "detail": "84 joints have no verts within 0.05 m but are within 0.15 m (inside a wide body part, shell is far): ['Root', 'Spine03', 'Chest', 'UpperChest', 'Neck01', 'Neck02', 'Neck03', 'LeftUpperArmTwist02', 'LeftForearm', 'LeftForearmTwist01', 'LeftForearmTwist02', 'LeftThumb1']",
+          "fix": "Expected for central bones in a hollow-shell mesh; no action unless the joint is also anatomically misplaced."
+        },
+        {
+          "code": "joint_weakly_surrounded",
+          "detail": "joint Spine02 has only 7 verts within 0.05 m",
+          "fix": "Check that Spine02 sits inside solid mesh, not in a hollow gap."
+        },
+        {
+          "code": "joint_weakly_surrounded",
+          "detail": "joint RightPinky1 has only 8 verts within 0.05 m",
+          "fix": "Check that RightPinky1 sits inside solid mesh, not in a hollow gap."
+        }
+      ]
+    },
+    "ground_symmetry_range": {
+      "score": 11,
+      "max": 15,
+      "min_z_m": -0.0,
+      "max_z_m": 1.0,
+      "height_m": 1.0,
+      "ground_points": 5,
+      "symmetry_points": 5,
+      "range_points": 1,
+      "asymmetric_pairs": [],
+      "missing_main_joints": [
+        "arm_R",
+        "arm_L",
+        "forearm_R",
+        "forearm_L"
+      ],
+      "issues": [
+        {
+          "code": "main_joints_missing",
+          "detail": "['arm_R', 'arm_L', 'forearm_R', 'forearm_L']",
+          "fix": "Add the missing main joints so the rig can be animated."
+        }
+      ]
+    },
+    "pose_deformation": {
+      "score": 10,
+      "max": 30,
+      "poses": {
+        "arms_up": {
+          "detail": "no mappable bones for this pose"
+        },
+        "arms_crossed": {
+          "detail": "no mappable bones for this pose"
+        },
+        "squat": {
+          "max": 45.43,
+          "p95": 1.948,
+          "mean": 1.148,
+          "edges_over_2x": 4066,
+          "edges_over_5x": 608,
+          "worst_edge": 76292,
+          "edge_count": 84602,
+          "worst_edge_midpoint": [
+            0.196,
+            -0.081,
+            0.182
+          ],
+          "worst_edge_verts": [
+            5483,
+            5672
+          ]
+        },
+        "bend_forward": {
+          "max": 58.53,
+          "p95": 1.561,
+          "mean": 1.113,
+          "edges_over_2x": 2800,
+          "edges_over_5x": 434,
+          "worst_edge": 32258,
+          "edge_count": 84602,
+          "worst_edge_midpoint": [
+            0.049,
+            -0.013,
+            0.525
+          ],
+          "worst_edge_verts": [
+            7549,
+            7551
+          ]
+        },
+        "hip_twist": {
+          "max": 4.91,
+          "p95": 1.042,
+          "mean": 1.005,
+          "edges_over_2x": 108,
+          "edges_over_5x": 0,
+          "worst_edge": 17473,
+          "edge_count": 84602,
+          "worst_edge_midpoint": [
+            0.126,
+            -0.119,
+            0.163
+          ],
+          "worst_edge_verts": [
+            19308,
+            19350
+          ]
+        }
+      },
+      "worst_max_stretch": 58.53,
+      "worst_p95_stretch": 1.948,
+      "total_edges_over_2x": 6974,
+      "total_edges_over_5x": 1042,
+      "deductions": [
+        "max stretch 58.5x > 20x (-8)",
+        "p95 stretch 1.95x > 1.5x (-2)",
+        "1042 edges >5x (-5)",
+        "6974 edges >2x (-5)"
+      ],
+      "issues": [
+        {
+          "code": "deformation_stretch",
+          "detail": "max stretch 58.5x > 20x (-8)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        },
+        {
+          "code": "deformation_stretch",
+          "detail": "p95 stretch 1.95x > 1.5x (-2)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        },
+        {
+          "code": "deformation_stretch",
+          "detail": "1042 edges >5x (-5)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        },
+        {
+          "code": "deformation_stretch",
+          "detail": "6974 edges >2x (-5)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        }
+      ]
+    }
+  },
+  "scoring_note": "Scores / thresholds are the author's own, set from observing 3DLabTools (max stretch 110x/363x was bad, p95 ~1.4-1.5x was acceptable). They are NOT 3DLabTools' official standard. Use the score to compare YOUR rigs, not as an official grade.",
+  "accept_anyway_note": "A FAIL rig can still be used -- like 3DLabTools' \"V\u1eabn ch\u1ea5p nh\u1eadn b\u1ed9 x\u01b0\u01a1ng\" (accept the skeleton anyway) button -- but fix the critical failures first if you can."
+}

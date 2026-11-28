@@ -1,0 +1,290 @@
+{
+  "file": "/home/hatch/workspace/nhanvat23/nhanvat2_Rigged.glb",
+  "mesh": "tripo_node_52747180-d43e-416f-9652-52727ac2c87f",
+  "armature": "Armature",
+  "bone_count": 21,
+  "vert_count": 37637,
+  "score_total": 81,
+  "score_max": 100,
+  "verdict": "PASS",
+  "pass_threshold": 70,
+  "critical_failures": [],
+  "sections": {
+    "bone_structure": {
+      "score": 15,
+      "max": 15,
+      "bone_count": 21,
+      "roots": [
+        "Hips"
+      ],
+      "issues": []
+    },
+    "skin_weights": {
+      "score": 19,
+      "max": 20,
+      "vert_count": 37637,
+      "unweighted_verts": 0,
+      "bad_weight_sum_verts": 0,
+      "max_weight_sum_deviation": 0.0,
+      "verts_over_4_influences": 0,
+      "unused_bones": [
+        "Neck"
+      ],
+      "bones_dominating_most": [],
+      "issues": [
+        {
+          "code": "unused_bones",
+          "detail": "1 bones drive no verts: ['Neck']",
+          "fix": "Give these bones some weight, or remove them if they are truly decorative."
+        }
+      ]
+    },
+    "joint_in_mesh": {
+      "score": 20,
+      "max": 20,
+      "radius_strict_m": 0.05,
+      "radius_lenient_m": 0.15,
+      "joints_outside_mesh": [],
+      "joints_inside_wide_part": [
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "RightShoulder"
+      ],
+      "joints_weakly_surrounded": [],
+      "verts_within_radius_per_joint": {
+        "Hips": {
+          "within_0.05m": 0,
+          "within_0.15m": 2225
+        },
+        "Spine": {
+          "within_0.05m": 0,
+          "within_0.15m": 2643
+        },
+        "Spine1": {
+          "within_0.05m": 0,
+          "within_0.15m": 1649
+        },
+        "Neck": {
+          "within_0.05m": 0,
+          "within_0.15m": 296
+        },
+        "Head": {
+          "within_0.05m": 0,
+          "within_0.15m": 1164
+        },
+        "LeftShoulder": {
+          "within_0.05m": 0,
+          "within_0.15m": 1967
+        },
+        "LeftArm": {
+          "within_0.05m": 283,
+          "within_0.15m": 2813
+        },
+        "LeftForeArm": {
+          "within_0.05m": 290,
+          "within_0.15m": 4318
+        },
+        "LeftHand": {
+          "within_0.05m": 186,
+          "within_0.15m": 3811
+        },
+        "RightShoulder": {
+          "within_0.05m": 0,
+          "within_0.15m": 1900
+        },
+        "RightArm": {
+          "within_0.05m": 287,
+          "within_0.15m": 2617
+        },
+        "RightForeArm": {
+          "within_0.05m": 263,
+          "within_0.15m": 3995
+        },
+        "RightHand": {
+          "within_0.05m": 244,
+          "within_0.15m": 4069
+        },
+        "LeftUpLeg": {
+          "within_0.05m": 16,
+          "within_0.15m": 4185
+        },
+        "LeftLeg": {
+          "within_0.05m": 119,
+          "within_0.15m": 3244
+        },
+        "LeftFoot": {
+          "within_0.05m": 156,
+          "within_0.15m": 2977
+        },
+        "LeftToeBase": {
+          "within_0.05m": 326,
+          "within_0.15m": 1820
+        },
+        "RightUpLeg": {
+          "within_0.05m": 33,
+          "within_0.15m": 4285
+        },
+        "RightLeg": {
+          "within_0.05m": 190,
+          "within_0.15m": 4305
+        },
+        "RightFoot": {
+          "within_0.05m": 159,
+          "within_0.15m": 2893
+        },
+        "RightToeBase": {
+          "within_0.05m": 325,
+          "within_0.15m": 1749
+        }
+      },
+      "issues": [
+        {
+          "code": "joint_inside_wide_part",
+          "detail": "7 joints have no verts within 0.05 m but are within 0.15 m (inside a wide body part, shell is far): ['Hips', 'Spine', 'Spine1', 'Neck', 'Head', 'LeftShoulder', 'RightShoulder']",
+          "fix": "Expected for central bones in a hollow-shell mesh; no action unless the joint is also anatomically misplaced."
+        }
+      ]
+    },
+    "ground_symmetry_range": {
+      "score": 15,
+      "max": 15,
+      "min_z_m": 0.0,
+      "max_z_m": 1.0,
+      "height_m": 1.0,
+      "ground_points": 5,
+      "symmetry_points": 5,
+      "range_points": 5,
+      "asymmetric_pairs": [],
+      "missing_main_joints": [],
+      "issues": []
+    },
+    "pose_deformation": {
+      "score": 12,
+      "max": 30,
+      "poses": {
+        "arms_up": {
+          "max": 89.91,
+          "p95": 1.011,
+          "mean": 1.262,
+          "edges_over_2x": 2370,
+          "edges_over_5x": 1950,
+          "worst_edge": 47505,
+          "edge_count": 86536,
+          "worst_edge_midpoint": [
+            0.064,
+            0.051,
+            0.759
+          ],
+          "worst_edge_verts": [
+            28434,
+            28525
+          ]
+        },
+        "arms_crossed": {
+          "max": 60.19,
+          "p95": 1.057,
+          "mean": 1.163,
+          "edges_over_2x": 2575,
+          "edges_over_5x": 1221,
+          "worst_edge": 33231,
+          "edge_count": 86536,
+          "worst_edge_midpoint": [
+            -0.222,
+            -0.01,
+            0.383
+          ],
+          "worst_edge_verts": [
+            9285,
+            9649
+          ]
+        },
+        "squat": {
+          "max": 62.69,
+          "p95": 1.002,
+          "mean": 1.077,
+          "edges_over_2x": 1919,
+          "edges_over_5x": 872,
+          "worst_edge": 64105,
+          "edge_count": 86536,
+          "worst_edge_midpoint": [
+            0.01,
+            -0.193,
+            0.218
+          ],
+          "worst_edge_verts": [
+            23758,
+            23850
+          ]
+        },
+        "bend_forward": {
+          "max": 25.19,
+          "p95": 1.0,
+          "mean": 1.083,
+          "edges_over_2x": 1874,
+          "edges_over_5x": 580,
+          "worst_edge": 19836,
+          "edge_count": 86536,
+          "worst_edge_midpoint": [
+            0.173,
+            0.086,
+            0.459
+          ],
+          "worst_edge_verts": [
+            1988,
+            2243
+          ]
+        },
+        "hip_twist": {
+          "max": 8.98,
+          "p95": 1.0,
+          "mean": 1.026,
+          "edges_over_2x": 931,
+          "edges_over_5x": 82,
+          "worst_edge": 19836,
+          "edge_count": 86536,
+          "worst_edge_midpoint": [
+            0.159,
+            0.027,
+            0.401
+          ],
+          "worst_edge_verts": [
+            1988,
+            2243
+          ]
+        }
+      },
+      "worst_max_stretch": 89.91,
+      "worst_p95_stretch": 1.057,
+      "total_edges_over_2x": 9669,
+      "total_edges_over_5x": 4705,
+      "deductions": [
+        "max stretch 89.9x > 20x (-8)",
+        "4705 edges >5x (-5)",
+        "9669 edges >2x (-5)"
+      ],
+      "issues": [
+        {
+          "code": "deformation_stretch",
+          "detail": "max stretch 89.9x > 20x (-8)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        },
+        {
+          "code": "deformation_stretch",
+          "detail": "4705 edges >5x (-5)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        },
+        {
+          "code": "deformation_stretch",
+          "detail": "9669 edges >2x (-5)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        }
+      ]
+    }
+  },
+  "scoring_note": "Scores / thresholds are the author's own, set from observing 3DLabTools (max stretch 110x/363x was bad, p95 ~1.4-1.5x was acceptable). They are NOT 3DLabTools' official standard. Use the score to compare YOUR rigs, not as an official grade.",
+  "accept_anyway_note": "A FAIL rig can still be used -- like 3DLabTools' \"V\u1eabn ch\u1ea5p nh\u1eadn b\u1ed9 x\u01b0\u01a1ng\" (accept the skeleton anyway) button -- but fix the critical failures first if you can."
+}

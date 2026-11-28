@@ -1,0 +1,145 @@
+# =============================================================================
+# UniRig skeleton preset: CHIBI  (chibi.yaml)
+# -----------------------------------------------------------------------------
+# Purpose
+#   A skeleton preset for chibi characters (big head, very short / buried
+#   neck, long robe hiding the legs), the character type this user works with
+#   most: ~1.0 m tall, head ~19% of height, chin almost on the chest, robe
+#   skirt covering the legs down to the ground, Tripo single-shell mesh.
+#
+#   Use it the same way as the Mixamo preset: point UniRig at this file
+#   (configs/skeleton/chibi.yaml) instead of configs/skeleton/mixamo.yaml.
+#   Joint names stay Mixamo-style (mixamorig:*) so the resulting rig stays
+#   compatible with Mixamo, 3DLabTools, Blender and the studio's existing
+#   animation tooling (which looks up bones by Mixamo name).
+#
+# What changed vs Mixamo (configs/skeleton/mixamo.yaml) and why
+# -----------------------------------------------------------------------------
+# 1. NECK REMOVED, HEAD SITS DIRECTLY ON SPINE2 (shorter neck segment).
+#    Mixamo:  ... Spine2 -> Neck -> Head
+#    Chibi:   ... Spine2 -> Head
+#    Chibi characters have almost no visible neck: the chin sits almost on
+#    the chest and the neck joint is buried inside the head/torso shell.
+#    UniRig (and 3DLabTools) repeatedly fail to place a Neck joint on these
+#    meshes ("Neck has no surrounding geometry") because there is no neck
+#    geometry to find. Dropping the separate Neck joint removes that failure
+#    mode; the Head joint is placed directly on the upper chest.
+#
+# 2. HEADTOP ADDED AFTER HEAD (larger head joint region).
+#    Mixamo:  ... Head
+#    Chibi:   ... Head -> HeadTop
+#    A chibi head is ~19% of the total height (vs ~13% on a realistic
+#    human), so a single Head joint under-covers the head volume: the
+#    UniRig rig for nhanvat1 showed the head bone resting at z~0.55 while
+#    the mesh head reaches z~1.0, and one head bone ended up driving both
+#    the head AND the upper chest (12,616 verts). HeadTop gives the head
+#    region a second joint at the crown, so the head is driven by two
+#    joints (Head + HeadTop) instead of one overloaded joint, and the
+#    chest is no longer dragged by head motion.
+#    Net joint count is UNCHANGED: -1 Neck, +1 HeadTop = 22 body joints,
+#    same as Mixamo (52 total incl. the 30 hand joints), so this file is a
+#    drop-in replacement for mixamo.yaml.
+#
+# 3. LEG JOINTS KEPT, BUT DOCUMENTED AS PROPORTION-ESTIMATED
+#    (robe-hidden leg). The long robe hides the legs entirely, so no
+#    skeleton preset can "see" the knees/ankles. The leg joints
+#    (UpLeg / Leg / Foot / ToeBase) are therefore placed by height
+#    proportion, the same rule the studio's auto-rigger uses and the same
+#    rule UniRig's own prediction falls back to on robed meshes:
+#      Hips (groin)   ~0.52 H     (H = character height, feet at z=0)
+#      Knee (Leg)     ~0.28 H
+#      Ankle (Foot)   ~0.06 H
+#      ToeBase        ~0.01 H
+#    (Measured on nhanvat1, H=1.0 m: hips z~0.26 is lower than 0.52 H
+#    because UniRig normalises the skeleton shorter than the mesh; the
+#    proportions above are the TARGET for the mesh, not the normalised
+#    bone rest pose. See the robe-fix script fix_robe_skin.py for the
+#    skinning side of the robe problem.)
+#    No leg joint is renamed or removed: keeping the Mixamo leg names means
+#    the rig still retargets to Mixamo/3DLabTools animations.
+#
+# 4. HAND PART UNCHANGED (30 joints, same as Mixamo).
+#    Chibi hands are often mitten-like, but the hand joints are kept for
+#    Mixamo compatibility; a missing finger is harmless (it simply gets
+#    no mesh weight), while a renamed/missing hand joint would break
+#    retargeting.
+#
+# Joint order rule (must hold for UniRig's Order.arrange_names)
+#   Parents MUST appear before their children in the lists below, otherwise
+#   UniRig inserts a spring token and the naming breaks. The order below
+#   is a valid topological order for the hierarchy:
+#     Hips -> Spine -> Spine1 -> Spine2 -> Head -> HeadTop
+#     Spine2 -> Shoulder -> Arm -> ForeArm -> Hand (-> fingers)
+#     Hips -> UpLeg -> Leg -> Foot -> ToeBase
+#   (Verified by validate_chibi_preset.py — see chibi_preset/.)
+#
+# HONEST LIMIT — NOT YET TESTED ON A REAL UNIRIG RUN
+#   This preset was validated structurally only (YAML parses, joint order
+#   is a valid tree, all parents exist, no cycles). It has NOT been run
+#   through UniRig inference (this VM has no GPU). It needs a Colab T4
+#   test to confirm the model accepts it and produces a good rig on a
+#   chibi mesh. Do NOT claim it works until that test passes.
+#   If the T4 test shows the model mis-assigns joints, the first thing to
+#   try is restoring the Neck joint (the model may have been trained to
+#   always predict one) and keeping HeadTop as the only change.
+# =============================================================================
+
+parts_order: [body, hand]
+
+parts:
+  body: [
+    mixamorig:Hips,
+    mixamorig:Spine,
+    mixamorig:Spine1,
+    mixamorig:Spine2,
+    mixamorig:Head,
+    mixamorig:HeadTop,
+    mixamorig:LeftShoulder,
+    mixamorig:LeftArm,
+    mixamorig:LeftForeArm,
+    mixamorig:LeftHand,
+    mixamorig:RightShoulder,
+    mixamorig:RightArm,
+    mixamorig:RightForeArm,
+    mixamorig:RightHand,
+    mixamorig:LeftUpLeg,
+    mixamorig:LeftLeg,
+    mixamorig:LeftFoot,
+    mixamorig:LeftToeBase,
+    mixamorig:RightUpLeg,
+    mixamorig:RightLeg,
+    mixamorig:RightFoot,
+    mixamorig:RightToeBase,
+  ]
+  hand: [
+    mixamorig:LeftHandThumb1,
+    mixamorig:LeftHandThumb2,
+    mixamorig:LeftHandThumb3,
+    mixamorig:LeftHandIndex1,
+    mixamorig:LeftHandIndex2,
+    mixamorig:LeftHandIndex3,
+    mixamorig:LeftHandMiddle1,
+    mixamorig:LeftHandMiddle2,
+    mixamorig:LeftHandMiddle3,
+    mixamorig:LeftHandRing1,
+    mixamorig:LeftHandRing2,
+    mixamorig:LeftHandRing3,
+    mixamorig:LeftHandPinky1,
+    mixamorig:LeftHandPinky2,
+    mixamorig:LeftHandPinky3,
+    mixamorig:RightHandIndex1,
+    mixamorig:RightHandIndex2,
+    mixamorig:RightHandIndex3,
+    mixamorig:RightHandThumb1,
+    mixamorig:RightHandThumb2,
+    mixamorig:RightHandThumb3,
+    mixamorig:RightHandMiddle1,
+    mixamorig:RightHandMiddle2,
+    mixamorig:RightHandMiddle3,
+    mixamorig:RightHandRing1,
+    mixamorig:RightHandRing2,
+    mixamorig:RightHandRing3,
+    mixamorig:RightHandPinky1,
+    mixamorig:RightHandPinky2,
+    mixamorig:RightHandPinky3,
+  ]

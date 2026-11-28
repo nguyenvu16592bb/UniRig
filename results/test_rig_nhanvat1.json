@@ -1,0 +1,328 @@
+{
+  "file": "/home/hatch/workspace/UniRig/results/nhanvat1_rigged.glb",
+  "mesh": "tripo_node_3b2897b3-61d2-409d-9b02-f1a416d5c124",
+  "armature": "Armature",
+  "bone_count": 30,
+  "vert_count": 35146,
+  "score_total": 80,
+  "score_max": 100,
+  "verdict": "PASS",
+  "pass_threshold": 70,
+  "critical_failures": [],
+  "sections": {
+    "bone_structure": {
+      "score": 15,
+      "max": 15,
+      "bone_count": 30,
+      "roots": [
+        "bone_0"
+      ],
+      "issues": []
+    },
+    "skin_weights": {
+      "score": 20,
+      "max": 20,
+      "vert_count": 35146,
+      "unweighted_verts": 0,
+      "bad_weight_sum_verts": 0,
+      "max_weight_sum_deviation": 0.0,
+      "verts_over_4_influences": 0,
+      "unused_bones": [],
+      "bones_dominating_most": [],
+      "issues": []
+    },
+    "joint_in_mesh": {
+      "score": 20,
+      "max": 20,
+      "radius_strict_m": 0.05,
+      "radius_lenient_m": 0.15,
+      "joints_outside_mesh": [],
+      "joints_inside_wide_part": [
+        "bone_0",
+        "bone_1",
+        "bone_2",
+        "bone_3",
+        "bone_4",
+        "bone_5",
+        "bone_13",
+        "bone_21",
+        "bone_22",
+        "bone_23",
+        "bone_26"
+      ],
+      "joints_weakly_surrounded": [],
+      "verts_within_radius_per_joint": {
+        "bone_0": {
+          "within_0.05m": 0,
+          "within_0.15m": 4350
+        },
+        "bone_1": {
+          "within_0.05m": 0,
+          "within_0.15m": 4346
+        },
+        "bone_2": {
+          "within_0.05m": 0,
+          "within_0.15m": 4560
+        },
+        "bone_3": {
+          "within_0.05m": 0,
+          "within_0.15m": 4628
+        },
+        "bone_4": {
+          "within_0.05m": 0,
+          "within_0.15m": 4585
+        },
+        "bone_5": {
+          "within_0.05m": 0,
+          "within_0.15m": 4998
+        },
+        "bone_6": {
+          "within_0.05m": 69,
+          "within_0.15m": 5051
+        },
+        "bone_7": {
+          "within_0.05m": 334,
+          "within_0.15m": 3734
+        },
+        "bone_8": {
+          "within_0.05m": 313,
+          "within_0.15m": 1994
+        },
+        "bone_9": {
+          "within_0.05m": 470,
+          "within_0.15m": 1429
+        },
+        "bone_10": {
+          "within_0.05m": 455,
+          "within_0.15m": 1151
+        },
+        "bone_11": {
+          "within_0.05m": 441,
+          "within_0.15m": 1538
+        },
+        "bone_12": {
+          "within_0.05m": 375,
+          "within_0.15m": 1342
+        },
+        "bone_13": {
+          "within_0.05m": 0,
+          "within_0.15m": 5074
+        },
+        "bone_14": {
+          "within_0.05m": 19,
+          "within_0.15m": 5414
+        },
+        "bone_15": {
+          "within_0.05m": 326,
+          "within_0.15m": 4085
+        },
+        "bone_16": {
+          "within_0.05m": 294,
+          "within_0.15m": 2239
+        },
+        "bone_17": {
+          "within_0.05m": 510,
+          "within_0.15m": 1464
+        },
+        "bone_18": {
+          "within_0.05m": 492,
+          "within_0.15m": 1200
+        },
+        "bone_19": {
+          "within_0.05m": 427,
+          "within_0.15m": 1653
+        },
+        "bone_20": {
+          "within_0.05m": 360,
+          "within_0.15m": 1417
+        },
+        "bone_21": {
+          "within_0.05m": 0,
+          "within_0.15m": 4386
+        },
+        "bone_22": {
+          "within_0.05m": 0,
+          "within_0.15m": 3605
+        },
+        "bone_23": {
+          "within_0.05m": 0,
+          "within_0.15m": 3526
+        },
+        "bone_24": {
+          "within_0.05m": 277,
+          "within_0.15m": 2232
+        },
+        "bone_25": {
+          "within_0.05m": 239,
+          "within_0.15m": 1525
+        },
+        "bone_26": {
+          "within_0.05m": 0,
+          "within_0.15m": 3662
+        },
+        "bone_27": {
+          "within_0.05m": 10,
+          "within_0.15m": 3548
+        },
+        "bone_28": {
+          "within_0.05m": 280,
+          "within_0.15m": 2262
+        },
+        "bone_29": {
+          "within_0.05m": 257,
+          "within_0.15m": 1553
+        }
+      },
+      "issues": [
+        {
+          "code": "joint_inside_wide_part",
+          "detail": "11 joints have no verts within 0.05 m but are within 0.15 m (inside a wide body part, shell is far): ['bone_0', 'bone_1', 'bone_2', 'bone_3', 'bone_4', 'bone_5', 'bone_13', 'bone_21', 'bone_22', 'bone_23', 'bone_26']",
+          "fix": "Expected for central bones in a hollow-shell mesh; no action unless the joint is also anatomically misplaced."
+        }
+      ]
+    },
+    "ground_symmetry_range": {
+      "score": 15,
+      "max": 15,
+      "min_z_m": -0.0,
+      "max_z_m": 1.0,
+      "height_m": 1.0,
+      "ground_points": 5,
+      "symmetry_points": 5,
+      "range_points": 5,
+      "asymmetric_pairs": [],
+      "missing_main_joints": [],
+      "issues": []
+    },
+    "pose_deformation": {
+      "score": 10,
+      "max": 30,
+      "poses": {
+        "arms_up": {
+          "max": 47.97,
+          "p95": 1.572,
+          "mean": 1.112,
+          "edges_over_2x": 2937,
+          "edges_over_5x": 481,
+          "worst_edge": 52270,
+          "edge_count": 84602,
+          "worst_edge_midpoint": [
+            0.024,
+            0.076,
+            0.536
+          ],
+          "worst_edge_verts": [
+            32454,
+            32478
+          ]
+        },
+        "arms_crossed": {
+          "max": 11.82,
+          "p95": 1.081,
+          "mean": 1.013,
+          "edges_over_2x": 672,
+          "edges_over_5x": 40,
+          "worst_edge": 20049,
+          "edge_count": 84602,
+          "worst_edge_midpoint": [
+            -0.081,
+            -0.1,
+            0.559
+          ],
+          "worst_edge_verts": [
+            12132,
+            12333
+          ]
+        },
+        "squat": {
+          "max": 24.59,
+          "p95": 1.148,
+          "mean": 1.027,
+          "edges_over_2x": 912,
+          "edges_over_5x": 118,
+          "worst_edge": 8577,
+          "edge_count": 84602,
+          "worst_edge_midpoint": [
+            0.12,
+            0.032,
+            0.148
+          ],
+          "worst_edge_verts": [
+            31156,
+            31206
+          ]
+        },
+        "bend_forward": {
+          "max": 23.13,
+          "p95": 1.085,
+          "mean": 1.012,
+          "edges_over_2x": 419,
+          "edges_over_5x": 42,
+          "worst_edge": 12626,
+          "edge_count": 84602,
+          "worst_edge_midpoint": [
+            -0.043,
+            -0.078,
+            0.583
+          ],
+          "worst_edge_verts": [
+            32804,
+            32878
+          ]
+        },
+        "hip_twist": {
+          "max": 5.04,
+          "p95": 1.016,
+          "mean": 1.002,
+          "edges_over_2x": 41,
+          "edges_over_5x": 1,
+          "worst_edge": 34079,
+          "edge_count": 84602,
+          "worst_edge_midpoint": [
+            -0.087,
+            0.032,
+            0.412
+          ],
+          "worst_edge_verts": [
+            28433,
+            28479
+          ]
+        }
+      },
+      "worst_max_stretch": 47.97,
+      "worst_p95_stretch": 1.572,
+      "total_edges_over_2x": 4981,
+      "total_edges_over_5x": 682,
+      "deductions": [
+        "max stretch 48.0x > 20x (-8)",
+        "p95 stretch 1.57x > 1.5x (-2)",
+        "682 edges >5x (-5)",
+        "4981 edges >2x (-5)"
+      ],
+      "issues": [
+        {
+          "code": "deformation_stretch",
+          "detail": "max stretch 48.0x > 20x (-8)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        },
+        {
+          "code": "deformation_stretch",
+          "detail": "p95 stretch 1.57x > 1.5x (-2)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        },
+        {
+          "code": "deformation_stretch",
+          "detail": "682 edges >5x (-5)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        },
+        {
+          "code": "deformation_stretch",
+          "detail": "4981 edges >2x (-5)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        }
+      ]
+    }
+  },
+  "scoring_note": "Scores / thresholds are the author's own, set from observing 3DLabTools (max stretch 110x/363x was bad, p95 ~1.4-1.5x was acceptable). They are NOT 3DLabTools' official standard. Use the score to compare YOUR rigs, not as an official grade.",
+  "accept_anyway_note": "A FAIL rig can still be used -- like 3DLabTools' \"V\u1eabn ch\u1ea5p nh\u1eadn b\u1ed9 x\u01b0\u01a1ng\" (accept the skeleton anyway) button -- but fix the critical failures first if you can."
+}

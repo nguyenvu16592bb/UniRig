@@ -1,0 +1,487 @@
+{
+  "file": "/home/hatch/workspace/UniRig/skeletons/chibi_robe_rigged.glb",
+  "mesh": "tripo_node_3b2897b3-61d2-409d-9b02-f1a416d5c124",
+  "armature": "chibi_robe",
+  "bone_count": 52,
+  "vert_count": 35153,
+  "score_total": 70,
+  "score_max": 100,
+  "verdict": "PASS",
+  "pass_threshold": 70,
+  "critical_failures": [],
+  "sections": {
+    "bone_structure": {
+      "score": 15,
+      "max": 15,
+      "bone_count": 52,
+      "roots": [
+        "mixamorig:Hips"
+      ],
+      "issues": []
+    },
+    "skin_weights": {
+      "score": 15,
+      "max": 20,
+      "vert_count": 35153,
+      "unweighted_verts": 0,
+      "bad_weight_sum_verts": 0,
+      "max_weight_sum_deviation": 0.0,
+      "verts_over_4_influences": 0,
+      "unused_bones": [
+        "mixamorig:HeadTop",
+        "mixamorig:LeftHandIndex3",
+        "mixamorig:LeftHandMiddle1",
+        "mixamorig:LeftHandMiddle2",
+        "mixamorig:LeftHandMiddle3",
+        "mixamorig:LeftHandPinky1",
+        "mixamorig:LeftHandPinky2",
+        "mixamorig:LeftHandPinky3",
+        "mixamorig:LeftHandRing1",
+        "mixamorig:LeftHandRing2",
+        "mixamorig:LeftHandRing3",
+        "mixamorig:LeftHandThumb3",
+        "mixamorig:RightHandIndex3",
+        "mixamorig:RightHandMiddle1",
+        "mixamorig:RightHandMiddle2",
+        "mixamorig:RightHandMiddle3",
+        "mixamorig:RightHandPinky1",
+        "mixamorig:RightHandPinky2",
+        "mixamorig:RightHandPinky3",
+        "mixamorig:RightHandRing1",
+        "mixamorig:RightHandRing2",
+        "mixamorig:RightHandRing3",
+        "mixamorig:RightHandThumb3"
+      ],
+      "bones_dominating_most": [],
+      "issues": [
+        {
+          "code": "unused_bones",
+          "detail": "23 bones drive no verts: ['mixamorig:HeadTop', 'mixamorig:LeftHandIndex3', 'mixamorig:LeftHandMiddle1', 'mixamorig:LeftHandMiddle2', 'mixamorig:LeftHandMiddle3', 'mixamorig:LeftHandPinky1', 'mixamorig:LeftHandPinky2', 'mixamorig:LeftHandPinky3', 'mixamorig:LeftHandRing1', 'mixamorig:LeftHandRing2', 'mixamorig:LeftHandRing3', 'mixamorig:LeftHandThumb3']",
+          "fix": "Give these bones some weight, or remove them if they are truly decorative."
+        }
+      ]
+    },
+    "joint_in_mesh": {
+      "score": 18,
+      "max": 20,
+      "radius_strict_m": 0.05,
+      "radius_lenient_m": 0.15,
+      "joints_outside_mesh": [],
+      "joints_inside_wide_part": [
+        "mixamorig:Spine2",
+        "mixamorig:LeftForeArm",
+        "mixamorig:LeftHandThumb1",
+        "mixamorig:LeftHandThumb2",
+        "mixamorig:LeftHandThumb3",
+        "mixamorig:LeftHandIndex1",
+        "mixamorig:LeftHandIndex2",
+        "mixamorig:LeftHandIndex3",
+        "mixamorig:LeftHandMiddle1",
+        "mixamorig:LeftHandMiddle2",
+        "mixamorig:LeftHandMiddle3",
+        "mixamorig:LeftHandRing1",
+        "mixamorig:LeftHandRing2",
+        "mixamorig:LeftHandRing3",
+        "mixamorig:LeftHandPinky2",
+        "mixamorig:LeftHandPinky3",
+        "mixamorig:RightForeArm",
+        "mixamorig:RightHandIndex1",
+        "mixamorig:RightHandIndex2",
+        "mixamorig:RightHandIndex3",
+        "mixamorig:RightHandThumb1",
+        "mixamorig:RightHandThumb2",
+        "mixamorig:RightHandThumb3",
+        "mixamorig:RightHandMiddle1",
+        "mixamorig:RightHandMiddle2",
+        "mixamorig:RightHandMiddle3",
+        "mixamorig:RightHandRing1",
+        "mixamorig:RightHandRing2",
+        "mixamorig:RightHandRing3",
+        "mixamorig:RightHandPinky2",
+        "mixamorig:RightHandPinky3",
+        "mixamorig:LeftToeBase",
+        "mixamorig:RightToeBase"
+      ],
+      "joints_weakly_surrounded": [
+        {
+          "bone": "mixamorig:Spine1",
+          "verts": 7
+        },
+        {
+          "bone": "mixamorig:RightHandPinky1",
+          "verts": 8
+        }
+      ],
+      "verts_within_radius_per_joint": {
+        "mixamorig:Hips": {
+          "within_0.05m": 82,
+          "within_0.15m": 4180
+        },
+        "mixamorig:Spine": {
+          "within_0.05m": 173,
+          "within_0.15m": 3491
+        },
+        "mixamorig:Spine1": {
+          "within_0.05m": 7,
+          "within_0.15m": 2811
+        },
+        "mixamorig:Spine2": {
+          "within_0.05m": 0,
+          "within_0.15m": 2586
+        },
+        "mixamorig:Head": {
+          "within_0.05m": 218,
+          "within_0.15m": 3828
+        },
+        "mixamorig:HeadTop": {
+          "within_0.05m": 53,
+          "within_0.15m": 2168
+        },
+        "mixamorig:LeftShoulder": {
+          "within_0.05m": 117,
+          "within_0.15m": 2010
+        },
+        "mixamorig:LeftArm": {
+          "within_0.05m": 82,
+          "within_0.15m": 1641
+        },
+        "mixamorig:LeftForeArm": {
+          "within_0.05m": 0,
+          "within_0.15m": 2653
+        },
+        "mixamorig:LeftHand": {
+          "within_0.05m": 70,
+          "within_0.15m": 3124
+        },
+        "mixamorig:LeftHandThumb1": {
+          "within_0.05m": 0,
+          "within_0.15m": 1473
+        },
+        "mixamorig:LeftHandThumb2": {
+          "within_0.05m": 0,
+          "within_0.15m": 1217
+        },
+        "mixamorig:LeftHandThumb3": {
+          "within_0.05m": 0,
+          "within_0.15m": 881
+        },
+        "mixamorig:LeftHandIndex1": {
+          "within_0.05m": 0,
+          "within_0.15m": 1830
+        },
+        "mixamorig:LeftHandIndex2": {
+          "within_0.05m": 0,
+          "within_0.15m": 1543
+        },
+        "mixamorig:LeftHandIndex3": {
+          "within_0.05m": 0,
+          "within_0.15m": 1131
+        },
+        "mixamorig:LeftHandMiddle1": {
+          "within_0.05m": 0,
+          "within_0.15m": 2239
+        },
+        "mixamorig:LeftHandMiddle2": {
+          "within_0.05m": 0,
+          "within_0.15m": 1868
+        },
+        "mixamorig:LeftHandMiddle3": {
+          "within_0.05m": 0,
+          "within_0.15m": 1670
+        },
+        "mixamorig:LeftHandRing1": {
+          "within_0.05m": 0,
+          "within_0.15m": 2623
+        },
+        "mixamorig:LeftHandRing2": {
+          "within_0.05m": 0,
+          "within_0.15m": 2270
+        },
+        "mixamorig:LeftHandRing3": {
+          "within_0.05m": 0,
+          "within_0.15m": 1986
+        },
+        "mixamorig:LeftHandPinky1": {
+          "within_0.05m": 38,
+          "within_0.15m": 2960
+        },
+        "mixamorig:LeftHandPinky2": {
+          "within_0.05m": 0,
+          "within_0.15m": 2687
+        },
+        "mixamorig:LeftHandPinky3": {
+          "within_0.05m": 0,
+          "within_0.15m": 2266
+        },
+        "mixamorig:RightShoulder": {
+          "within_0.05m": 131,
+          "within_0.15m": 1650
+        },
+        "mixamorig:RightArm": {
+          "within_0.05m": 89,
+          "within_0.15m": 1283
+        },
+        "mixamorig:RightForeArm": {
+          "within_0.05m": 0,
+          "within_0.15m": 2052
+        },
+        "mixamorig:RightHand": {
+          "within_0.05m": 86,
+          "within_0.15m": 3015
+        },
+        "mixamorig:RightHandIndex1": {
+          "within_0.05m": 0,
+          "within_0.15m": 1775
+        },
+        "mixamorig:RightHandIndex2": {
+          "within_0.05m": 0,
+          "within_0.15m": 1448
+        },
+        "mixamorig:RightHandIndex3": {
+          "within_0.05m": 0,
+          "within_0.15m": 1047
+        },
+        "mixamorig:RightHandThumb1": {
+          "within_0.05m": 0,
+          "within_0.15m": 1453
+        },
+        "mixamorig:RightHandThumb2": {
+          "within_0.05m": 0,
+          "within_0.15m": 1154
+        },
+        "mixamorig:RightHandThumb3": {
+          "within_0.05m": 0,
+          "within_0.15m": 850
+        },
+        "mixamorig:RightHandMiddle1": {
+          "within_0.05m": 0,
+          "within_0.15m": 2171
+        },
+        "mixamorig:RightHandMiddle2": {
+          "within_0.05m": 0,
+          "within_0.15m": 1766
+        },
+        "mixamorig:RightHandMiddle3": {
+          "within_0.05m": 0,
+          "within_0.15m": 1518
+        },
+        "mixamorig:RightHandRing1": {
+          "within_0.05m": 0,
+          "within_0.15m": 2513
+        },
+        "mixamorig:RightHandRing2": {
+          "within_0.05m": 0,
+          "within_0.15m": 2122
+        },
+        "mixamorig:RightHandRing3": {
+          "within_0.05m": 0,
+          "within_0.15m": 1853
+        },
+        "mixamorig:RightHandPinky1": {
+          "within_0.05m": 8,
+          "within_0.15m": 2797
+        },
+        "mixamorig:RightHandPinky2": {
+          "within_0.05m": 0,
+          "within_0.15m": 2578
+        },
+        "mixamorig:RightHandPinky3": {
+          "within_0.05m": 0,
+          "within_0.15m": 2152
+        },
+        "mixamorig:LeftUpLeg": {
+          "within_0.05m": 385,
+          "within_0.15m": 5206
+        },
+        "mixamorig:LeftLeg": {
+          "within_0.05m": 340,
+          "within_0.15m": 2680
+        },
+        "mixamorig:LeftFoot": {
+          "within_0.05m": 105,
+          "within_0.15m": 2015
+        },
+        "mixamorig:LeftToeBase": {
+          "within_0.05m": 0,
+          "within_0.15m": 1179
+        },
+        "mixamorig:RightUpLeg": {
+          "within_0.05m": 313,
+          "within_0.15m": 4921
+        },
+        "mixamorig:RightLeg": {
+          "within_0.05m": 364,
+          "within_0.15m": 2595
+        },
+        "mixamorig:RightFoot": {
+          "within_0.05m": 102,
+          "within_0.15m": 2013
+        },
+        "mixamorig:RightToeBase": {
+          "within_0.05m": 0,
+          "within_0.15m": 1187
+        }
+      },
+      "issues": [
+        {
+          "code": "joint_inside_wide_part",
+          "detail": "33 joints have no verts within 0.05 m but are within 0.15 m (inside a wide body part, shell is far): ['mixamorig:Spine2', 'mixamorig:LeftForeArm', 'mixamorig:LeftHandThumb1', 'mixamorig:LeftHandThumb2', 'mixamorig:LeftHandThumb3', 'mixamorig:LeftHandIndex1', 'mixamorig:LeftHandIndex2', 'mixamorig:LeftHandIndex3', 'mixamorig:LeftHandMiddle1', 'mixamorig:LeftHandMiddle2', 'mixamorig:LeftHandMiddle3', 'mixamorig:LeftHandRing1']",
+          "fix": "Expected for central bones in a hollow-shell mesh; no action unless the joint is also anatomically misplaced."
+        },
+        {
+          "code": "joint_weakly_surrounded",
+          "detail": "joint mixamorig:Spine1 has only 7 verts within 0.05 m",
+          "fix": "Check that mixamorig:Spine1 sits inside solid mesh, not in a hollow gap."
+        },
+        {
+          "code": "joint_weakly_surrounded",
+          "detail": "joint mixamorig:RightHandPinky1 has only 8 verts within 0.05 m",
+          "fix": "Check that mixamorig:RightHandPinky1 sits inside solid mesh, not in a hollow gap."
+        }
+      ]
+    },
+    "ground_symmetry_range": {
+      "score": 15,
+      "max": 15,
+      "min_z_m": -0.0,
+      "max_z_m": 1.0,
+      "height_m": 1.0,
+      "ground_points": 5,
+      "symmetry_points": 5,
+      "range_points": 5,
+      "asymmetric_pairs": [],
+      "missing_main_joints": [],
+      "issues": []
+    },
+    "pose_deformation": {
+      "score": 7,
+      "max": 30,
+      "poses": {
+        "arms_up": {
+          "max": 54.12,
+          "p95": 1.545,
+          "mean": 1.104,
+          "edges_over_2x": 2730,
+          "edges_over_5x": 417,
+          "worst_edge": 31146,
+          "edge_count": 84602,
+          "worst_edge_midpoint": [
+            0.048,
+            0.067,
+            0.527
+          ],
+          "worst_edge_verts": [
+            32461,
+            32485
+          ]
+        },
+        "arms_crossed": {
+          "max": 42.74,
+          "p95": 2.338,
+          "mean": 1.219,
+          "edges_over_2x": 5309,
+          "edges_over_5x": 1093,
+          "worst_edge": 31146,
+          "edge_count": 84602,
+          "worst_edge_midpoint": [
+            0.07,
+            0.104,
+            0.527
+          ],
+          "worst_edge_verts": [
+            32461,
+            32485
+          ]
+        },
+        "squat": {
+          "max": 44.38,
+          "p95": 1.704,
+          "mean": 1.108,
+          "edges_over_2x": 3112,
+          "edges_over_5x": 318,
+          "worst_edge": 13819,
+          "edge_count": 84602,
+          "worst_edge_midpoint": [
+            -0.048,
+            -0.117,
+            0.283
+          ],
+          "worst_edge_verts": [
+            19472,
+            19477
+          ]
+        },
+        "bend_forward": {
+          "max": 66.23,
+          "p95": 1.499,
+          "mean": 1.106,
+          "edges_over_2x": 2633,
+          "edges_over_5x": 409,
+          "worst_edge": 32258,
+          "edge_count": 84602,
+          "worst_edge_midpoint": [
+            0.049,
+            -0.037,
+            0.506
+          ],
+          "worst_edge_verts": [
+            7549,
+            7551
+          ]
+        },
+        "hip_twist": {
+          "max": 4.72,
+          "p95": 1.0,
+          "mean": 1.003,
+          "edges_over_2x": 51,
+          "edges_over_5x": 0,
+          "worst_edge": 8979,
+          "edge_count": 84602,
+          "worst_edge_midpoint": [
+            0.114,
+            0.002,
+            0.404
+          ],
+          "worst_edge_verts": [
+            3036,
+            3334
+          ]
+        }
+      },
+      "worst_max_stretch": 66.23,
+      "worst_p95_stretch": 2.338,
+      "total_edges_over_2x": 13835,
+      "total_edges_over_5x": 2237,
+      "deductions": [
+        "max stretch 66.2x > 20x (-8)",
+        "p95 stretch 2.34x > 2x (-5)",
+        "2237 edges >5x (-5)",
+        "13835 edges >2x (-5)"
+      ],
+      "issues": [
+        {
+          "code": "deformation_stretch",
+          "detail": "max stretch 66.2x > 20x (-8)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        },
+        {
+          "code": "deformation_stretch",
+          "detail": "p95 stretch 2.34x > 2x (-5)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        },
+        {
+          "code": "deformation_stretch",
+          "detail": "2237 edges >5x (-5)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        },
+        {
+          "code": "deformation_stretch",
+          "detail": "13835 edges >2x (-5)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        }
+      ]
+    }
+  },
+  "scoring_note": "Scores / thresholds are the author's own, set from observing 3DLabTools (max stretch 110x/363x was bad, p95 ~1.4-1.5x was acceptable). They are NOT 3DLabTools' official standard. Use the score to compare YOUR rigs, not as an official grade.",
+  "accept_anyway_note": "A FAIL rig can still be used -- like 3DLabTools' \"V\u1eabn ch\u1ea5p nh\u1eadn b\u1ed9 x\u01b0\u01a1ng\" (accept the skeleton anyway) button -- but fix the critical failures first if you can."
+}

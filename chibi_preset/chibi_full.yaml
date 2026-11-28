@@ -1,0 +1,138 @@
+# =============================================================================
+# UniRig skeleton preset: CHIBI FULL  (chibi_full.yaml)
+# -----------------------------------------------------------------------------
+# For: the MOST COMPLETE chibi rig — a character that has (almost) everything
+# at once: big head, long robe, helmet, tail, and a face that should be
+# able to emote. This is the union of the other chibi presets, plus basic
+# facial joints. Use it when you want the fullest rig and do not mind the
+# extra joints; use the smaller presets when you want the leanest rig.
+#
+# Combines, in one file:
+#   - chibi.yaml:      big head (HeadTop), no Neck (buried chibi neck).
+#   - chibi_robe.yaml: legs listed BEFORE arms (hidden legs established
+#                      early), leg joints placed by the robe proportion
+#                      rule (hip 0.52H, knee 0.28H, ankle 0.06H).
+#   - chibi_helmet.yaml: head joints in their own "head" part, predicted
+#                      after the torso, so Head/HeadTop land inside the
+#                      real head volume (not on a horn / wing tip).
+#   - chibi_tail.yaml:  3-joint tail chain (Tail1/2/3) from Hips.
+#   - NEW here:        basic FACIAL joints (Jaw, LeftEye, RightEye) so
+#                      the face can emote (jaw open, eyes look/blink).
+#
+# Structure (58 joints total)
+#   parts_order: [body, head, tail, face, hand]
+#   body (20): Hips, Spine, Spine1, Spine2, legs, arms
+#              (legs before arms — the robe ordering; head is NOT in body)
+#   head (2):  Head, HeadTop
+#   tail (3):  Tail1, Tail2, Tail3  (children of Hips)
+#   face (3):  Jaw, LeftEye, RightEye  (children of Head)
+#   hand (30): full Mixamo finger chains (3 segments x 5 fingers x 2 hands)
+#   Fingers and toes are kept at full detail on purpose: the hand part
+#   already has all 3 finger segments and the body already has ToeBase,
+#   so this preset does not drop any of them (a leaner preset could, but
+#   dropping them would break Mixamo retargeting).
+#
+# Facial joints (new in this preset)
+#   - Jaw (child of Head): opens/closes the mouth. The Tripo meshes in
+#     this project are single-shell (no separate jaw mesh), so the Jaw
+#     mostly moves the chin/lower-face region; expect a subtle effect.
+#   - LeftEye / RightEye (children of Head): look direction / blink.
+#     The eyes are painted on the texture in these Tripo meshes (no
+#     separate eyeball meshes), so the eye joints move the eye REGION
+#     rather than eyeballs. Keep eye rotation small or the face distorts.
+#   - Joint names use the mixamorig: prefix for consistency. Mixamo
+#     itself has no facial joints, so a tool that does not recognise them
+#     simply ignores them; the body rig is unaffected.
+#
+# Joint order rule (UniRig Order.arrange_names): parents MUST appear before
+# their children. Checked below:
+#   Head <- Spine2 (body, visited) ; HeadTop <- Head
+#   Tail1 <- Hips (body, visited) ; Tail2 <- Tail1 ; Tail3 <- Tail2
+#   Jaw / LeftEye / RightEye <- Head (head part, visited)
+#   Fingers <- Hand bones (body, visited)
+# Valid order (verified by validate_chibi_preset.py).
+#
+# HONEST LIMIT — NOT YET TESTED ON A REAL UNIRIG RUN
+#   Structural validation only (YAML parses, valid tree, no cycles).
+#   This is the LARGEST preset (58 joints vs 52 for Mixamo / chibi). The
+#   UniRig model predicts a fixed number of joints per run; if it predicts
+#   fewer than 58, the extra joints (tail / face) are simply not assigned
+#   and the rig falls back to the chibi body — which is still a valid rig.
+#   Needs a Colab T4 UniRig run on a fully-featured chibi mesh to confirm
+#   the model accepts it. Do NOT claim it works until that test passes.
+#   If the T4 test shows the model mis-assigns joints, drop back to
+#   chibi.yaml (the lean base preset) and add only the features that test
+#   cleanly.
+# =============================================================================
+
+parts_order: [body, head, tail, face, hand]
+
+parts:
+  body: [
+    mixamorig:Hips,
+    mixamorig:Spine,
+    mixamorig:Spine1,
+    mixamorig:Spine2,
+    mixamorig:LeftUpLeg,
+    mixamorig:LeftLeg,
+    mixamorig:LeftFoot,
+    mixamorig:LeftToeBase,
+    mixamorig:RightUpLeg,
+    mixamorig:RightLeg,
+    mixamorig:RightFoot,
+    mixamorig:RightToeBase,
+    mixamorig:LeftShoulder,
+    mixamorig:LeftArm,
+    mixamorig:LeftForeArm,
+    mixamorig:LeftHand,
+    mixamorig:RightShoulder,
+    mixamorig:RightArm,
+    mixamorig:RightForeArm,
+    mixamorig:RightHand,
+  ]
+  head: [
+    mixamorig:Head,
+    mixamorig:HeadTop,
+  ]
+  tail: [
+    mixamorig:Tail1,
+    mixamorig:Tail2,
+    mixamorig:Tail3,
+  ]
+  face: [
+    mixamorig:Jaw,
+    mixamorig:LeftEye,
+    mixamorig:RightEye,
+  ]
+  hand: [
+    mixamorig:LeftHandThumb1,
+    mixamorig:LeftHandThumb2,
+    mixamorig:LeftHandThumb3,
+    mixamorig:LeftHandIndex1,
+    mixamorig:LeftHandIndex2,
+    mixamorig:LeftHandIndex3,
+    mixamorig:LeftHandMiddle1,
+    mixamorig:LeftHandMiddle2,
+    mixamorig:LeftHandMiddle3,
+    mixamorig:LeftHandRing1,
+    mixamorig:LeftHandRing2,
+    mixamorig:LeftHandRing3,
+    mixamorig:LeftHandPinky1,
+    mixamorig:LeftHandPinky2,
+    mixamorig:LeftHandPinky3,
+    mixamorig:RightHandIndex1,
+    mixamorig:RightHandIndex2,
+    mixamorig:RightHandIndex3,
+    mixamorig:RightHandThumb1,
+    mixamorig:RightHandThumb2,
+    mixamorig:RightHandThumb3,
+    mixamorig:RightHandMiddle1,
+    mixamorig:RightHandMiddle2,
+    mixamorig:RightHandMiddle3,
+    mixamorig:RightHandRing1,
+    mixamorig:RightHandRing2,
+    mixamorig:RightHandRing3,
+    mixamorig:RightHandPinky1,
+    mixamorig:RightHandPinky2,
+    mixamorig:RightHandPinky3,
+  ]

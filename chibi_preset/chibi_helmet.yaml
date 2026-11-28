@@ -1,0 +1,113 @@
+# =============================================================================
+# UniRig skeleton preset: CHIBI HELMET  (chibi_helmet.yaml)
+# -----------------------------------------------------------------------------
+# For: chibi characters wearing a HORNED or WINGED HELMET (orc horned
+# helmet, valkyrie winged helmet). E.g. nhanvat2 (orc), nhanvat3 (valkyrie).
+#
+# Base: chibi.yaml (big head, no Neck, HeadTop). Same joint SET (22 body +
+# 30 hand = 52 total), but the HEAD JOINTS ARE SEPARATED INTO THEIR OWN
+# PART so the head/helmet region is predicted as a unit.
+#
+# What changed vs chibi.yaml (the base chibi preset) and why
+# -----------------------------------------------------------------------------
+# 1. HEAD JOINTS MOVED INTO A SEPARATE "head" PART.
+#    chibi.yaml:  parts_order [body, hand]; body includes Head, HeadTop.
+#    chibi_helmet: parts_order [body, head, hand]; body is torso/arms/legs
+#    only, and head = [Head, HeadTop] comes after the body.
+#    The horns / wings stick OUT and UP from the helmet, far outside the
+#    real head volume. If the head joints are predicted in the same breath
+#    as the torso, the model can mistake a horn tip or a wing tip for the
+#    top of the head and place the Head joint on the accessory instead of
+#    inside the head. Predicting the head as its own part — AFTER the torso
+#    (Spine2) is already fixed — anchors Head/HeadTop to the torso and
+#    keeps them inside the real head volume.
+#    Parent-before-child still holds: Head's parent Spine2 is in the body
+#    part (visited first); HeadTop's parent Head comes just before it in
+#    the head part. The hand joints' parents (the Hand bones) are in the
+#    body part (visited first). Valid order.
+#
+# 2. HEAD / HEADTOP MUST SIT INSIDE THE REAL HEAD VOLUME (not on the
+#    horns / wings). The helmet, horns and wings are ACCESSORIES: they
+#    follow the Head bone, they are NOT joints themselves. Do NOT add a
+#    joint for a horn or a wing. After rigging, run fix_accessory_skin.py:
+#    it re-weights helmet/horn/wing verts to the Head bone so they move
+#    with the head and are not pulled by the shoulders/arms.
+#    Rule of thumb for checking the result: the Head joint should sit
+#    roughly at the centre of the head (face) volume; HeadTop at the crown
+#    of the REAL head (below the horn tips). If Head lands on a horn tip,
+#    the preset did not take — re-run with the base chibi.yaml and fix the
+#    accessories with fix_accessory_skin.py instead.
+#
+# 3. NECK: same as chibi.yaml (no Neck joint; chibi neck is buried, Head
+#    sits directly on Spine2). The helmet does not change the neck.
+#
+# 4. HAND PART: unchanged (30 joints, same as Mixamo / chibi.yaml).
+#
+# HONEST LIMIT — NOT YET TESTED ON A REAL UNIRIG RUN
+#   Structural validation only (YAML parses, valid tree, no cycles).
+#   Needs a Colab T4 UniRig run on a horned/winged-helmet chibi mesh to
+#   confirm the model accepts it and places Head/HeadTop inside the head.
+#   Do NOT claim it works until that test passes.
+# =============================================================================
+
+parts_order: [body, head, hand]
+
+parts:
+  body: [
+    mixamorig:Hips,
+    mixamorig:Spine,
+    mixamorig:Spine1,
+    mixamorig:Spine2,
+    mixamorig:LeftShoulder,
+    mixamorig:LeftArm,
+    mixamorig:LeftForeArm,
+    mixamorig:LeftHand,
+    mixamorig:RightShoulder,
+    mixamorig:RightArm,
+    mixamorig:RightForeArm,
+    mixamorig:RightHand,
+    mixamorig:LeftUpLeg,
+    mixamorig:LeftLeg,
+    mixamorig:LeftFoot,
+    mixamorig:LeftToeBase,
+    mixamorig:RightUpLeg,
+    mixamorig:RightLeg,
+    mixamorig:RightFoot,
+    mixamorig:RightToeBase,
+  ]
+  head: [
+    mixamorig:Head,
+    mixamorig:HeadTop,
+  ]
+  hand: [
+    mixamorig:LeftHandThumb1,
+    mixamorig:LeftHandThumb2,
+    mixamorig:LeftHandThumb3,
+    mixamorig:LeftHandIndex1,
+    mixamorig:LeftHandIndex2,
+    mixamorig:LeftHandIndex3,
+    mixamorig:LeftHandMiddle1,
+    mixamorig:LeftHandMiddle2,
+    mixamorig:LeftHandMiddle3,
+    mixamorig:LeftHandRing1,
+    mixamorig:LeftHandRing2,
+    mixamorig:LeftHandRing3,
+    mixamorig:LeftHandPinky1,
+    mixamorig:LeftHandPinky2,
+    mixamorig:LeftHandPinky3,
+    mixamorig:RightHandIndex1,
+    mixamorig:RightHandIndex2,
+    mixamorig:RightHandIndex3,
+    mixamorig:RightHandThumb1,
+    mixamorig:RightHandThumb2,
+    mixamorig:RightHandThumb3,
+    mixamorig:RightHandMiddle1,
+    mixamorig:RightHandMiddle2,
+    mixamorig:RightHandMiddle3,
+    mixamorig:RightHandRing1,
+    mixamorig:RightHandRing2,
+    mixamorig:RightHandRing3,
+    mixamorig:RightHandPinky1,
+    mixamorig:RightHandPinky2,
+    mixamorig:RightHandPinky3,
+  ]

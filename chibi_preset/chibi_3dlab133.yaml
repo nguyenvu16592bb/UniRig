@@ -1,0 +1,263 @@
+# =============================================================================
+# UniRig skeleton preset: CHIBI 3DLAB-133  (chibi_3dlab133.yaml)
+# -----------------------------------------------------------------------------
+# For: chibi characters that need the MOST complete rig possible, modelled
+# on the 3DLabTools ADVANCED 133-joint profile. 133 joints — the longest
+# preset in this family. Use it when you want every joint a retarget tool
+# could ever ask for (fingers with tips, individual toes with tips, face,
+# tail, twists everywhere, collarbones, 3 spine segments, 3 neck joints).
+#
+# Structure (133 joints total)
+#   Spine (12): Root, Pelvis, Spine01, Spine02, Spine03, Chest, UpperChest,
+#               Neck01, Neck02, Neck03, Head, HeadTop
+#   Arms  (60): per side Collarbone, Shoulder, UpperArm, UpperArmTwist01,
+#               UpperArmTwist02, Forearm, ForearmTwist01, ForearmTwist02,
+#               Wrist, Hand (10) + fingers Thumb1/2/3/Tip, Index1/2/3/Tip,
+#               Middle1/2/3/Tip, Ring1/2/3/Tip, Pinky1/2/3/Tip (20)
+#               = 30 per side.
+#   Legs  (50): per side Thigh, ThighTwist, Shin, ShinTwist, Ankle, Foot,
+#               Talus, Calcaneus, MidFoot, Ball (10) + toes BigToe1/2/Tip,
+#               IndexToe1/2/Tip, MiddleToe1/2/Tip, RingToe1/2/Tip,
+#               PinkyToe1/2/Tip (15) = 25 per side.
+#   Face  (8):  Jaw, LeftEye, RightEye, LeftEyebrow, RightEyebrow,
+#               LeftEar, RightEar, Nose
+#   Tail  (3):  Tail1, Tail2, Tail3 (children of Pelvis; wag / sway / flick)
+#   Total: 12 + 60 + 50 + 8 + 3 = 133.
+#
+# What this adds over chibi_3dlab64.yaml (64 joints)
+#   + Spine03 and Neck03 (one more spine segment, one more neck joint).
+#   + Collarbone per side (Shoulder hangs off the collarbone, as in a
+#     real body — in the 64 preset Shoulder hangs directly off UpperChest).
+#   + Two twist joints per arm segment (UpperArmTwist01/02 AND
+#     ForearmTwist01/02) instead of one per segment.
+#   + ThighTwist / ShinTwist per leg (the 64 preset has no leg twists).
+#   + Wrist as its own joint (between ForearmTwist02 and Hand).
+#   + Ankle as its own joint (between ShinTwist and Foot).
+#   + Fingertips (ThumbTip / IndexTip / ... / PinkyTip) — one extra
+#     segment per finger, for a curling fingertip.
+#   + Full 3-segment pinky (the 64 preset has a 2-segment pinky).
+#   + Individual TOES with tips (BigToe / IndexToe / MiddleToe / RingToe /
+#     PinkyToe, each 2 segments + tip) — the 64 preset stops at Ball.
+#   + Face joints (Jaw, eyes, eyebrows, ears, nose) — the 64 preset has
+#     none; the full preset (chibi_full.yaml) has Jaw + eyes only.
+#   + Tail chain (the 64 preset has no tail; chibi_tail.yaml has one).
+#
+# Chibi adaptations (vs a realistic Advanced-133 rig)
+#   - HeadTop ADDED (chibi head ~19% of height; one head bone cannot drive
+#     the whole head AND the upper chest — see chibi.yaml).
+#   - Neck01/02/03 are kept (three neck joints, as in an Advanced profile)
+#     but the chibi neck is SHORT and buried: all three sit in the short
+#     gap between UpperChest and Head. Do not expect a long visible neck.
+#   - The Tripo meshes are single-shell (no separate jaw / eyeballs /
+#     toes): Jaw moves the chin / lower face subtly, the eye joints move
+#     the eye region, the toe joints move the front of the foot. Keep eye
+#     rotation small. The toe joints exist mainly so a retarget tool can
+#     map them; they will not produce a visible separate toe on a
+#     single-shell foot.
+#   - Leg joints use the robe proportion rule (hip 0.52H, knee 0.28H,
+#     ankle 0.06H) when the robe hides the legs; after rigging, run
+#     fix_robe_skin.py so the hem follows the legs.
+#
+# Role map — how these bones map to 3DLabTools' 23 retarget roles
+#   (same 23 roles as chibi_3dlab64.yaml; this preset adds MORE detail
+#   joints around the same 23 roles):
+#   Role            -> bone(s) in this preset
+#   Pelvis/Hips     -> Pelvis
+#   Spine           -> Spine01        Spine1 -> Spine02
+#   Spine2          -> Spine03        Chest  -> Chest
+#   Neck            -> Neck01 (Neck02 / Neck03 are extra upper-neck joints)
+#   Head            -> Head (HeadTop is the extra crown joint)
+#   Left/Right Shoulder -> Left/Right Shoulder (hangs off Collarbone)
+#   Left/Right Arm      -> Left/Right UpperArm
+#   Left/Right ForeArm  -> Left/Right Forearm
+#   Left/Right Hand     -> Left/Right Hand
+#   Left/Right UpLeg    -> Left/Right Thigh
+#   Left/Right Leg      -> Left/Right Shin
+#   Left/Right Foot     -> Left/Right Foot
+#   Left/Right ToeBase  -> Left/Right Ball
+#   (extra detail joints, no direct role, they support the roles above)
+#   UpperChest, Spine03, Neck02, Neck03, HeadTop, Collarbone, all twists,
+#   Wrist, Ankle, fingers + tips, Talus, Calcaneus, MidFoot, toes + tips,
+#   face joints, tail.
+#
+# Joint names: 3DLabTools-style (Root, Pelvis, Spine01, Chest, ...), NOT
+# Mixamo names. Use chibi.yaml (Mixamo names) if Mixamo compatibility
+# matters more than the 3DLabTools role map.
+#
+# Joint order rule (UniRig Order.arrange_names): parents MUST appear before
+# their children. The order below is a valid topological order (verified by
+# validate_chibi_preset.py).
+#
+# FORMAT LIMIT — the preset FORMAT itself has no joint limit
+#   The UniRig skeleton config is a plain YAML list of joint names; 133
+#   joints fit in it fine (the format does not cap the count). The limit
+#   is NOT the format — it is the MODEL (see below). There is no format
+#   reason to stop below 133.
+#
+# HONEST LIMIT — NOT YET TESTED ON A REAL UNIRIG RUN (and least likely to
+#   work of all the presets)
+#   Structural validation only (YAML parses, valid tree, no cycles). The
+#   UniRig model was TRAINED on skeletons with FEWER joints (Mixamo
+#   21-body / similar, ~30-52 joints). Whether it can predict 133 joints
+#   correctly — especially the fingertip joints, the individual toe joints,
+#   the face joints, the extra twists and the extra spine/neck segments —
+#   is UNTESTED and, frankly, UNLIKELY in full. The model will very
+#   probably merge or drop most of the fine joints (fingertips, toes, face,
+#   extra twists) and produce a rig closer to 30-64 joints. Needs a Colab
+#   T4 UniRig run on a chibi mesh to confirm. Do NOT claim it works until
+#   that test passes. If the T4 test shows the model drops the fine joints,
+#   fall back to chibi_3dlab64.yaml (or chibi.yaml) — the body rig will
+#   still be valid, and the fine joints can be added afterwards in
+#   Blender. This preset is the "ask for everything" version: the most
+#   complete REQUEST you can make of the model, not a promise the model
+#   will fulfil it.
+# =============================================================================
+
+parts_order: [body, head, tail, face, hand, foot]
+
+parts:
+  body: [
+    Root,
+    Pelvis,
+    Spine01,
+    Spine02,
+    Spine03,
+    Chest,
+    UpperChest,
+    Neck01,
+    Neck02,
+    Neck03,
+    LeftCollarbone,
+    LeftShoulder,
+    LeftUpperArm,
+    LeftUpperArmTwist01,
+    LeftUpperArmTwist02,
+    LeftForearm,
+    LeftForearmTwist01,
+    LeftForearmTwist02,
+    LeftWrist,
+    LeftHand,
+    RightCollarbone,
+    RightShoulder,
+    RightUpperArm,
+    RightUpperArmTwist01,
+    RightUpperArmTwist02,
+    RightForearm,
+    RightForearmTwist01,
+    RightForearmTwist02,
+    RightWrist,
+    RightHand,
+    LeftThigh,
+    LeftThighTwist,
+    LeftShin,
+    LeftShinTwist,
+    LeftAnkle,
+    LeftFoot,
+    LeftTalus,
+    LeftCalcaneus,
+    LeftMidFoot,
+    LeftBall,
+    RightThigh,
+    RightThighTwist,
+    RightShin,
+    RightShinTwist,
+    RightAnkle,
+    RightFoot,
+    RightTalus,
+    RightCalcaneus,
+    RightMidFoot,
+    RightBall,
+  ]
+  head: [
+    Head,
+    HeadTop,
+  ]
+  tail: [
+    Tail1,
+    Tail2,
+    Tail3,
+  ]
+  face: [
+    Jaw,
+    LeftEye,
+    RightEye,
+    LeftEyebrow,
+    RightEyebrow,
+    LeftEar,
+    RightEar,
+    Nose,
+  ]
+  hand: [
+    LeftThumb1,
+    LeftThumb2,
+    LeftThumb3,
+    LeftThumbTip,
+    LeftIndex1,
+    LeftIndex2,
+    LeftIndex3,
+    LeftIndexTip,
+    LeftMiddle1,
+    LeftMiddle2,
+    LeftMiddle3,
+    LeftMiddleTip,
+    LeftRing1,
+    LeftRing2,
+    LeftRing3,
+    LeftRingTip,
+    LeftPinky1,
+    LeftPinky2,
+    LeftPinky3,
+    LeftPinkyTip,
+    RightThumb1,
+    RightThumb2,
+    RightThumb3,
+    RightThumbTip,
+    RightIndex1,
+    RightIndex2,
+    RightIndex3,
+    RightIndexTip,
+    RightMiddle1,
+    RightMiddle2,
+    RightMiddle3,
+    RightMiddleTip,
+    RightRing1,
+    RightRing2,
+    RightRing3,
+    RightRingTip,
+    RightPinky1,
+    RightPinky2,
+    RightPinky3,
+    RightPinkyTip,
+  ]
+  foot: [
+    LeftBigToe1,
+    LeftBigToe2,
+    LeftBigToeTip,
+    LeftIndexToe1,
+    LeftIndexToe2,
+    LeftIndexToeTip,
+    LeftMiddleToe1,
+    LeftMiddleToe2,
+    LeftMiddleToeTip,
+    LeftRingToe1,
+    LeftRingToe2,
+    LeftRingToeTip,
+    LeftPinkyToe1,
+    LeftPinkyToe2,
+    LeftPinkyToeTip,
+    RightBigToe1,
+    RightBigToe2,
+    RightBigToeTip,
+    RightIndexToe1,
+    RightIndexToe2,
+    RightIndexToeTip,
+    RightMiddleToe1,
+    RightMiddleToe2,
+    RightMiddleToeTip,
+    RightRingToe1,
+    RightRingToe2,
+    RightRingToeTip,
+    RightPinkyToe1,
+    RightPinkyToe2,
+    RightPinkyToeTip,
+  ]

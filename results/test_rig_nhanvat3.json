@@ -1,0 +1,291 @@
+{
+  "file": "/home/hatch/workspace/nhanvat23/nhanvat3_Rigged.glb",
+  "mesh": "tripo_node_065487cb-6fe3-441b-9e44-04f422367374",
+  "armature": "Armature",
+  "bone_count": 21,
+  "vert_count": 38195,
+  "score_total": 79,
+  "score_max": 100,
+  "verdict": "PASS",
+  "pass_threshold": 70,
+  "critical_failures": [],
+  "sections": {
+    "bone_structure": {
+      "score": 15,
+      "max": 15,
+      "bone_count": 21,
+      "roots": [
+        "Hips"
+      ],
+      "issues": []
+    },
+    "skin_weights": {
+      "score": 17,
+      "max": 20,
+      "vert_count": 38195,
+      "unweighted_verts": 0,
+      "bad_weight_sum_verts": 0,
+      "max_weight_sum_deviation": 0.0,
+      "verts_over_4_influences": 0,
+      "unused_bones": [
+        "LeftToeBase",
+        "Neck",
+        "RightToeBase"
+      ],
+      "bones_dominating_most": [],
+      "issues": [
+        {
+          "code": "unused_bones",
+          "detail": "3 bones drive no verts: ['LeftToeBase', 'Neck', 'RightToeBase']",
+          "fix": "Give these bones some weight, or remove them if they are truly decorative."
+        }
+      ]
+    },
+    "joint_in_mesh": {
+      "score": 20,
+      "max": 20,
+      "radius_strict_m": 0.05,
+      "radius_lenient_m": 0.15,
+      "joints_outside_mesh": [],
+      "joints_inside_wide_part": [
+        "Hips",
+        "Spine1",
+        "Neck",
+        "Head",
+        "LeftShoulder",
+        "RightShoulder"
+      ],
+      "joints_weakly_surrounded": [],
+      "verts_within_radius_per_joint": {
+        "Hips": {
+          "within_0.05m": 0,
+          "within_0.15m": 3485
+        },
+        "Spine": {
+          "within_0.05m": 106,
+          "within_0.15m": 3339
+        },
+        "Spine1": {
+          "within_0.05m": 0,
+          "within_0.15m": 2436
+        },
+        "Neck": {
+          "within_0.05m": 0,
+          "within_0.15m": 1083
+        },
+        "Head": {
+          "within_0.05m": 0,
+          "within_0.15m": 1254
+        },
+        "LeftShoulder": {
+          "within_0.05m": 0,
+          "within_0.15m": 2366
+        },
+        "LeftArm": {
+          "within_0.05m": 405,
+          "within_0.15m": 3066
+        },
+        "LeftForeArm": {
+          "within_0.05m": 361,
+          "within_0.15m": 4485
+        },
+        "LeftHand": {
+          "within_0.05m": 395,
+          "within_0.15m": 4305
+        },
+        "RightShoulder": {
+          "within_0.05m": 0,
+          "within_0.15m": 2170
+        },
+        "RightArm": {
+          "within_0.05m": 388,
+          "within_0.15m": 2867
+        },
+        "RightForeArm": {
+          "within_0.05m": 327,
+          "within_0.15m": 4459
+        },
+        "RightHand": {
+          "within_0.05m": 369,
+          "within_0.15m": 4247
+        },
+        "LeftUpLeg": {
+          "within_0.05m": 71,
+          "within_0.15m": 5212
+        },
+        "LeftLeg": {
+          "within_0.05m": 111,
+          "within_0.15m": 3760
+        },
+        "LeftFoot": {
+          "within_0.05m": 334,
+          "within_0.15m": 2673
+        },
+        "LeftToeBase": {
+          "within_0.05m": 97,
+          "within_0.15m": 1099
+        },
+        "RightUpLeg": {
+          "within_0.05m": 64,
+          "within_0.15m": 5294
+        },
+        "RightLeg": {
+          "within_0.05m": 141,
+          "within_0.15m": 3881
+        },
+        "RightFoot": {
+          "within_0.05m": 311,
+          "within_0.15m": 2680
+        },
+        "RightToeBase": {
+          "within_0.05m": 108,
+          "within_0.15m": 1111
+        }
+      },
+      "issues": [
+        {
+          "code": "joint_inside_wide_part",
+          "detail": "6 joints have no verts within 0.05 m but are within 0.15 m (inside a wide body part, shell is far): ['Hips', 'Spine1', 'Neck', 'Head', 'LeftShoulder', 'RightShoulder']",
+          "fix": "Expected for central bones in a hollow-shell mesh; no action unless the joint is also anatomically misplaced."
+        }
+      ]
+    },
+    "ground_symmetry_range": {
+      "score": 15,
+      "max": 15,
+      "min_z_m": 0.0,
+      "max_z_m": 1.0,
+      "height_m": 1.0,
+      "ground_points": 5,
+      "symmetry_points": 5,
+      "range_points": 5,
+      "asymmetric_pairs": [],
+      "missing_main_joints": [],
+      "issues": []
+    },
+    "pose_deformation": {
+      "score": 12,
+      "max": 30,
+      "poses": {
+        "arms_up": {
+          "max": 73.85,
+          "p95": 1.021,
+          "mean": 1.386,
+          "edges_over_2x": 2829,
+          "edges_over_5x": 2548,
+          "worst_edge": 68801,
+          "edge_count": 86952,
+          "worst_edge_midpoint": [
+            0.063,
+            0.066,
+            0.76
+          ],
+          "worst_edge_verts": [
+            26527,
+            26577
+          ]
+        },
+        "arms_crossed": {
+          "max": 93.98,
+          "p95": 1.209,
+          "mean": 1.292,
+          "edges_over_2x": 2994,
+          "edges_over_5x": 1961,
+          "worst_edge": 58478,
+          "edge_count": 86952,
+          "worst_edge_midpoint": [
+            0.142,
+            -0.105,
+            0.438
+          ],
+          "worst_edge_verts": [
+            19054,
+            19084
+          ]
+        },
+        "squat": {
+          "max": 49.78,
+          "p95": 1.029,
+          "mean": 1.135,
+          "edges_over_2x": 2200,
+          "edges_over_5x": 1392,
+          "worst_edge": 70939,
+          "edge_count": 86952,
+          "worst_edge_midpoint": [
+            0.091,
+            0.016,
+            0.327
+          ],
+          "worst_edge_verts": [
+            32495,
+            32496
+          ]
+        },
+        "bend_forward": {
+          "max": 38.48,
+          "p95": 1.031,
+          "mean": 1.148,
+          "edges_over_2x": 2511,
+          "edges_over_5x": 1247,
+          "worst_edge": 58478,
+          "edge_count": 86952,
+          "worst_edge_midpoint": [
+            0.09,
+            -0.096,
+            0.388
+          ],
+          "worst_edge_verts": [
+            19054,
+            19084
+          ]
+        },
+        "hip_twist": {
+          "max": 13.66,
+          "p95": 1.0,
+          "mean": 1.047,
+          "edges_over_2x": 1461,
+          "edges_over_5x": 220,
+          "worst_edge": 28049,
+          "edge_count": 86952,
+          "worst_edge_midpoint": [
+            -0.214,
+            0.083,
+            0.368
+          ],
+          "worst_edge_verts": [
+            35417,
+            35637
+          ]
+        }
+      },
+      "worst_max_stretch": 93.98,
+      "worst_p95_stretch": 1.209,
+      "total_edges_over_2x": 11995,
+      "total_edges_over_5x": 7368,
+      "deductions": [
+        "max stretch 94.0x > 20x (-8)",
+        "7368 edges >5x (-5)",
+        "11995 edges >2x (-5)"
+      ],
+      "issues": [
+        {
+          "code": "deformation_stretch",
+          "detail": "max stretch 94.0x > 20x (-8)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        },
+        {
+          "code": "deformation_stretch",
+          "detail": "7368 edges >5x (-5)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        },
+        {
+          "code": "deformation_stretch",
+          "detail": "11995 edges >2x (-5)",
+          "fix": "Repaint skin weights where the stretch is worst (smooth the transition between the bones that meet there)."
+        }
+      ]
+    }
+  },
+  "scoring_note": "Scores / thresholds are the author's own, set from observing 3DLabTools (max stretch 110x/363x was bad, p95 ~1.4-1.5x was acceptable). They are NOT 3DLabTools' official standard. Use the score to compare YOUR rigs, not as an official grade.",
+  "accept_anyway_note": "A FAIL rig can still be used -- like 3DLabTools' \"V\u1eabn ch\u1ea5p nh\u1eadn b\u1ed9 x\u01b0\u01a1ng\" (accept the skeleton anyway) button -- but fix the critical failures first if you can."
+}

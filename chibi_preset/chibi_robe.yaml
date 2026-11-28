@@ -1,0 +1,115 @@
+# =============================================================================
+# UniRig skeleton preset: CHIBI ROBE  (chibi_robe.yaml)
+# -----------------------------------------------------------------------------
+# For: chibi characters in a LONG ROBE (ao dai / monk robe / dress) where the
+# legs are completely hidden by the skirt. E.g. nhanvat1 (little monk),
+# any long-robe Tripo character.
+#
+# Base: chibi.yaml (big head, no Neck, HeadTop). Same joint SET (22 body +
+# 30 hand = 52 total), but a different ORDER and robe-specific guidance.
+#
+# What changed vs chibi.yaml (the base chibi preset) and why
+# -----------------------------------------------------------------------------
+# 1. LEG JOINTS LISTED BEFORE ARM JOINTS IN THE BODY PART.
+#    chibi.yaml body order:  ... Head, HeadTop, shoulders/arms, legs
+#    chibi_robe body order:  ... Head, HeadTop, legs, shoulders/arms
+#    The robe hides the legs entirely, so the leg joints are the HARDEST
+#    for the model to place (it cannot see knees or ankles). Listing the
+#    legs first — right after the torso is established — lets the model
+#    fix the leg positions while the torso reference is fresh, instead of
+#    predicting the (easy, visible) arms first and then guessing the legs.
+#    Parent-before-child still holds (legs are children of Hips, which is
+#    first; arms are children of Spine2, also early), so UniRig's
+#    Order.arrange_names accepts this order.
+#
+# 2. LEG JOINTS ARE PROPORTION-ESTIMATED (robe rule), DOCUMENTED HERE.
+#    Because the robe hides the legs, the leg joints cannot be placed from
+#    visible geometry. They are placed by height proportion (H = character
+#    height, feet at z=0) — the same rule the studio's auto-rigger uses:
+#      Hips (groin)   ~0.52 H
+#      Knee (Leg)     ~0.28 H
+#      Ankle (Foot)   ~0.06 H
+#      ToeBase        ~0.01 H
+#    The Foot / ToeBase are the LEAST certain (hidden under the robe hem);
+#    if the rigged character's feet look wrong, adjust Foot/ToeBase first.
+#    After rigging, ALWAYS run fix_robe_skin.py: it re-weights the hem
+#    verts off the foot/toe bones so the robe follows the legs without
+#    splitting or dipping below the ground.
+#
+# 3. HEAD / NECK: same as chibi.yaml (no Neck joint, HeadTop added for the
+#    big chibi head). The robe does not change the head.
+#
+# 4. HAND PART: unchanged (30 joints, same as Mixamo / chibi.yaml).
+#
+# Joint order rule (UniRig Order.arrange_names): parents MUST appear before
+# their children. The order below is a valid topological order:
+#   Hips -> Spine -> Spine1 -> Spine2 -> Head -> HeadTop
+#   Hips -> UpLeg -> Leg -> Foot -> ToeBase
+#   Spine2 -> Shoulder -> Arm -> ForeArm -> Hand (-> fingers)
+#
+# HONEST LIMIT — NOT YET TESTED ON A REAL UNIRIG RUN
+#   Structural validation only (YAML parses, valid tree, no cycles).
+#   Needs a Colab T4 UniRig run on a robed chibi mesh to confirm the model
+#   accepts it and places the legs sensibly. Do NOT claim it works until
+#   that test passes.
+# =============================================================================
+
+parts_order: [body, hand]
+
+parts:
+  body: [
+    mixamorig:Hips,
+    mixamorig:Spine,
+    mixamorig:Spine1,
+    mixamorig:Spine2,
+    mixamorig:Head,
+    mixamorig:HeadTop,
+    mixamorig:LeftUpLeg,
+    mixamorig:LeftLeg,
+    mixamorig:LeftFoot,
+    mixamorig:LeftToeBase,
+    mixamorig:RightUpLeg,
+    mixamorig:RightLeg,
+    mixamorig:RightFoot,
+    mixamorig:RightToeBase,
+    mixamorig:LeftShoulder,
+    mixamorig:LeftArm,
+    mixamorig:LeftForeArm,
+    mixamorig:LeftHand,
+    mixamorig:RightShoulder,
+    mixamorig:RightArm,
+    mixamorig:RightForeArm,
+    mixamorig:RightHand,
+  ]
+  hand: [
+    mixamorig:LeftHandThumb1,
+    mixamorig:LeftHandThumb2,
+    mixamorig:LeftHandThumb3,
+    mixamorig:LeftHandIndex1,
+    mixamorig:LeftHandIndex2,
+    mixamorig:LeftHandIndex3,
+    mixamorig:LeftHandMiddle1,
+    mixamorig:LeftHandMiddle2,
+    mixamorig:LeftHandMiddle3,
+    mixamorig:LeftHandRing1,
+    mixamorig:LeftHandRing2,
+    mixamorig:LeftHandRing3,
+    mixamorig:LeftHandPinky1,
+    mixamorig:LeftHandPinky2,
+    mixamorig:LeftHandPinky3,
+    mixamorig:RightHandIndex1,
+    mixamorig:RightHandIndex2,
+    mixamorig:RightHandIndex3,
+    mixamorig:RightHandThumb1,
+    mixamorig:RightHandThumb2,
+    mixamorig:RightHandThumb3,
+    mixamorig:RightHandMiddle1,
+    mixamorig:RightHandMiddle2,
+    mixamorig:RightHandMiddle3,
+    mixamorig:RightHandRing1,
+    mixamorig:RightHandRing2,
+    mixamorig:RightHandRing3,
+    mixamorig:RightHandPinky1,
+    mixamorig:RightHandPinky2,
+    mixamorig:RightHandPinky3,
+  ]

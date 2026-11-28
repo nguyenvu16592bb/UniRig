@@ -1,0 +1,127 @@
+{
+  "script": "~/workspace/UniRig/validate_rig.py",
+  "note": "Pass = zero failing issues. Minor dips <1mm do not warn; 1-10mm dips are warnings; only min z < -0.01m fails.",
+  "files": {
+    "nhanvat1_rigged": {
+      "file": "/home/hatch/workspace/UniRig/results/nhanvat1_rigged.glb",
+      "pass": true,
+      "bone_count": 30,
+      "vert_count": 35146,
+      "unweighted_verts": 0,
+      "min_z_m": -0.0,
+      "issues": [],
+      "warnings": []
+    },
+    "nhanvat1_robefix": {
+      "file": "/tmp/nhanvat1_rigged_robefix2.glb",
+      "pass": true,
+      "bone_count": 30,
+      "vert_count": 35153,
+      "unweighted_verts": 0,
+      "min_z_m": -0.0,
+      "issues": [],
+      "warnings": []
+    },
+    "nhanvat1_accfix": {
+      "file": "/tmp/nhanvat1_rigged_accfix2.glb",
+      "pass": true,
+      "bone_count": 30,
+      "vert_count": 35153,
+      "unweighted_verts": 0,
+      "min_z_m": -0.0,
+      "issues": [],
+      "warnings": []
+    },
+    "nhanvat1_combined": {
+      "file": "/tmp/nhanvat1_combined.glb",
+      "pass": true,
+      "bone_count": 30,
+      "vert_count": 35156,
+      "unweighted_verts": 0,
+      "min_z_m": -0.0,
+      "issues": [],
+      "warnings": []
+    },
+    "nhanvat2_Rigged": {
+      "file": "/home/hatch/workspace/nhanvat23/nhanvat2_Rigged.glb",
+      "pass": true,
+      "bone_count": 21,
+      "vert_count": 37637,
+      "unweighted_verts": 0,
+      "min_z_m": 0.0,
+      "issues": [],
+      "warnings": []
+    },
+    "nhanvat2_robefix": {
+      "file": "/tmp/nhanvat2_Rigged_robefix2.glb",
+      "pass": true,
+      "bone_count": 21,
+      "vert_count": 37639,
+      "unweighted_verts": 0,
+      "min_z_m": 0.0,
+      "issues": [],
+      "warnings": []
+    },
+    "nhanvat2_accfix": {
+      "file": "/tmp/nhanvat2_accfix2.glb",
+      "pass": true,
+      "bone_count": 21,
+      "vert_count": 37639,
+      "unweighted_verts": 0,
+      "min_z_m": 0.0,
+      "issues": [],
+      "warnings": []
+    },
+    "nhanvat2_combined": {
+      "file": "/tmp/nhanvat2_combined.glb",
+      "pass": true,
+      "bone_count": 21,
+      "vert_count": 37640,
+      "unweighted_verts": 0,
+      "min_z_m": -0.0,
+      "issues": [],
+      "warnings": []
+    },
+    "nhanvat3_Rigged": {
+      "file": "/home/hatch/workspace/nhanvat23/nhanvat3_Rigged.glb",
+      "pass": true,
+      "bone_count": 21,
+      "vert_count": 38195,
+      "unweighted_verts": 0,
+      "min_z_m": 0.0,
+      "issues": [],
+      "warnings": []
+    },
+    "nhanvat3_robefix": {
+      "file": "/tmp/nhanvat3_Rigged_robefix2.glb",
+      "pass": true,
+      "bone_count": 21,
+      "vert_count": 38199,
+      "unweighted_verts": 0,
+      "min_z_m": 0.0,
+      "issues": [],
+      "warnings": []
+    },
+    "nhanvat3_accfix": {
+      "file": "/tmp/nhanvat3_Rigged_accfix2.glb",
+      "pass": true,
+      "bone_count": 21,
+      "vert_count": 38199,
+      "unweighted_verts": 0,
+      "min_z_m": 0.0,
+      "issues": [],
+      "warnings": []
+    },
+    "nhanvat3_combined": {
+      "file": "/tmp/nhanvat3_combined.glb",
+      "pass": true,
+      "bone_count": 21,
+      "vert_count": 38201,
+      "unweighted_verts": 0,
+      "min_z_m": -0.0,
+      "issues": [],
+      "warnings": []
+    }
+  },
+  "all_pass": true
+}

@@ -1,0 +1,164 @@
+# =============================================================================
+# UniRig skeleton preset: CHIBI 3DLAB-64  (chibi_3dlab64.yaml)
+# -----------------------------------------------------------------------------
+# For: chibi characters rigged to match the 3DLabTools STANDARD 64 structure
+# (the rig the user already used successfully for nhanvat2 / nhanvat3 after
+# the neck fix). 64 joints, modelled on 3DLabTools Standard 64, adapted for
+# chibi proportions (big head, short neck, long robe).
+#
+# Why this preset exists
+#   The Mixamo 21-bone rig maps only 19/23 roles in 3DLabTools (it has no
+#   bone named Chest, and Spine is ambiguous between two target candidates).
+#   The 3DLabTools Standard 64 rig maps 23/23 roles because it HAS a Chest
+#   bone, an UpperChest bone, TWO neck joints (Neck01/Neck02), twist joints,
+#   finger bones and detailed foot bones (Talus / Calcaneus / MidFoot /
+#   Ball). This preset gives UniRig the same joint set, so a UniRig rig
+#   built from it can retarget cleanly in 3DLabTools (and in Mixamo, which
+#   reads the same joints by their Mixamo-equivalent names — see the role
+#   map below).
+#
+# Structure (64 joints total)
+#   Spine (10): Root, Pelvis, Spine01, Spine02, Chest, UpperChest,
+#               Neck01, Neck02, Head, HeadTop
+#   Arms  (40): per side Shoulder, UpperArm, UpperArmTwist, Forearm,
+#               ForearmTwist, Hand (6) + fingers Thumb1/2/3, Index1/2/3,
+#               Middle1/2/3, Ring1/2/3, Pinky1/2 (14) = 20 per side.
+#               (Pinky has 2 segments — chibi hands are mitten-like; the
+#               full 3-segment pinky is in chibi_3dlab133.yaml.)
+#   Legs  (14): per side Thigh, Shin, Foot, Talus, Calcaneus, MidFoot,
+#               Ball (7).
+#   Total: 10 + 40 + 14 = 64.
+#
+# Chibi adaptations (vs a realistic 3DLabTools rig)
+#   - HeadTop ADDED (the chibi head is ~19% of height; a second head joint
+#     covers the crown so one head bone does not have to drive the whole
+#     head AND the upper chest).
+#   - Neck01 / Neck02 are kept (two neck joints, as in 3DLabTools) but the
+#     chibi neck is SHORT and buried: both neck joints sit in the short
+#     gap between UpperChest and Head. Do not expect a long visible neck.
+#   - Leg joints are placed by the robe proportion rule (hip 0.52H, knee
+#     0.28H, ankle 0.06H) when the robe hides the legs; after rigging, run
+#     fix_robe_skin.py so the hem follows the legs.
+#   - The twist joints (UpperArmTwist / ForearmTwist) correspond to
+#     3DLabTools' Twist joints (Twist01 / Twist02). They keep the forearm
+#     from collapsing when the arm rotates.
+#
+# Role map — how these bones map to 3DLabTools' 23 retarget roles
+#   (the 23 roles are the Mixamo 22 body joints + Chest):
+#   Role            -> bone(s) in this preset
+#   Pelvis/Hips     -> Pelvis
+#   Spine           -> Spine01
+#   Spine1          -> Spine02
+#   Spine2          -> Chest
+#   Chest           -> Chest            (the bone Mixamo lacks — this is
+#                                        why this preset maps 23/23)
+#   Neck            -> Neck01 (Neck02 is the extra upper-neck joint)
+#   Head            -> Head (HeadTop is the extra crown joint)
+#   Left/Right Shoulder -> Left/Right Shoulder
+#   Left/Right Arm      -> Left/Right UpperArm
+#   Left/Right ForeArm  -> Left/Right Forearm
+#   Left/Right Hand     -> Left/Right Hand
+#   Left/Right UpLeg    -> Left/Right Thigh
+#   Left/Right Leg      -> Left/Right Shin
+#   Left/Right Foot     -> Left/Right Foot
+#   Left/Right ToeBase  -> Left/Right Ball
+#   (extra, no direct role, but they support the roles above)
+#   UpperChest, Neck02, HeadTop, twists, fingers, Talus, Calcaneus,
+#   MidFoot — detail joints that make the retargeted motion smoother.
+#
+# Joint names: 3DLabTools-style (Root, Pelvis, Spine01, Chest, ...), NOT
+# Mixamo names. A tool that reads Mixamo names will not recognise these;
+# use the base chibi.yaml (Mixamo names) if Mixamo compatibility matters
+# more than the 3DLabTools role map.
+#
+# Joint order rule (UniRig Order.arrange_names): parents MUST appear before
+# their children. The order below is a valid topological order (verified by
+# validate_chibi_preset.py).
+#
+# HONEST LIMIT — NOT YET TESTED ON A REAL UNIRIG RUN
+#   Structural validation only (YAML parses, valid tree, no cycles).
+#   The UniRig model was TRAINED on skeletons with FEWER joints (Mixamo
+#   21-body / similar). Whether it can predict all 64 joints correctly —
+#   especially the finger bones, the twist joints and the detailed foot
+#   bones (Talus / Calcaneus / MidFoot / Ball) — is UNTESTED and uncertain.
+#   The model may merge or drop the fine joints (fingers, twists, foot
+#   detail) and produce a rig closer to 30 joints. Needs a Colab T4 UniRig
+#   run on a chibi mesh to confirm. Do NOT claim it works until that test
+#   passes. If the T4 test shows the model drops the fine joints, fall back
+#   to chibi.yaml (the lean base preset) — the body rig will still be valid,
+#   and the fine joints can be added afterwards in Blender.
+# =============================================================================
+
+parts_order: [body, head, hand]
+
+parts:
+  body: [
+    Root,
+    Pelvis,
+    Spine01,
+    Spine02,
+    Chest,
+    UpperChest,
+    Neck01,
+    Neck02,
+    LeftShoulder,
+    LeftUpperArm,
+    LeftUpperArmTwist,
+    LeftForearm,
+    LeftForearmTwist,
+    LeftHand,
+    RightShoulder,
+    RightUpperArm,
+    RightUpperArmTwist,
+    RightForearm,
+    RightForearmTwist,
+    RightHand,
+    LeftThigh,
+    LeftShin,
+    LeftFoot,
+    LeftTalus,
+    LeftCalcaneus,
+    LeftMidFoot,
+    LeftBall,
+    RightThigh,
+    RightShin,
+    RightFoot,
+    RightTalus,
+    RightCalcaneus,
+    RightMidFoot,
+    RightBall,
+  ]
+  head: [
+    Head,
+    HeadTop,
+  ]
+  hand: [
+    LeftThumb1,
+    LeftThumb2,
+    LeftThumb3,
+    LeftIndex1,
+    LeftIndex2,
+    LeftIndex3,
+    LeftMiddle1,
+    LeftMiddle2,
+    LeftMiddle3,
+    LeftRing1,
+    LeftRing2,
+    LeftRing3,
+    LeftPinky1,
+    LeftPinky2,
+    RightThumb1,
+    RightThumb2,
+    RightThumb3,
+    RightIndex1,
+    RightIndex2,
+    RightIndex3,
+    RightMiddle1,
+    RightMiddle2,
+    RightMiddle3,
+    RightRing1,
+    RightRing2,
+    RightRing3,
+    RightPinky1,
+    RightPinky2,
+  ]

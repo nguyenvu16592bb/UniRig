@@ -1,0 +1,111 @@
+# =============================================================================
+# UniRig skeleton preset: CHIBI TAIL  (chibi_tail.yaml)
+# -----------------------------------------------------------------------------
+# For: chibi characters WITH A TAIL (animal tail, demon tail, monkey tail).
+# The tail needs its own joints so it follows the hips and can wag/sway
+# instead of hanging stiffly or being dragged by a leg.
+#
+# Base: chibi.yaml (big head, no Neck, HeadTop). ADDS a 3-joint tail chain.
+#
+# What changed vs chibi.yaml (the base chibi preset) and why
+# -----------------------------------------------------------------------------
+# 1. TAIL CHAIN ADDED (3 joints, children of Hips).
+#    mixamorig:Tail1 -> mixamorig:Tail2 -> mixamorig:Tail3
+#    - Tail1 (tail base) is a child of Hips: the tail attaches at the
+#      pelvis / lower back, so it follows the hips (not a leg). When the
+#      character runs or turns, the tail base moves with the pelvis.
+#    - Tail2 (tail middle) is a child of Tail1; Tail3 (tail tip) is a
+#      child of Tail2. Three joints give the tail a smooth curve and let
+#      it wag (Tail1), sway (Tail2) and flick (Tail3) instead of swinging
+#      as one stiff stick.
+#    - The tail joints are listed at the END of the body part, after the
+#      legs. Their parent (Hips) is first in the list, so parent-before-
+#      child holds. Total: 25 body joints (22 + 3 tail) + 30 hand = 55.
+#    - Joint names use the mixamorig: prefix for consistency, even though
+#      Mixamo itself has no tail joints. If a downstream tool does not
+#      recognise the tail joints it simply ignores them; the body rig is
+#      unaffected.
+#    - After rigging, run fix_accessory_skin.py: it re-weights tail verts
+#      (behind the back at hip height) to the Hips bone, and the tail
+#      chain then drives the tail mesh.
+#
+# 2. HEAD / NECK / LEGS / HANDS: same as chibi.yaml (no Neck, HeadTop
+#    added, full 30-joint hand part, Mixamo leg names). The tail does not
+#    change the rest of the body.
+#
+# Joint order rule (UniRig Order.arrange_names): parents MUST appear before
+# their children. Tail1's parent Hips is first; Tail2 follows Tail1;
+# Tail3 follows Tail2. Valid order.
+#
+# HONEST LIMIT — NOT YET TESTED ON A REAL UNIRIG RUN
+#   Structural validation only (YAML parses, valid tree, no cycles).
+#   Needs a Colab T4 UniRig run on a tailed chibi mesh to confirm the
+#   model accepts the extra joints and places the tail chain on the tail
+#   (not on a leg or the robe). If the model ignores the tail joints, the
+#   rig still works as a normal chibi rig (the tail verts then follow the
+#   Hips bone via fix_accessory_skin.py). Do NOT claim it works until the
+#   T4 test passes.
+# =============================================================================
+
+parts_order: [body, hand]
+
+parts:
+  body: [
+    mixamorig:Hips,
+    mixamorig:Spine,
+    mixamorig:Spine1,
+    mixamorig:Spine2,
+    mixamorig:Head,
+    mixamorig:HeadTop,
+    mixamorig:LeftShoulder,
+    mixamorig:LeftArm,
+    mixamorig:LeftForeArm,
+    mixamorig:LeftHand,
+    mixamorig:RightShoulder,
+    mixamorig:RightArm,
+    mixamorig:RightForeArm,
+    mixamorig:RightHand,
+    mixamorig:LeftUpLeg,
+    mixamorig:LeftLeg,
+    mixamorig:LeftFoot,
+    mixamorig:LeftToeBase,
+    mixamorig:RightUpLeg,
+    mixamorig:RightLeg,
+    mixamorig:RightFoot,
+    mixamorig:RightToeBase,
+    mixamorig:Tail1,
+    mixamorig:Tail2,
+    mixamorig:Tail3,
+  ]
+  hand: [
+    mixamorig:LeftHandThumb1,
+    mixamorig:LeftHandThumb2,
+    mixamorig:LeftHandThumb3,
+    mixamorig:LeftHandIndex1,
+    mixamorig:LeftHandIndex2,
+    mixamorig:LeftHandIndex3,
+    mixamorig:LeftHandMiddle1,
+    mixamorig:LeftHandMiddle2,
+    mixamorig:LeftHandMiddle3,
+    mixamorig:LeftHandRing1,
+    mixamorig:LeftHandRing2,
+    mixamorig:LeftHandRing3,
+    mixamorig:LeftHandPinky1,
+    mixamorig:LeftHandPinky2,
+    mixamorig:LeftHandPinky3,
+    mixamorig:RightHandIndex1,
+    mixamorig:RightHandIndex2,
+    mixamorig:RightHandIndex3,
+    mixamorig:RightHandThumb1,
+    mixamorig:RightHandThumb2,
+    mixamorig:RightHandThumb3,
+    mixamorig:RightHandMiddle1,
+    mixamorig:RightHandMiddle2,
+    mixamorig:RightHandMiddle3,
+    mixamorig:RightHandRing1,
+    mixamorig:RightHandRing2,
+    mixamorig:RightHandRing3,
+    mixamorig:RightHandPinky1,
+    mixamorig:RightHandPinky2,
+    mixamorig:RightHandPinky3,
+  ]
