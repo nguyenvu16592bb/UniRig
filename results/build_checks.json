@@ -1,0 +1,58 @@
+{
+  "run_f5": {
+    "hips_y": -0.0566,
+    "hips_z": 0.2897,
+    "Ltoe_y": -0.0917,
+    "Ltoe_z": 0.0472,
+    "Rtoe_y": -0.2158,
+    "Rtoe_z": 0.1022,
+    "Lankle_z": 0.0713,
+    "Rankle_z": 0.0896
+  },
+  "run_f15": {
+    "hips_y": -0.0566,
+    "hips_z": 0.2888,
+    "Ltoe_y": -0.214,
+    "Ltoe_z": 0.0993,
+    "Rtoe_y": -0.0853,
+    "Rtoe_z": 0.0425,
+    "Lankle_z": 0.0877,
+    "Rankle_z": 0.07
+  },
+  "atk_f0": {
+    "chest_y": -0.0424,
+    "Rhand_y": -0.0713,
+    "Rhand_x": 0.2818,
+    "Rhand_z": 0.4138,
+    "Lhand_y": -0.038,
+    "Rhand_fwd_of_chest": -0.0289
+  },
+  "atk_f12": {
+    "chest_y": -0.0426,
+    "Rhand_y": -0.1945,
+    "Rhand_x": 0.2049,
+    "Rhand_z": 0.413,
+    "Lhand_y": 0.0942,
+    "Rhand_fwd_of_chest": -0.1519
+  },
+  "atk_f24": {
+    "chest_y": -0.0426,
+    "Rhand_y": 0.179,
+    "Rhand_x": 0.1669,
+    "Rhand_z": 0.55,
+    "Lhand_y": -0.1727,
+    "Rhand_fwd_of_chest": 0.2216
+  },
+  "atk_f36": {
+    "chest_y": -0.0426,
+    "Rhand_y": 0.179,
+    "Rhand_x": 0.1669,
+    "Rhand_z": 0.55,
+    "Lhand_y": -0.1727,
+    "Rhand_fwd_of_chest": 0.2216
+  },
+  "idle_hips_bob": {
+    "f0_z": 0.2648,
+    "f14_z": 0.2648
+  }
+}

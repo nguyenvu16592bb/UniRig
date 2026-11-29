@@ -1,0 +1,101 @@
+{
+  "file": "/tmp/nhanvat1_AutoTest_Anims.fbx",
+  "size_bytes": 3169788,
+  "armature": "Armature",
+  "bone_count": 30,
+  "bone_names": [
+    "bone_0",
+    "bone_1",
+    "bone_10",
+    "bone_11",
+    "bone_12",
+    "bone_13",
+    "bone_14",
+    "bone_15",
+    "bone_16",
+    "bone_17",
+    "bone_18",
+    "bone_19",
+    "bone_2",
+    "bone_20",
+    "bone_21",
+    "bone_22",
+    "bone_23",
+    "bone_24",
+    "bone_25",
+    "bone_26",
+    "bone_27",
+    "bone_28",
+    "bone_29",
+    "bone_3",
+    "bone_4",
+    "bone_5",
+    "bone_6",
+    "bone_7",
+    "bone_8",
+    "bone_9"
+  ],
+  "mesh": "tripo_node_3b2897b3-61d2-409d-9b02-f1a416d5c124",
+  "vert_count": 35146,
+  "actions": {
+    "Armature|Armature|Attack": {
+      "frames": [
+        1,
+        58
+      ],
+      "fcurves": 309
+    },
+    "Armature|Armature|Idle": {
+      "frames": [
+        1,
+        58
+      ],
+      "fcurves": 309
+    },
+    "Armature|Armature|Run": {
+      "frames": [
+        1,
+        20
+      ],
+      "fcurves": 309
+    }
+  },
+  "checks": {
+    "run_f6": {
+      "hips_y": -0.0566,
+      "Lankle_y": -0.0008,
+      "Lankle_z": 0.0474,
+      "Rankle_y": -0.161,
+      "Rankle_z": 0.0669,
+      "Ltoe_y": -0.0526,
+      "Rtoe_y": -0.2226
+    },
+    "run_f16": {
+      "hips_y": -0.0566,
+      "Lankle_y": -0.161,
+      "Lankle_z": 0.0669,
+      "Rankle_y": -0.0008,
+      "Rankle_z": 0.0474,
+      "Ltoe_y": -0.2226,
+      "Rtoe_y": -0.0526
+    },
+    "atk_f1": {
+      "chest_y": -0.0488,
+      "Rhand_y": 0.032,
+      "Rhand_fwd": 0.0808
+    },
+    "atk_f13": {
+      "chest_y": -0.0489,
+      "Rhand_y": -0.0265,
+      "Rhand_fwd": 0.0224
+    },
+    "atk_f25": {
+      "chest_y": -0.0489,
+      "Rhand_y": 0.1144,
+      "Rhand_z": 0.3643,
+      "Rhand_fwd": 0.1634
+    },
+    "idle_f1_mesh_min_z": -0.0065,
+    "idle_f1_mesh_max_z": 1.0
+  }
+}

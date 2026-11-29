@@ -1,0 +1,546 @@
+{
+ "thresholds": {
+  "max_stretch": 10.0,
+  "p95_stretch": 2.0,
+  "flyaway_verts": 0,
+  "note": "Self-defined from 3DLabTools observations, NOT official 3DLabTools standards."
+ },
+ "characters": [
+  {
+   "character": "nhanvat1",
+   "quadruped": false,
+   "poses": {
+    "T-pose": {
+     "max_stretch": 26.203,
+     "p95_stretch": 1.311,
+     "edges_over_2x": 2023,
+     "edges_over_5x": 329,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "A-pose": {
+     "max_stretch": 15.139,
+     "p95_stretch": 1.127,
+     "edges_over_2x": 955,
+     "edges_over_5x": 97,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Arms up": {
+     "max_stretch": 31.156,
+     "p95_stretch": 1.693,
+     "edges_over_2x": 3274,
+     "edges_over_5x": 566,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Arms forward": {
+     "max_stretch": 49.235,
+     "p95_stretch": 1.825,
+     "edges_over_2x": 3590,
+     "edges_over_5x": 490,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Arms crossed": {
+     "max_stretch": 9.429,
+     "p95_stretch": 1.128,
+     "edges_over_2x": 411,
+     "edges_over_5x": 9,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": true
+    },
+    "Squat": {
+     "max_stretch": 40.286,
+     "p95_stretch": 1.397,
+     "edges_over_2x": 1986,
+     "edges_over_5x": 337,
+     "min_z_m": 0.0786,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "One leg lift": {
+     "max_stretch": 42.965,
+     "p95_stretch": 1.135,
+     "edges_over_2x": 1450,
+     "edges_over_5x": 253,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Bend forward": {
+     "max_stretch": 9.98,
+     "p95_stretch": 1.005,
+     "edges_over_2x": 168,
+     "edges_over_5x": 6,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": true
+    },
+    "Twist": {
+     "max_stretch": 6.658,
+     "p95_stretch": 1.016,
+     "edges_over_2x": 100,
+     "edges_over_5x": 3,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": true
+    },
+    "Sit": {
+     "max_stretch": 42.965,
+     "p95_stretch": 1.506,
+     "edges_over_2x": 2462,
+     "edges_over_5x": 444,
+     "min_z_m": 0.0834,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Arms behind back": {
+     "max_stretch": 21.548,
+     "p95_stretch": 1.202,
+     "edges_over_2x": 931,
+     "edges_over_5x": 48,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Relaxed": {
+     "max_stretch": 1.0,
+     "p95_stretch": 1.0,
+     "edges_over_2x": 0,
+     "edges_over_5x": 0,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": true
+    }
+   },
+   "pass_count": 4,
+   "total": 12
+  },
+  {
+   "character": "nhanvat2_1",
+   "quadruped": false,
+   "poses": {
+    "T-pose": {
+     "max_stretch": 31.086,
+     "p95_stretch": 1.416,
+     "edges_over_2x": 2422,
+     "edges_over_5x": 496,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "A-pose": {
+     "max_stretch": 19.898,
+     "p95_stretch": 1.176,
+     "edges_over_2x": 1290,
+     "edges_over_5x": 210,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Arms up": {
+     "max_stretch": 29.736,
+     "p95_stretch": 1.609,
+     "edges_over_2x": 2863,
+     "edges_over_5x": 451,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Arms forward": {
+     "max_stretch": 32.023,
+     "p95_stretch": 1.653,
+     "edges_over_2x": 3101,
+     "edges_over_5x": 511,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Arms crossed": {
+     "max_stretch": 7.642,
+     "p95_stretch": 1.095,
+     "edges_over_2x": 341,
+     "edges_over_5x": 24,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": true
+    },
+    "Squat": {
+     "max_stretch": 29.179,
+     "p95_stretch": 1.488,
+     "edges_over_2x": 2248,
+     "edges_over_5x": 223,
+     "min_z_m": 0.1103,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "One leg lift": {
+     "max_stretch": 31.206,
+     "p95_stretch": 1.229,
+     "edges_over_2x": 1871,
+     "edges_over_5x": 262,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Bend forward": {
+     "max_stretch": 9.456,
+     "p95_stretch": 1.0,
+     "edges_over_2x": 160,
+     "edges_over_5x": 14,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": true
+    },
+    "Twist": {
+     "max_stretch": 6.193,
+     "p95_stretch": 1.0,
+     "edges_over_2x": 107,
+     "edges_over_5x": 4,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": true
+    },
+    "Sit": {
+     "max_stretch": 34.293,
+     "p95_stretch": 1.652,
+     "edges_over_2x": 3003,
+     "edges_over_5x": 384,
+     "min_z_m": 0.1295,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Arms behind back": {
+     "max_stretch": 16.308,
+     "p95_stretch": 1.202,
+     "edges_over_2x": 951,
+     "edges_over_5x": 80,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Relaxed": {
+     "max_stretch": 1.0,
+     "p95_stretch": 1.0,
+     "edges_over_2x": 0,
+     "edges_over_5x": 0,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": true
+    }
+   },
+   "pass_count": 4,
+   "total": 12
+  },
+  {
+   "character": "nhanvat3_1",
+   "quadruped": false,
+   "poses": {
+    "T-pose": {
+     "max_stretch": 74.124,
+     "p95_stretch": 1.844,
+     "edges_over_2x": 3895,
+     "edges_over_5x": 1121,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "A-pose": {
+     "max_stretch": 48.218,
+     "p95_stretch": 1.417,
+     "edges_over_2x": 2320,
+     "edges_over_5x": 653,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Arms up": {
+     "max_stretch": 38.007,
+     "p95_stretch": 1.891,
+     "edges_over_2x": 3941,
+     "edges_over_5x": 795,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Arms forward": {
+     "max_stretch": 85.982,
+     "p95_stretch": 2.32,
+     "edges_over_2x": 5402,
+     "edges_over_5x": 1432,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Arms crossed": {
+     "max_stretch": 22.947,
+     "p95_stretch": 1.14,
+     "edges_over_2x": 865,
+     "edges_over_5x": 172,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Squat": {
+     "max_stretch": 28.717,
+     "p95_stretch": 1.298,
+     "edges_over_2x": 1470,
+     "edges_over_5x": 138,
+     "min_z_m": 0.1134,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "One leg lift": {
+     "max_stretch": 34.594,
+     "p95_stretch": 1.102,
+     "edges_over_2x": 1174,
+     "edges_over_5x": 121,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Bend forward": {
+     "max_stretch": 25.062,
+     "p95_stretch": 1.15,
+     "edges_over_2x": 953,
+     "edges_over_5x": 165,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Twist": {
+     "max_stretch": 15.469,
+     "p95_stretch": 1.115,
+     "edges_over_2x": 531,
+     "edges_over_5x": 76,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Sit": {
+     "max_stretch": 34.594,
+     "p95_stretch": 1.409,
+     "edges_over_2x": 1979,
+     "edges_over_5x": 216,
+     "min_z_m": 0.1447,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Arms behind back": {
+     "max_stretch": 41.337,
+     "p95_stretch": 1.381,
+     "edges_over_2x": 2050,
+     "edges_over_5x": 502,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false
+    },
+    "Relaxed": {
+     "max_stretch": 1.0,
+     "p95_stretch": 1.0,
+     "edges_over_2x": 0,
+     "edges_over_5x": 0,
+     "min_z_m": 0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": true
+    }
+   },
+   "pass_count": 1,
+   "total": 12
+  },
+  {
+   "character": "soidown",
+   "quadruped": true,
+   "poses": {
+    "Standing 4 legs": {
+     "max_stretch": 1.0,
+     "p95_stretch": 1.0,
+     "edges_over_2x": 0,
+     "edges_over_5x": 0,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": true,
+     "biped_equivalent": "T-pose",
+     "note": "DIFFERENT \u2014 wolf has no T-pose; standing 4-legged stance"
+    },
+    "Front legs apart": {
+     "max_stretch": 13.516,
+     "p95_stretch": 1.067,
+     "edges_over_2x": 130,
+     "edges_over_5x": 10,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false,
+     "biped_equivalent": "A-pose",
+     "note": "DIFFERENT \u2014 front legs spread sideways instead of arms at 45 deg"
+    },
+    "Front legs raised": {
+     "max_stretch": 59.062,
+     "p95_stretch": 1.687,
+     "edges_over_2x": 3332,
+     "edges_over_5x": 684,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false,
+     "biped_equivalent": "Arms up",
+     "note": "ANALOGOUS \u2014 front limbs raised up (rearing)"
+    },
+    "Front legs forward": {
+     "max_stretch": 50.135,
+     "p95_stretch": 1.512,
+     "edges_over_2x": 2736,
+     "edges_over_5x": 495,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false,
+     "biped_equivalent": "Arms forward",
+     "note": "ANALOGOUS \u2014 front limbs reaching forward"
+    },
+    "Front legs crossed": {
+     "max_stretch": 16.929,
+     "p95_stretch": 1.048,
+     "edges_over_2x": 354,
+     "edges_over_5x": 32,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false,
+     "biped_equivalent": "Arms crossed",
+     "note": "ANALOGOUS \u2014 front limbs crossed"
+    },
+    "Crouch": {
+     "max_stretch": 34.107,
+     "p95_stretch": 1.448,
+     "edges_over_2x": 2153,
+     "edges_over_5x": 293,
+     "min_z_m": 0.0762,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false,
+     "biped_equivalent": "Squat",
+     "note": "ANALOGOUS \u2014 all 4 legs bend, body lowers"
+    },
+    "One front leg raised": {
+     "max_stretch": 63.048,
+     "p95_stretch": 1.134,
+     "edges_over_2x": 1839,
+     "edges_over_5x": 364,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false,
+     "biped_equivalent": "One leg lift",
+     "note": "ANALOGOUS \u2014 one front leg lifted"
+    },
+    "Head down": {
+     "max_stretch": 9.03,
+     "p95_stretch": 1.021,
+     "edges_over_2x": 424,
+     "edges_over_5x": 30,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": true,
+     "biped_equivalent": "Bend forward",
+     "note": "ANALOGOUS \u2014 neck/head bend down instead of spine bend"
+    },
+    "Twist": {
+     "max_stretch": 7.729,
+     "p95_stretch": 1.04,
+     "edges_over_2x": 258,
+     "edges_over_5x": 4,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": true,
+     "biped_equivalent": "Twist",
+     "note": "SAME \u2014 spine twist"
+    },
+    "Sit": {
+     "max_stretch": 32.812,
+     "p95_stretch": 1.242,
+     "edges_over_2x": 1670,
+     "edges_over_5x": 296,
+     "min_z_m": 0.0387,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false,
+     "biped_equivalent": "Sit",
+     "note": "ANALOGOUS \u2014 hind legs fold, front legs straight (dog sit)"
+    },
+    "Hind legs back": {
+     "max_stretch": 11.327,
+     "p95_stretch": 1.083,
+     "edges_over_2x": 250,
+     "edges_over_5x": 9,
+     "min_z_m": 0.0387,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": false,
+     "biped_equivalent": "Arms behind back",
+     "note": "DIFFERENT \u2014 hind legs extend back; no arms behind back"
+    },
+    "Relaxed": {
+     "max_stretch": 1.0,
+     "p95_stretch": 1.0,
+     "edges_over_2x": 0,
+     "edges_over_5x": 0,
+     "min_z_m": -0.0,
+     "flyaway_verts": 0,
+     "flyaway_idx": [],
+     "pass": true,
+     "biped_equivalent": "Relaxed",
+     "note": "SAME \u2014 rest pose"
+    }
+   },
+   "pass_count": 4,
+   "total": 12
+  }
+ ]
+}

@@ -1,0 +1,2252 @@
+{
+  "nhanvat2_1": {
+    "character": "nhanvat2_1",
+    "file": "/home/hatch/workspace/nhanvat2_1_UniRig_Round6_Anims.fbx",
+    "checks": {
+      "bone_count": {
+        "pass": true,
+        "expected": 30,
+        "actual": 30
+      },
+      "actions": {
+        "Idle": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Run": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Attack": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Slash": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Thrust": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Jab": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Cross": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Hook": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Uppercut": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Combo": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Walk": {
+          "pass": true,
+          "frames": [
+            1.0,
+            32.0
+          ],
+          "expected": [
+            1,
+            32
+          ]
+        },
+        "Jump": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Wave": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Bow": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Kick": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Dance": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Sit": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        }
+      },
+      "sword": {
+        "Slash": {
+          "pass": true,
+          "scale": 1.0,
+          "expected": 1.0
+        },
+        "Thrust": {
+          "pass": true,
+          "scale": 1.0000001192092896,
+          "expected": 1.0
+        },
+        "Jab": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Cross": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Hook": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Uppercut": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Combo": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Kick": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        }
+      },
+      "forward": {
+        "Attack": {
+          "pass": true,
+          "forward_m": 0.313
+        },
+        "Jab": {
+          "pass": true,
+          "forward_m": 0.2939
+        },
+        "Cross": {
+          "pass": true,
+          "forward_m": 0.3187
+        },
+        "Hook": {
+          "pass": true,
+          "forward_m": 0.2217
+        },
+        "Uppercut": {
+          "pass": true,
+          "forward_m": 0.2996
+        },
+        "Slash": {
+          "pass": true,
+          "forward_m": 0.2529
+        },
+        "Thrust": {
+          "pass": true,
+          "forward_m": 0.3135
+        },
+        "Kick": {
+          "pass": true,
+          "forward_m": 0.2316
+        }
+      },
+      "in_place": {
+        "Walk": {
+          "pass": true,
+          "net_m": 0.0,
+          "sway_m": 0.01
+        },
+        "Run": {
+          "pass": true,
+          "net_m": 0.0,
+          "sway_m": 0.02
+        }
+      },
+      "foot_planting": {
+        "Walk": {
+          "pass": true,
+          "slide_m": {
+            "L": 0.0128,
+            "R": 0.0128
+          }
+        },
+        "Run": {
+          "pass": true,
+          "slide_m": {
+            "L": 0.0127,
+            "R": 0.0181
+          }
+        }
+      },
+      "grounding": {
+        "Walk": {
+          "pass": true,
+          "feet": {
+            "R": {
+              "min_z_m": 0.0117,
+              "rest_z_m": 0.0274,
+              "sole_sink_m": -0.0157,
+              "pass": true
+            },
+            "L": {
+              "min_z_m": 0.0141,
+              "rest_z_m": 0.0443,
+              "sole_sink_m": -0.0302,
+              "pass": true
+            }
+          }
+        },
+        "Run": {
+          "pass": true,
+          "feet": {
+            "R": {
+              "min_z_m": 0.0206,
+              "rest_z_m": 0.0274,
+              "sole_sink_m": -0.0068,
+              "pass": true
+            },
+            "L": {
+              "min_z_m": 0.0209,
+              "rest_z_m": 0.0443,
+              "sole_sink_m": -0.0234,
+              "pass": true
+            }
+          }
+        }
+      },
+      "jump": {
+        "pass": true,
+        "rise_m": 0.15,
+        "return_err_m": 0.0
+      },
+      "run_limb_travel": {
+        "foot": 0.1657,
+        "hand": 0.2792,
+        "pass": true
+      },
+      "smoothness": {
+        "Idle": {
+          "max_step_deg": 0.36,
+          "max_jerk_deg_per_frame2": 0.14,
+          "smoothness_score": 99.2,
+          "pass": true
+        },
+        "Run": {
+          "max_step_deg": 12.97,
+          "max_jerk_deg_per_frame2": 6.96,
+          "smoothness_score": 68.5,
+          "pass": true
+        },
+        "Attack": {
+          "max_step_deg": 8.48,
+          "max_jerk_deg_per_frame2": 2.15,
+          "smoothness_score": 81.3,
+          "pass": true
+        },
+        "Slash": {
+          "max_step_deg": 7.56,
+          "max_jerk_deg_per_frame2": 3.34,
+          "smoothness_score": 82.2,
+          "pass": true
+        },
+        "Thrust": {
+          "max_step_deg": 6.71,
+          "max_jerk_deg_per_frame2": 1.98,
+          "smoothness_score": 85.0,
+          "pass": true
+        },
+        "Jab": {
+          "max_step_deg": 13.35,
+          "max_jerk_deg_per_frame2": 6.75,
+          "smoothness_score": 67.9,
+          "pass": true
+        },
+        "Cross": {
+          "max_step_deg": 14.79,
+          "max_jerk_deg_per_frame2": 7.38,
+          "smoothness_score": 64.5,
+          "pass": true
+        },
+        "Hook": {
+          "max_step_deg": 9.88,
+          "max_jerk_deg_per_frame2": 3.92,
+          "smoothness_score": 77.1,
+          "pass": true
+        },
+        "Uppercut": {
+          "max_step_deg": 10.13,
+          "max_jerk_deg_per_frame2": 3.95,
+          "smoothness_score": 76.6,
+          "pass": true
+        },
+        "Combo": {
+          "max_step_deg": 14.92,
+          "max_jerk_deg_per_frame2": 7.26,
+          "smoothness_score": 64.3,
+          "pass": true
+        },
+        "Walk": {
+          "max_step_deg": 6.59,
+          "max_jerk_deg_per_frame2": 3.6,
+          "smoothness_score": 83.9,
+          "pass": true
+        },
+        "Jump": {
+          "max_step_deg": 13.41,
+          "max_jerk_deg_per_frame2": 5.51,
+          "smoothness_score": 68.8,
+          "pass": true
+        },
+        "Wave": {
+          "max_step_deg": 9.83,
+          "max_jerk_deg_per_frame2": 4.04,
+          "smoothness_score": 77.1,
+          "pass": true
+        },
+        "Bow": {
+          "max_step_deg": 2.82,
+          "max_jerk_deg_per_frame2": 0.74,
+          "smoothness_score": 93.8,
+          "pass": true
+        },
+        "Kick": {
+          "max_step_deg": 10.37,
+          "max_jerk_deg_per_frame2": 4.83,
+          "smoothness_score": 75.4,
+          "pass": true
+        },
+        "Dance": {
+          "max_step_deg": 2.14,
+          "max_jerk_deg_per_frame2": 0.53,
+          "smoothness_score": 95.3,
+          "pass": true
+        },
+        "Sit": {
+          "max_step_deg": 3.77,
+          "max_jerk_deg_per_frame2": 0.67,
+          "smoothness_score": 91.9,
+          "pass": true
+        }
+      },
+      "loop_seams": {
+        "Idle": {
+          "seam_deg": 0.04,
+          "pass": true
+        },
+        "Run": {
+          "seam_deg": 0.056,
+          "pass": true
+        },
+        "Walk": {
+          "seam_deg": 0.056,
+          "pass": true
+        },
+        "Dance": {
+          "seam_deg": 0.0,
+          "pass": true
+        }
+      }
+    },
+    "clips": {
+      "Idle": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 99.2,
+        "max_step_deg": 0.36,
+        "max_jerk_deg_per_frame2": 0.14,
+        "loop_seam": true,
+        "seam_deg": 0.04,
+        "pass": true
+      },
+      "Run": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 68.5,
+        "max_step_deg": 12.97,
+        "max_jerk_deg_per_frame2": 6.96,
+        "loop_seam": true,
+        "seam_deg": 0.056,
+        "in_place": true,
+        "in_place_net_m": 0.0,
+        "in_place_sway_m": 0.02,
+        "grounding": true,
+        "ground_min_z_m": {
+          "R": 0.0206,
+          "L": 0.0209
+        },
+        "foot_planting": true,
+        "foot_slide_m": {
+          "L": 0.0127,
+          "R": 0.0181
+        },
+        "run_travel": true,
+        "run_foot_travel_m": 0.1657,
+        "run_hand_travel_m": 0.2792,
+        "pass": true
+      },
+      "Attack": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 81.3,
+        "max_step_deg": 8.48,
+        "max_jerk_deg_per_frame2": 2.15,
+        "forward": true,
+        "forward_m": 0.313,
+        "pass": true
+      },
+      "Slash": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 82.2,
+        "max_step_deg": 7.56,
+        "max_jerk_deg_per_frame2": 3.34,
+        "forward": true,
+        "forward_m": 0.2529,
+        "sword": true,
+        "sword_scale": 1.0,
+        "pass": true
+      },
+      "Thrust": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 85.0,
+        "max_step_deg": 6.71,
+        "max_jerk_deg_per_frame2": 1.98,
+        "forward": true,
+        "forward_m": 0.3135,
+        "sword": true,
+        "sword_scale": 1.0000001192092896,
+        "pass": true
+      },
+      "Jab": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 67.9,
+        "max_step_deg": 13.35,
+        "max_jerk_deg_per_frame2": 6.75,
+        "forward": true,
+        "forward_m": 0.2939,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Cross": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 64.5,
+        "max_step_deg": 14.79,
+        "max_jerk_deg_per_frame2": 7.38,
+        "forward": true,
+        "forward_m": 0.3187,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Hook": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 77.1,
+        "max_step_deg": 9.88,
+        "max_jerk_deg_per_frame2": 3.92,
+        "forward": true,
+        "forward_m": 0.2217,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Uppercut": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 76.6,
+        "max_step_deg": 10.13,
+        "max_jerk_deg_per_frame2": 3.95,
+        "forward": true,
+        "forward_m": 0.2996,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Combo": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 64.3,
+        "max_step_deg": 14.92,
+        "max_jerk_deg_per_frame2": 7.26,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Walk": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 83.9,
+        "max_step_deg": 6.59,
+        "max_jerk_deg_per_frame2": 3.6,
+        "loop_seam": true,
+        "seam_deg": 0.056,
+        "in_place": true,
+        "in_place_net_m": 0.0,
+        "in_place_sway_m": 0.01,
+        "grounding": true,
+        "ground_min_z_m": {
+          "R": 0.0117,
+          "L": 0.0141
+        },
+        "foot_planting": true,
+        "foot_slide_m": {
+          "L": 0.0128,
+          "R": 0.0128
+        },
+        "pass": true
+      },
+      "Jump": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 68.8,
+        "max_step_deg": 13.41,
+        "max_jerk_deg_per_frame2": 5.51,
+        "jump": true,
+        "jump_rise_m": 0.15,
+        "pass": true
+      },
+      "Wave": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 77.1,
+        "max_step_deg": 9.83,
+        "max_jerk_deg_per_frame2": 4.04,
+        "pass": true
+      },
+      "Bow": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 93.8,
+        "max_step_deg": 2.82,
+        "max_jerk_deg_per_frame2": 0.74,
+        "pass": true
+      },
+      "Kick": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 75.4,
+        "max_step_deg": 10.37,
+        "max_jerk_deg_per_frame2": 4.83,
+        "forward": true,
+        "forward_m": 0.2316,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Dance": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 95.3,
+        "max_step_deg": 2.14,
+        "max_jerk_deg_per_frame2": 0.53,
+        "loop_seam": true,
+        "seam_deg": 0.0,
+        "pass": true
+      },
+      "Sit": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 91.9,
+        "max_step_deg": 3.77,
+        "max_jerk_deg_per_frame2": 0.67,
+        "pass": true
+      }
+    },
+    "pass": true,
+    "bone_count": 30,
+    "action_count": 17,
+    "rest_foot_z_m": {
+      "R": 0.0274,
+      "L": 0.0443
+    },
+    "clips_pass": "17/17"
+  },
+  "nhanvat3_1": {
+    "character": "nhanvat3_1",
+    "file": "/home/hatch/workspace/nhanvat3_1_UniRig_Round6_Anims.fbx",
+    "checks": {
+      "bone_count": {
+        "pass": true,
+        "expected": 35,
+        "actual": 35
+      },
+      "actions": {
+        "Idle": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Run": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Attack": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Slash": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Thrust": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Jab": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Cross": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Hook": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Uppercut": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Combo": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Walk": {
+          "pass": true,
+          "frames": [
+            1.0,
+            32.0
+          ],
+          "expected": [
+            1,
+            32
+          ]
+        },
+        "Jump": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Wave": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Bow": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Kick": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Dance": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Sit": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        }
+      },
+      "sword": {
+        "Slash": {
+          "pass": true,
+          "scale": 1.0000001192092896,
+          "expected": 1.0
+        },
+        "Thrust": {
+          "pass": true,
+          "scale": 1.0000001192092896,
+          "expected": 1.0
+        },
+        "Jab": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Cross": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Hook": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Uppercut": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Combo": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Kick": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        }
+      },
+      "forward": {
+        "Attack": {
+          "pass": true,
+          "forward_m": 0.2098
+        },
+        "Jab": {
+          "pass": true,
+          "forward_m": 0.1887
+        },
+        "Cross": {
+          "pass": true,
+          "forward_m": 0.2188
+        },
+        "Hook": {
+          "pass": true,
+          "forward_m": 0.0651
+        },
+        "Uppercut": {
+          "pass": true,
+          "forward_m": 0.2123
+        },
+        "Slash": {
+          "pass": true,
+          "forward_m": 0.1175
+        },
+        "Thrust": {
+          "pass": true,
+          "forward_m": 0.2175
+        },
+        "Kick": {
+          "pass": true,
+          "forward_m": 0.1132
+        }
+      },
+      "in_place": {
+        "Walk": {
+          "pass": true,
+          "net_m": 0.0,
+          "sway_m": 0.01
+        },
+        "Run": {
+          "pass": true,
+          "net_m": 0.0,
+          "sway_m": 0.02
+        }
+      },
+      "foot_planting": {
+        "Walk": {
+          "pass": true,
+          "slide_m": {
+            "L": 0.012,
+            "R": 0.0154
+          }
+        },
+        "Run": {
+          "pass": true,
+          "slide_m": {
+            "L": 0.0085,
+            "R": 0.0155
+          }
+        }
+      },
+      "grounding": {
+        "Walk": {
+          "pass": true,
+          "feet": {
+            "R": {
+              "min_z_m": 0.0408,
+              "rest_z_m": 0.0887,
+              "sole_sink_m": -0.0479,
+              "pass": true
+            },
+            "L": {
+              "min_z_m": 0.0459,
+              "rest_z_m": 0.0282,
+              "sole_sink_m": 0.0177,
+              "pass": true
+            }
+          }
+        },
+        "Run": {
+          "pass": true,
+          "feet": {
+            "R": {
+              "min_z_m": 0.0262,
+              "rest_z_m": 0.0887,
+              "sole_sink_m": -0.0625,
+              "pass": true
+            },
+            "L": {
+              "min_z_m": 0.0248,
+              "rest_z_m": 0.0282,
+              "sole_sink_m": -0.0034,
+              "pass": true
+            }
+          }
+        }
+      },
+      "jump": {
+        "pass": true,
+        "rise_m": 0.15,
+        "return_err_m": 0.0
+      },
+      "run_limb_travel": {
+        "foot": 0.2009,
+        "hand": 0.2672,
+        "pass": true
+      },
+      "smoothness": {
+        "Idle": {
+          "max_step_deg": 0.37,
+          "max_jerk_deg_per_frame2": 0.13,
+          "smoothness_score": 99.2,
+          "pass": true
+        },
+        "Run": {
+          "max_step_deg": 12.98,
+          "max_jerk_deg_per_frame2": 6.71,
+          "smoothness_score": 68.7,
+          "pass": true
+        },
+        "Attack": {
+          "max_step_deg": 8.48,
+          "max_jerk_deg_per_frame2": 2.15,
+          "smoothness_score": 81.3,
+          "pass": true
+        },
+        "Slash": {
+          "max_step_deg": 7.56,
+          "max_jerk_deg_per_frame2": 3.34,
+          "smoothness_score": 82.2,
+          "pass": true
+        },
+        "Thrust": {
+          "max_step_deg": 6.71,
+          "max_jerk_deg_per_frame2": 1.98,
+          "smoothness_score": 85.0,
+          "pass": true
+        },
+        "Jab": {
+          "max_step_deg": 13.35,
+          "max_jerk_deg_per_frame2": 6.75,
+          "smoothness_score": 67.9,
+          "pass": true
+        },
+        "Cross": {
+          "max_step_deg": 14.79,
+          "max_jerk_deg_per_frame2": 7.38,
+          "smoothness_score": 64.5,
+          "pass": true
+        },
+        "Hook": {
+          "max_step_deg": 9.88,
+          "max_jerk_deg_per_frame2": 3.92,
+          "smoothness_score": 77.1,
+          "pass": true
+        },
+        "Uppercut": {
+          "max_step_deg": 10.13,
+          "max_jerk_deg_per_frame2": 3.95,
+          "smoothness_score": 76.6,
+          "pass": true
+        },
+        "Combo": {
+          "max_step_deg": 14.92,
+          "max_jerk_deg_per_frame2": 7.26,
+          "smoothness_score": 64.3,
+          "pass": true
+        },
+        "Walk": {
+          "max_step_deg": 7.37,
+          "max_jerk_deg_per_frame2": 4.02,
+          "smoothness_score": 82.0,
+          "pass": true
+        },
+        "Jump": {
+          "max_step_deg": 13.41,
+          "max_jerk_deg_per_frame2": 5.51,
+          "smoothness_score": 68.8,
+          "pass": true
+        },
+        "Wave": {
+          "max_step_deg": 9.83,
+          "max_jerk_deg_per_frame2": 4.04,
+          "smoothness_score": 77.1,
+          "pass": true
+        },
+        "Bow": {
+          "max_step_deg": 2.82,
+          "max_jerk_deg_per_frame2": 0.74,
+          "smoothness_score": 93.8,
+          "pass": true
+        },
+        "Kick": {
+          "max_step_deg": 10.37,
+          "max_jerk_deg_per_frame2": 4.83,
+          "smoothness_score": 75.4,
+          "pass": true
+        },
+        "Dance": {
+          "max_step_deg": 2.14,
+          "max_jerk_deg_per_frame2": 0.53,
+          "smoothness_score": 95.3,
+          "pass": true
+        },
+        "Sit": {
+          "max_step_deg": 3.77,
+          "max_jerk_deg_per_frame2": 0.67,
+          "smoothness_score": 91.9,
+          "pass": true
+        }
+      },
+      "loop_seams": {
+        "Idle": {
+          "seam_deg": 0.0,
+          "pass": true
+        },
+        "Run": {
+          "seam_deg": 0.056,
+          "pass": true
+        },
+        "Walk": {
+          "seam_deg": 0.04,
+          "pass": true
+        },
+        "Dance": {
+          "seam_deg": 0.04,
+          "pass": true
+        }
+      }
+    },
+    "clips": {
+      "Idle": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 99.2,
+        "max_step_deg": 0.37,
+        "max_jerk_deg_per_frame2": 0.13,
+        "loop_seam": true,
+        "seam_deg": 0.0,
+        "pass": true
+      },
+      "Run": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 68.7,
+        "max_step_deg": 12.98,
+        "max_jerk_deg_per_frame2": 6.71,
+        "loop_seam": true,
+        "seam_deg": 0.056,
+        "in_place": true,
+        "in_place_net_m": 0.0,
+        "in_place_sway_m": 0.02,
+        "grounding": true,
+        "ground_min_z_m": {
+          "R": 0.0262,
+          "L": 0.0248
+        },
+        "foot_planting": true,
+        "foot_slide_m": {
+          "L": 0.0085,
+          "R": 0.0155
+        },
+        "run_travel": true,
+        "run_foot_travel_m": 0.2009,
+        "run_hand_travel_m": 0.2672,
+        "pass": true
+      },
+      "Attack": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 81.3,
+        "max_step_deg": 8.48,
+        "max_jerk_deg_per_frame2": 2.15,
+        "forward": true,
+        "forward_m": 0.2098,
+        "pass": true
+      },
+      "Slash": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 82.2,
+        "max_step_deg": 7.56,
+        "max_jerk_deg_per_frame2": 3.34,
+        "forward": true,
+        "forward_m": 0.1175,
+        "sword": true,
+        "sword_scale": 1.0000001192092896,
+        "pass": true
+      },
+      "Thrust": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 85.0,
+        "max_step_deg": 6.71,
+        "max_jerk_deg_per_frame2": 1.98,
+        "forward": true,
+        "forward_m": 0.2175,
+        "sword": true,
+        "sword_scale": 1.0000001192092896,
+        "pass": true
+      },
+      "Jab": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 67.9,
+        "max_step_deg": 13.35,
+        "max_jerk_deg_per_frame2": 6.75,
+        "forward": true,
+        "forward_m": 0.1887,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Cross": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 64.5,
+        "max_step_deg": 14.79,
+        "max_jerk_deg_per_frame2": 7.38,
+        "forward": true,
+        "forward_m": 0.2188,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Hook": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 77.1,
+        "max_step_deg": 9.88,
+        "max_jerk_deg_per_frame2": 3.92,
+        "forward": true,
+        "forward_m": 0.0651,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Uppercut": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 76.6,
+        "max_step_deg": 10.13,
+        "max_jerk_deg_per_frame2": 3.95,
+        "forward": true,
+        "forward_m": 0.2123,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Combo": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 64.3,
+        "max_step_deg": 14.92,
+        "max_jerk_deg_per_frame2": 7.26,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Walk": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 82.0,
+        "max_step_deg": 7.37,
+        "max_jerk_deg_per_frame2": 4.02,
+        "loop_seam": true,
+        "seam_deg": 0.04,
+        "in_place": true,
+        "in_place_net_m": 0.0,
+        "in_place_sway_m": 0.01,
+        "grounding": true,
+        "ground_min_z_m": {
+          "R": 0.0408,
+          "L": 0.0459
+        },
+        "foot_planting": true,
+        "foot_slide_m": {
+          "L": 0.012,
+          "R": 0.0154
+        },
+        "pass": true
+      },
+      "Jump": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 68.8,
+        "max_step_deg": 13.41,
+        "max_jerk_deg_per_frame2": 5.51,
+        "jump": true,
+        "jump_rise_m": 0.15,
+        "pass": true
+      },
+      "Wave": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 77.1,
+        "max_step_deg": 9.83,
+        "max_jerk_deg_per_frame2": 4.04,
+        "pass": true
+      },
+      "Bow": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 93.8,
+        "max_step_deg": 2.82,
+        "max_jerk_deg_per_frame2": 0.74,
+        "pass": true
+      },
+      "Kick": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 75.4,
+        "max_step_deg": 10.37,
+        "max_jerk_deg_per_frame2": 4.83,
+        "forward": true,
+        "forward_m": 0.1132,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Dance": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 95.3,
+        "max_step_deg": 2.14,
+        "max_jerk_deg_per_frame2": 0.53,
+        "loop_seam": true,
+        "seam_deg": 0.04,
+        "pass": true
+      },
+      "Sit": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 91.9,
+        "max_step_deg": 3.77,
+        "max_jerk_deg_per_frame2": 0.67,
+        "pass": true
+      }
+    },
+    "pass": true,
+    "bone_count": 35,
+    "action_count": 17,
+    "rest_foot_z_m": {
+      "R": 0.0887,
+      "L": 0.0282
+    },
+    "clips_pass": "17/17"
+  },
+  "tripo_convert_soidown": {
+    "character": "tripo_convert_soidown",
+    "file": "/home/hatch/workspace/tripo_convert_soidown_UniRig_Round6_Anims.fbx",
+    "checks": {
+      "bone_count": {
+        "pass": true,
+        "expected": 27,
+        "actual": 27
+      },
+      "actions": {
+        "Idle": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Run": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Attack": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Slash": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Thrust": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Jab": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Cross": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Hook": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Uppercut": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Combo": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Walk": {
+          "pass": true,
+          "frames": [
+            1.0,
+            32.0
+          ],
+          "expected": [
+            1,
+            32
+          ]
+        },
+        "Jump": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Wave": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Bow": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Kick": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Dance": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Sit": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Walk4": {
+          "pass": true,
+          "frames": [
+            1.0,
+            32.0
+          ],
+          "expected": [
+            1,
+            32
+          ]
+        },
+        "Trot": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Gallop": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        }
+      },
+      "sword": {
+        "Slash": {
+          "pass": true,
+          "scale": 1.0000001192092896,
+          "expected": 1.0
+        },
+        "Thrust": {
+          "pass": true,
+          "scale": 1.0,
+          "expected": 1.0
+        },
+        "Jab": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Cross": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Hook": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Uppercut": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Combo": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Kick": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        }
+      },
+      "forward": {
+        "Attack": {
+          "pass": true,
+          "forward_m": 0.1488
+        },
+        "Jab": {
+          "pass": true,
+          "forward_m": 0.1078
+        },
+        "Cross": {
+          "pass": true,
+          "forward_m": 0.1395
+        },
+        "Hook": {
+          "pass": true,
+          "forward_m": 0.0762
+        },
+        "Uppercut": {
+          "pass": true,
+          "forward_m": 0.1177
+        },
+        "Slash": {
+          "pass": true,
+          "forward_m": 0.1378
+        },
+        "Thrust": {
+          "pass": true,
+          "forward_m": 0.1492
+        },
+        "Kick": {
+          "pass": true,
+          "forward_m": 0.1208
+        }
+      },
+      "in_place": {
+        "Walk": {
+          "pass": true,
+          "net_m": 0.0,
+          "sway_m": 0.01
+        },
+        "Run": {
+          "pass": true,
+          "net_m": 0.0,
+          "sway_m": 0.02991
+        },
+        "Walk4": {
+          "pass": true,
+          "net_m": 0.0,
+          "sway_m": 0.0
+        },
+        "Trot": {
+          "pass": true,
+          "net_m": 0.0,
+          "sway_m": 0.0
+        },
+        "Gallop": {
+          "pass": true,
+          "net_m": 0.0,
+          "sway_m": 0.0
+        }
+      },
+      "foot_planting": {
+        "Walk": {
+          "pass": false,
+          "slide_m": {
+            "L": 0.0267,
+            "R": 0.0098
+          }
+        },
+        "Run": {
+          "pass": true,
+          "slide_m": {
+            "L": 0.0144,
+            "R": 0.0144
+          }
+        }
+      },
+      "grounding": {
+        "Walk": {
+          "pass": true,
+          "feet": {
+            "R": {
+              "min_z_m": 0.0564,
+              "rest_z_m": 0.0886,
+              "sole_sink_m": -0.0322,
+              "pass": true
+            },
+            "L": {
+              "min_z_m": 0.0596,
+              "rest_z_m": 0.05,
+              "sole_sink_m": 0.0096,
+              "pass": true
+            }
+          }
+        },
+        "Run": {
+          "pass": true,
+          "feet": {
+            "R": {
+              "min_z_m": 0.0497,
+              "rest_z_m": 0.0886,
+              "sole_sink_m": -0.0389,
+              "pass": true
+            },
+            "L": {
+              "min_z_m": 0.0487,
+              "rest_z_m": 0.05,
+              "sole_sink_m": -0.0013,
+              "pass": true
+            }
+          }
+        },
+        "Walk4": {
+          "pass": true,
+          "feet": {
+            "R": {
+              "min_z_m": 0.0647,
+              "rest_z_m": 0.0886,
+              "sole_sink_m": -0.0239,
+              "pass": true
+            },
+            "L": {
+              "min_z_m": 0.0503,
+              "rest_z_m": 0.05,
+              "sole_sink_m": 0.0003,
+              "pass": true
+            }
+          }
+        },
+        "Trot": {
+          "pass": true,
+          "feet": {
+            "R": {
+              "min_z_m": 0.0627,
+              "rest_z_m": 0.0886,
+              "sole_sink_m": -0.0259,
+              "pass": true
+            },
+            "L": {
+              "min_z_m": 0.0458,
+              "rest_z_m": 0.05,
+              "sole_sink_m": -0.0042,
+              "pass": true
+            }
+          }
+        },
+        "Gallop": {
+          "pass": true,
+          "feet": {
+            "R": {
+              "min_z_m": 0.0649,
+              "rest_z_m": 0.0886,
+              "sole_sink_m": -0.0237,
+              "pass": true
+            },
+            "L": {
+              "min_z_m": 0.0484,
+              "rest_z_m": 0.05,
+              "sole_sink_m": -0.0016,
+              "pass": true
+            }
+          }
+        }
+      },
+      "jump": {
+        "pass": true,
+        "rise_m": 0.15,
+        "return_err_m": 0.0
+      },
+      "run_limb_travel": {
+        "foot": 0.1808,
+        "hand": 0.1597,
+        "pass": true
+      },
+      "smoothness": {
+        "Idle": {
+          "max_step_deg": 1.83,
+          "max_jerk_deg_per_frame2": 0.45,
+          "smoothness_score": 96.0,
+          "pass": true
+        },
+        "Run": {
+          "max_step_deg": 14.04,
+          "max_jerk_deg_per_frame2": 6.83,
+          "smoothness_score": 66.5,
+          "pass": true
+        },
+        "Attack": {
+          "max_step_deg": 8.48,
+          "max_jerk_deg_per_frame2": 2.14,
+          "smoothness_score": 81.3,
+          "pass": true
+        },
+        "Slash": {
+          "max_step_deg": 7.56,
+          "max_jerk_deg_per_frame2": 3.34,
+          "smoothness_score": 82.2,
+          "pass": true
+        },
+        "Thrust": {
+          "max_step_deg": 6.71,
+          "max_jerk_deg_per_frame2": 1.98,
+          "smoothness_score": 85.0,
+          "pass": true
+        },
+        "Jab": {
+          "max_step_deg": 13.35,
+          "max_jerk_deg_per_frame2": 6.75,
+          "smoothness_score": 67.9,
+          "pass": true
+        },
+        "Cross": {
+          "max_step_deg": 14.79,
+          "max_jerk_deg_per_frame2": 7.38,
+          "smoothness_score": 64.5,
+          "pass": true
+        },
+        "Hook": {
+          "max_step_deg": 9.88,
+          "max_jerk_deg_per_frame2": 3.92,
+          "smoothness_score": 77.1,
+          "pass": true
+        },
+        "Uppercut": {
+          "max_step_deg": 10.13,
+          "max_jerk_deg_per_frame2": 3.95,
+          "smoothness_score": 76.6,
+          "pass": true
+        },
+        "Combo": {
+          "max_step_deg": 14.92,
+          "max_jerk_deg_per_frame2": 7.26,
+          "smoothness_score": 64.3,
+          "pass": true
+        },
+        "Walk": {
+          "max_step_deg": 8.11,
+          "max_jerk_deg_per_frame2": 4.42,
+          "smoothness_score": 80.3,
+          "pass": true
+        },
+        "Jump": {
+          "max_step_deg": 13.41,
+          "max_jerk_deg_per_frame2": 5.51,
+          "smoothness_score": 68.8,
+          "pass": true
+        },
+        "Wave": {
+          "max_step_deg": 9.83,
+          "max_jerk_deg_per_frame2": 4.04,
+          "smoothness_score": 77.1,
+          "pass": true
+        },
+        "Bow": {
+          "max_step_deg": 2.82,
+          "max_jerk_deg_per_frame2": 0.74,
+          "smoothness_score": 93.8,
+          "pass": true
+        },
+        "Kick": {
+          "max_step_deg": 13.79,
+          "max_jerk_deg_per_frame2": 7.52,
+          "smoothness_score": 66.4,
+          "pass": true
+        },
+        "Dance": {
+          "max_step_deg": 3.66,
+          "max_jerk_deg_per_frame2": 0.9,
+          "smoothness_score": 92.0,
+          "pass": true
+        },
+        "Sit": {
+          "max_step_deg": 5.55,
+          "max_jerk_deg_per_frame2": 1.29,
+          "smoothness_score": 87.9,
+          "pass": true
+        },
+        "Walk4": {
+          "max_step_deg": 4.73,
+          "max_jerk_deg_per_frame2": 1.82,
+          "smoothness_score": 89.1,
+          "pass": true
+        },
+        "Trot": {
+          "max_step_deg": 7.88,
+          "max_jerk_deg_per_frame2": 4.3,
+          "smoothness_score": 80.8,
+          "pass": true
+        },
+        "Gallop": {
+          "max_step_deg": 12.06,
+          "max_jerk_deg_per_frame2": 5.91,
+          "smoothness_score": 71.2,
+          "pass": true
+        }
+      },
+      "loop_seams": {
+        "Idle": {
+          "seam_deg": 0.04,
+          "pass": true
+        },
+        "Run": {
+          "seam_deg": 0.04,
+          "pass": true
+        },
+        "Walk": {
+          "seam_deg": 0.04,
+          "pass": true
+        },
+        "Dance": {
+          "seam_deg": 0.04,
+          "pass": true
+        },
+        "Walk4": {
+          "seam_deg": 0.04,
+          "pass": true
+        },
+        "Trot": {
+          "seam_deg": 0.04,
+          "pass": true
+        },
+        "Gallop": {
+          "seam_deg": 0.04,
+          "pass": true
+        }
+      }
+    },
+    "clips": {
+      "Idle": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 96.0,
+        "max_step_deg": 1.83,
+        "max_jerk_deg_per_frame2": 0.45,
+        "loop_seam": true,
+        "seam_deg": 0.04,
+        "pass": true
+      },
+      "Run": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 66.5,
+        "max_step_deg": 14.04,
+        "max_jerk_deg_per_frame2": 6.83,
+        "loop_seam": true,
+        "seam_deg": 0.04,
+        "in_place": true,
+        "in_place_net_m": 0.0,
+        "in_place_sway_m": 0.02991,
+        "grounding": true,
+        "ground_min_z_m": {
+          "R": 0.0497,
+          "L": 0.0487
+        },
+        "foot_planting": true,
+        "foot_slide_m": {
+          "L": 0.0144,
+          "R": 0.0144
+        },
+        "run_travel": true,
+        "run_foot_travel_m": 0.1808,
+        "run_hand_travel_m": 0.1597,
+        "pass": true
+      },
+      "Attack": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 81.3,
+        "max_step_deg": 8.48,
+        "max_jerk_deg_per_frame2": 2.14,
+        "forward": true,
+        "forward_m": 0.1488,
+        "pass": true
+      },
+      "Slash": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 82.2,
+        "max_step_deg": 7.56,
+        "max_jerk_deg_per_frame2": 3.34,
+        "forward": true,
+        "forward_m": 0.1378,
+        "sword": true,
+        "sword_scale": 1.0000001192092896,
+        "pass": true
+      },
+      "Thrust": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 85.0,
+        "max_step_deg": 6.71,
+        "max_jerk_deg_per_frame2": 1.98,
+        "forward": true,
+        "forward_m": 0.1492,
+        "sword": true,
+        "sword_scale": 1.0,
+        "pass": true
+      },
+      "Jab": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 67.9,
+        "max_step_deg": 13.35,
+        "max_jerk_deg_per_frame2": 6.75,
+        "forward": true,
+        "forward_m": 0.1078,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Cross": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 64.5,
+        "max_step_deg": 14.79,
+        "max_jerk_deg_per_frame2": 7.38,
+        "forward": true,
+        "forward_m": 0.1395,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Hook": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 77.1,
+        "max_step_deg": 9.88,
+        "max_jerk_deg_per_frame2": 3.92,
+        "forward": true,
+        "forward_m": 0.0762,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Uppercut": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 76.6,
+        "max_step_deg": 10.13,
+        "max_jerk_deg_per_frame2": 3.95,
+        "forward": true,
+        "forward_m": 0.1177,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Combo": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 64.3,
+        "max_step_deg": 14.92,
+        "max_jerk_deg_per_frame2": 7.26,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Walk": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 80.3,
+        "max_step_deg": 8.11,
+        "max_jerk_deg_per_frame2": 4.42,
+        "loop_seam": true,
+        "seam_deg": 0.04,
+        "in_place": true,
+        "in_place_net_m": 0.0,
+        "in_place_sway_m": 0.01,
+        "grounding": true,
+        "ground_min_z_m": {
+          "R": 0.0564,
+          "L": 0.0596
+        },
+        "foot_planting": false,
+        "foot_slide_m": {
+          "L": 0.0267,
+          "R": 0.0098
+        },
+        "pass": false
+      },
+      "Jump": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 68.8,
+        "max_step_deg": 13.41,
+        "max_jerk_deg_per_frame2": 5.51,
+        "jump": true,
+        "jump_rise_m": 0.15,
+        "pass": true
+      },
+      "Wave": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 77.1,
+        "max_step_deg": 9.83,
+        "max_jerk_deg_per_frame2": 4.04,
+        "pass": true
+      },
+      "Bow": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 93.8,
+        "max_step_deg": 2.82,
+        "max_jerk_deg_per_frame2": 0.74,
+        "pass": true
+      },
+      "Kick": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 66.4,
+        "max_step_deg": 13.79,
+        "max_jerk_deg_per_frame2": 7.52,
+        "forward": true,
+        "forward_m": 0.1208,
+        "sword": true,
+        "sword_scale": 0.0,
+        "pass": true
+      },
+      "Dance": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 92.0,
+        "max_step_deg": 3.66,
+        "max_jerk_deg_per_frame2": 0.9,
+        "loop_seam": true,
+        "seam_deg": 0.04,
+        "pass": true
+      },
+      "Sit": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 87.9,
+        "max_step_deg": 5.55,
+        "max_jerk_deg_per_frame2": 1.29,
+        "pass": true
+      },
+      "Walk4": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 89.1,
+        "max_step_deg": 4.73,
+        "max_jerk_deg_per_frame2": 1.82,
+        "loop_seam": true,
+        "seam_deg": 0.04,
+        "in_place": true,
+        "in_place_net_m": 0.0,
+        "in_place_sway_m": 0.0,
+        "grounding": true,
+        "ground_min_z_m": {
+          "R": 0.0647,
+          "L": 0.0503
+        },
+        "pass": true
+      },
+      "Trot": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 80.8,
+        "max_step_deg": 7.88,
+        "max_jerk_deg_per_frame2": 4.3,
+        "loop_seam": true,
+        "seam_deg": 0.04,
+        "in_place": true,
+        "in_place_net_m": 0.0,
+        "in_place_sway_m": 0.0,
+        "grounding": true,
+        "ground_min_z_m": {
+          "R": 0.0627,
+          "L": 0.0458
+        },
+        "pass": true
+      },
+      "Gallop": {
+        "frames": true,
+        "smoothness": true,
+        "smoothness_score": 71.2,
+        "max_step_deg": 12.06,
+        "max_jerk_deg_per_frame2": 5.91,
+        "loop_seam": true,
+        "seam_deg": 0.04,
+        "in_place": true,
+        "in_place_net_m": 0.0,
+        "in_place_sway_m": 0.0,
+        "grounding": true,
+        "ground_min_z_m": {
+          "R": 0.0649,
+          "L": 0.0484
+        },
+        "pass": true
+      }
+    },
+    "pass": false,
+    "bone_count": 27,
+    "action_count": 20,
+    "rest_foot_z_m": {
+      "R": 0.0886,
+      "L": 0.05
+    },
+    "clips_pass": "19/20"
+  }
+}

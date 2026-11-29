@@ -1,0 +1,428 @@
+{
+ "round": 5,
+ "scope": "control rig (IK/FK) + facial rig + 12-pose test",
+ "cancelled": "chibi_ultra200 / chibi_ultra300 presets CANCELLED per user 2026-11-29 ~12:31 (\"Khong nhieu xuong nhu the\")",
+ "honest_limits": [
+  "glTF does NOT store IK constraints \u2014 the exported ControlRig GLBs contain the control bones as joints (usable as handles, or in Blender by re-adding the constraint), but the IK constraint itself lives only in the .blend file.",
+  "Control rig and facial rig are Blender-side additions on the real UniRig skeleton, NOT UniRig AI output.",
+  "Soidown facial rig is approximate (wolf muzzle, not a human face).",
+  "12-pose PASS thresholds (max stretch < 10x, p95 < 2x, no flyaways) are self-defined from 3DLabTools observations, NOT official 3DLabTools standards.",
+  "Not tested on a real phone/studio."
+ ],
+ "control_rigs": [
+  {
+   "character": "nhanvat1",
+   "glb": "/home/hatch/workspace/UniRig/skeletons/nhanvat1_ControlRig.glb",
+   "glb_bytes": 2798540,
+   "blend": "/home/hatch/workspace/UniRig/skeletons/nhanvat1_ControlRig.blend",
+   "blend_bytes": 7952985,
+   "control_bones_in_glb": [
+    "CTRL_Root",
+    "CTRL_Hips",
+    "CTRL_Spine",
+    "CTRL_Head"
+   ],
+   "ik_target_bones_in_glb": [
+    "IK_Arm_R",
+    "Pole_Arm_R",
+    "IK_Arm_L",
+    "Pole_Arm_L",
+    "IK_Leg_R",
+    "Pole_Leg_R",
+    "IK_Leg_L",
+    "Pole_Leg_L"
+   ],
+   "fk_bones_in_glb": [
+    "FK_bone_5",
+    "FK_bone_6",
+    "FK_bone_7",
+    "FK_bone_8",
+    "FK_bone_13",
+    "FK_bone_14",
+    "FK_bone_15",
+    "FK_bone_16",
+    "FK_bone_22",
+    "FK_bone_23",
+    "FK_bone_24",
+    "FK_bone_25",
+    "FK_bone_26",
+    "FK_bone_27",
+    "FK_bone_28",
+    "FK_bone_29"
+   ],
+   "total_bones_in_glb": 58,
+   "ik_constraints_in_blend": [
+    {
+     "bone": "bone_6",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    },
+    {
+     "bone": "bone_14",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    },
+    {
+     "bone": "bone_23",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    },
+    {
+     "bone": "bone_27",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    }
+   ],
+   "ik_constraint_count": 4
+  },
+  {
+   "character": "nhanvat2_1",
+   "glb": "/home/hatch/workspace/UniRig/skeletons/nhanvat2_1_ControlRig.glb",
+   "glb_bytes": 3208800,
+   "blend": "/home/hatch/workspace/UniRig/skeletons/nhanvat2_1_ControlRig.blend",
+   "blend_bytes": 8368621,
+   "control_bones_in_glb": [
+    "CTRL_Root",
+    "CTRL_Hips",
+    "CTRL_Spine",
+    "CTRL_Head"
+   ],
+   "ik_target_bones_in_glb": [
+    "IK_Arm_R",
+    "Pole_Arm_R",
+    "IK_Arm_L",
+    "Pole_Arm_L",
+    "IK_Leg_R",
+    "Pole_Leg_R",
+    "IK_Leg_L",
+    "Pole_Leg_L"
+   ],
+   "fk_bones_in_glb": [
+    "FK_bone_4",
+    "FK_bone_5",
+    "FK_bone_6",
+    "FK_bone_7",
+    "FK_bone_12",
+    "FK_bone_13",
+    "FK_bone_14",
+    "FK_bone_15",
+    "FK_bone_21",
+    "FK_bone_22",
+    "FK_bone_23",
+    "FK_bone_24",
+    "FK_bone_25",
+    "FK_bone_26",
+    "FK_bone_27",
+    "FK_bone_28"
+   ],
+   "total_bones_in_glb": 57,
+   "ik_constraints_in_blend": [
+    {
+     "bone": "bone_5",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    },
+    {
+     "bone": "bone_13",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    },
+    {
+     "bone": "bone_22",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    },
+    {
+     "bone": "bone_26",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    }
+   ],
+   "ik_constraint_count": 4
+  },
+  {
+   "character": "nhanvat3_1",
+   "glb": "/home/hatch/workspace/UniRig/skeletons/nhanvat3_1_ControlRig.glb",
+   "glb_bytes": 3271460,
+   "blend": "/home/hatch/workspace/UniRig/skeletons/nhanvat3_1_ControlRig.blend",
+   "blend_bytes": 8569477,
+   "control_bones_in_glb": [
+    "CTRL_Root",
+    "CTRL_Hips",
+    "CTRL_Spine",
+    "CTRL_Head"
+   ],
+   "ik_target_bones_in_glb": [
+    "IK_Arm_R",
+    "Pole_Arm_R",
+    "IK_Arm_L",
+    "Pole_Arm_L",
+    "IK_Leg_R",
+    "Pole_Leg_R",
+    "IK_Leg_L",
+    "Pole_Leg_L"
+   ],
+   "fk_bones_in_glb": [
+    "FK_bone_6",
+    "FK_bone_7",
+    "FK_bone_8",
+    "FK_bone_9",
+    "FK_bone_16",
+    "FK_bone_17",
+    "FK_bone_18",
+    "FK_bone_19",
+    "FK_bone_26",
+    "FK_bone_27",
+    "FK_bone_28",
+    "FK_bone_29",
+    "FK_bone_30",
+    "FK_bone_31",
+    "FK_bone_32",
+    "FK_bone_33"
+   ],
+   "total_bones_in_glb": 62,
+   "ik_constraints_in_blend": [
+    {
+     "bone": "bone_7",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    },
+    {
+     "bone": "bone_17",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    },
+    {
+     "bone": "bone_27",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    },
+    {
+     "bone": "bone_31",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    }
+   ],
+   "ik_constraint_count": 4
+  },
+  {
+   "character": "soidown",
+   "glb": "/home/hatch/workspace/UniRig/skeletons/soidown_ControlRig.glb",
+   "glb_bytes": 3360668,
+   "blend": "/home/hatch/workspace/UniRig/skeletons/soidown_ControlRig.blend",
+   "blend_bytes": 8502265,
+   "control_bones_in_glb": [
+    "CTRL_Root",
+    "CTRL_Hips",
+    "CTRL_Spine",
+    "CTRL_Head"
+   ],
+   "ik_target_bones_in_glb": [
+    "IK_FL_R",
+    "Pole_FL_R",
+    "IK_FL_L",
+    "Pole_FL_L",
+    "IK_HL_R",
+    "Pole_HL_R",
+    "IK_HL_L",
+    "Pole_HL_L"
+   ],
+   "fk_bones_in_glb": [
+    "FK_bone_9",
+    "FK_bone_10",
+    "FK_bone_11",
+    "FK_bone_12",
+    "FK_bone_13",
+    "FK_bone_14",
+    "FK_bone_18",
+    "FK_bone_19",
+    "FK_bone_20",
+    "FK_bone_21",
+    "FK_bone_22",
+    "FK_bone_23",
+    "FK_bone_24",
+    "FK_bone_25"
+   ],
+   "total_bones_in_glb": 53,
+   "ik_constraints_in_blend": [
+    {
+     "bone": "bone_10",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    },
+    {
+     "bone": "bone_13",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    },
+    {
+     "bone": "bone_19",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    },
+    {
+     "bone": "bone_23",
+     "target": "Armature",
+     "pole_target": "Armature",
+     "chain_count": 2
+    }
+   ],
+   "ik_constraint_count": 4
+  }
+ ],
+ "face_rigs": [
+  {
+   "character": "nhanvat1",
+   "glb": "/home/hatch/workspace/UniRig/skeletons/nhanvat1_FaceRig.glb",
+   "glb_bytes": 2870580,
+   "blend": "/home/hatch/workspace/UniRig/skeletons/nhanvat1_FaceRig.blend",
+   "blend_bytes": 7969593,
+   "face_bones_in_glb": [
+    "Jaw",
+    "LeftEye",
+    "RightEye",
+    "LeftBrow",
+    "RightBrow",
+    "MouthLeft",
+    "MouthRight"
+   ],
+   "actions_in_glb": [
+    "Blink_Armature",
+    "OpenMouth_Armature",
+    "Smile_Armature"
+   ],
+   "jaw_test_move_m": 0.0021,
+   "jaw_test_pass": true
+  },
+  {
+   "character": "nhanvat2_1",
+   "glb": "/home/hatch/workspace/UniRig/skeletons/nhanvat2_1_FaceRig.glb",
+   "glb_bytes": 3278228,
+   "blend": "/home/hatch/workspace/UniRig/skeletons/nhanvat2_1_FaceRig.blend",
+   "blend_bytes": 8345949,
+   "face_bones_in_glb": [
+    "Jaw",
+    "LeftEye",
+    "RightEye",
+    "LeftBrow",
+    "RightBrow",
+    "MouthLeft",
+    "MouthRight"
+   ],
+   "actions_in_glb": [
+    "Blink_Armature",
+    "OpenMouth_Armature",
+    "Smile_Armature"
+   ],
+   "jaw_test_move_m": 0.0029,
+   "jaw_test_pass": true
+  },
+  {
+   "character": "nhanvat3_1",
+   "glb": "/home/hatch/workspace/UniRig/skeletons/nhanvat3_1_FaceRig.glb",
+   "glb_bytes": 3351288,
+   "blend": "/home/hatch/workspace/UniRig/skeletons/nhanvat3_1_FaceRig.blend",
+   "blend_bytes": 8551085,
+   "face_bones_in_glb": [
+    "Jaw",
+    "LeftEye",
+    "RightEye",
+    "LeftBrow",
+    "RightBrow",
+    "MouthLeft",
+    "MouthRight"
+   ],
+   "actions_in_glb": [
+    "Blink_Armature",
+    "OpenMouth_Armature",
+    "Smile_Armature"
+   ],
+   "jaw_test_move_m": 0.0032,
+   "jaw_test_pass": true
+  },
+  {
+   "character": "soidown",
+   "glb": "/home/hatch/workspace/UniRig/skeletons/soidown_FaceRig.glb",
+   "glb_bytes": 3424760,
+   "blend": "/home/hatch/workspace/UniRig/skeletons/soidown_FaceRig.blend",
+   "blend_bytes": 8491745,
+   "face_bones_in_glb": [
+    "Jaw",
+    "LeftEye",
+    "RightEye",
+    "LeftBrow",
+    "RightBrow",
+    "MouthLeft",
+    "MouthRight"
+   ],
+   "actions_in_glb": [
+    "Blink_Armature",
+    "OpenMouth_Armature",
+    "Smile_Armature"
+   ],
+   "jaw_test_move_m": 0.0025,
+   "jaw_test_pass": true
+  }
+ ],
+ "poses_12": {
+  "original": {
+   "nhanvat1": {
+    "pass": 4,
+    "total": 12,
+    "fixed_glb": null
+   },
+   "nhanvat2_1": {
+    "pass": 4,
+    "total": 12,
+    "fixed_glb": null
+   },
+   "nhanvat3_1": {
+    "pass": 1,
+    "total": 12,
+    "fixed_glb": null
+   },
+   "soidown": {
+    "pass": 4,
+    "total": 12,
+    "fixed_glb": null
+   }
+  },
+  "skin_smoothed": {
+   "nhanvat1": {
+    "pass": 5,
+    "total": 12,
+    "fixed_glb": "/home/hatch/workspace/UniRig/results/fixed/nhanvat1_pose12fix.glb"
+   },
+   "nhanvat2_1": {
+    "pass": 3,
+    "total": 12,
+    "fixed_glb": "/home/hatch/workspace/UniRig/results/fixed/nhanvat2_1_pose12fix.glb"
+   },
+   "nhanvat3_1": {
+    "pass": 1,
+    "total": 12,
+    "fixed_glb": "/home/hatch/workspace/UniRig/results/fixed/nhanvat3_1_pose12fix.glb"
+   },
+   "soidown": {
+    "pass": 7,
+    "total": 12,
+    "fixed_glb": "/home/hatch/workspace/UniRig/results/fixed/soidown_pose12fix.glb"
+   }
+  }
+ }
+}

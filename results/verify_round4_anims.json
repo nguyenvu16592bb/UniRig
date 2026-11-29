@@ -1,0 +1,1250 @@
+{
+  "nhanvat2_1": {
+    "character": "nhanvat2_1",
+    "file": "/home/hatch/workspace/nhanvat2_1_UniRig_Round4_Anims.fbx",
+    "checks": {
+      "bone_count": {
+        "pass": true,
+        "expected": 30,
+        "actual": 30
+      },
+      "actions": {
+        "Idle": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Run": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Attack": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Slash": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Thrust": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Jab": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Cross": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Hook": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Uppercut": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Combo": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Walk": {
+          "pass": true,
+          "frames": [
+            1.0,
+            32.0
+          ],
+          "expected": [
+            1,
+            32
+          ]
+        },
+        "Jump": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Wave": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Bow": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Kick": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Dance": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Sit": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        }
+      },
+      "sword": {
+        "Slash": {
+          "pass": true,
+          "scale": 1.0,
+          "expected": 1.0
+        },
+        "Thrust": {
+          "pass": true,
+          "scale": 1.0000001192092896,
+          "expected": 1.0
+        },
+        "Jab": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Cross": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Hook": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Uppercut": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Combo": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Kick": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        }
+      },
+      "forward": {
+        "Attack": {
+          "pass": true,
+          "forward_m": 0.2811
+        },
+        "Jab": {
+          "pass": true,
+          "forward_m": 0.2796
+        },
+        "Cross": {
+          "pass": true,
+          "forward_m": 0.3128
+        },
+        "Hook": {
+          "pass": true,
+          "forward_m": 0.1894
+        },
+        "Uppercut": {
+          "pass": true,
+          "forward_m": 0.3119
+        },
+        "Slash": {
+          "pass": true,
+          "forward_m": 0.2502
+        },
+        "Thrust": {
+          "pass": true,
+          "forward_m": 0.3125
+        },
+        "Kick": {
+          "pass": true,
+          "forward_m": 0.2525
+        }
+      },
+      "in_place": {
+        "Walk": {
+          "pass": true,
+          "drift_m": 0.0,
+          "dx_m": 0.0,
+          "dz_m": 0.0
+        },
+        "Run": {
+          "pass": true,
+          "drift_m": 0.0,
+          "dx_m": 0.0,
+          "dz_m": 0.0
+        }
+      },
+      "jump": {
+        "pass": true,
+        "rise_m": 0.15,
+        "return_err_m": 0.0
+      },
+      "run_limb_travel": {
+        "foot": 0.2299,
+        "hand": 0.2652,
+        "pass": true,
+        "ground_min_z_m": 0.001,
+        "ground_pass": true
+      },
+      "smoothness": {
+        "Idle": {
+          "max_step_deg": 0.37,
+          "pass": true
+        },
+        "Run": {
+          "max_step_deg": 8.86,
+          "pass": true
+        },
+        "Attack": {
+          "max_step_deg": 9.22,
+          "pass": true
+        },
+        "Slash": {
+          "max_step_deg": 5.25,
+          "pass": true
+        },
+        "Thrust": {
+          "max_step_deg": 6.76,
+          "pass": true
+        },
+        "Jab": {
+          "max_step_deg": 15.26,
+          "pass": true
+        },
+        "Cross": {
+          "max_step_deg": 18.66,
+          "pass": true
+        },
+        "Hook": {
+          "max_step_deg": 10.9,
+          "pass": true
+        },
+        "Uppercut": {
+          "max_step_deg": 10.97,
+          "pass": true
+        },
+        "Combo": {
+          "max_step_deg": 11.57,
+          "pass": true
+        },
+        "Walk": {
+          "max_step_deg": 3.05,
+          "pass": true
+        },
+        "Jump": {
+          "max_step_deg": 13.41,
+          "pass": true
+        },
+        "Wave": {
+          "max_step_deg": 9.83,
+          "pass": true
+        },
+        "Bow": {
+          "max_step_deg": 2.82,
+          "pass": true
+        },
+        "Kick": {
+          "max_step_deg": 10.37,
+          "pass": true
+        },
+        "Dance": {
+          "max_step_deg": 2.14,
+          "pass": true
+        },
+        "Sit": {
+          "max_step_deg": 3.77,
+          "pass": true
+        }
+      },
+      "loop_seams": {
+        "Idle": {
+          "seam_deg": 0.056,
+          "pass": true
+        },
+        "Run": {
+          "seam_deg": 0.056,
+          "pass": true
+        },
+        "Walk": {
+          "seam_deg": 0.056,
+          "pass": true
+        },
+        "Dance": {
+          "seam_deg": 0.056,
+          "pass": true
+        }
+      }
+    },
+    "pass": true,
+    "bone_count": 30,
+    "action_count": 17
+  },
+  "nhanvat3_1": {
+    "character": "nhanvat3_1",
+    "file": "/home/hatch/workspace/nhanvat3_1_UniRig_Round4_Anims.fbx",
+    "checks": {
+      "bone_count": {
+        "pass": true,
+        "expected": 35,
+        "actual": 35
+      },
+      "actions": {
+        "Idle": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Run": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Attack": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Slash": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Thrust": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Jab": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Cross": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Hook": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Uppercut": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Combo": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Walk": {
+          "pass": true,
+          "frames": [
+            1.0,
+            32.0
+          ],
+          "expected": [
+            1,
+            32
+          ]
+        },
+        "Jump": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Wave": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Bow": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Kick": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Dance": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Sit": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        }
+      },
+      "sword": {
+        "Slash": {
+          "pass": true,
+          "scale": 1.0000001192092896,
+          "expected": 1.0
+        },
+        "Thrust": {
+          "pass": true,
+          "scale": 1.0000001192092896,
+          "expected": 1.0
+        },
+        "Jab": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Cross": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Hook": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Uppercut": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Combo": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Kick": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        }
+      },
+      "forward": {
+        "Attack": {
+          "pass": true,
+          "forward_m": 0.187
+        },
+        "Jab": {
+          "pass": true,
+          "forward_m": 0.1739
+        },
+        "Cross": {
+          "pass": true,
+          "forward_m": 0.2207
+        },
+        "Hook": {
+          "pass": true,
+          "forward_m": 0.0401
+        },
+        "Uppercut": {
+          "pass": true,
+          "forward_m": 0.2279
+        },
+        "Slash": {
+          "pass": true,
+          "forward_m": 0.1179
+        },
+        "Thrust": {
+          "pass": true,
+          "forward_m": 0.2179
+        },
+        "Kick": {
+          "pass": true,
+          "forward_m": 0.1429
+        }
+      },
+      "in_place": {
+        "Walk": {
+          "pass": true,
+          "drift_m": 0.0,
+          "dx_m": 0.0,
+          "dz_m": 0.0
+        },
+        "Run": {
+          "pass": true,
+          "drift_m": 0.0,
+          "dx_m": 0.0,
+          "dz_m": 0.0
+        }
+      },
+      "jump": {
+        "pass": true,
+        "rise_m": 0.15,
+        "return_err_m": 0.0
+      },
+      "run_limb_travel": {
+        "foot": 0.2167,
+        "hand": 0.265,
+        "pass": true,
+        "ground_min_z_m": 0.0209,
+        "ground_pass": true
+      },
+      "smoothness": {
+        "Idle": {
+          "max_step_deg": 0.37,
+          "pass": true
+        },
+        "Run": {
+          "max_step_deg": 8.86,
+          "pass": true
+        },
+        "Attack": {
+          "max_step_deg": 9.22,
+          "pass": true
+        },
+        "Slash": {
+          "max_step_deg": 5.25,
+          "pass": true
+        },
+        "Thrust": {
+          "max_step_deg": 6.76,
+          "pass": true
+        },
+        "Jab": {
+          "max_step_deg": 15.26,
+          "pass": true
+        },
+        "Cross": {
+          "max_step_deg": 18.66,
+          "pass": true
+        },
+        "Hook": {
+          "max_step_deg": 10.9,
+          "pass": true
+        },
+        "Uppercut": {
+          "max_step_deg": 10.97,
+          "pass": true
+        },
+        "Combo": {
+          "max_step_deg": 11.57,
+          "pass": true
+        },
+        "Walk": {
+          "max_step_deg": 3.05,
+          "pass": true
+        },
+        "Jump": {
+          "max_step_deg": 13.41,
+          "pass": true
+        },
+        "Wave": {
+          "max_step_deg": 9.83,
+          "pass": true
+        },
+        "Bow": {
+          "max_step_deg": 2.82,
+          "pass": true
+        },
+        "Kick": {
+          "max_step_deg": 10.37,
+          "pass": true
+        },
+        "Dance": {
+          "max_step_deg": 2.14,
+          "pass": true
+        },
+        "Sit": {
+          "max_step_deg": 3.77,
+          "pass": true
+        }
+      },
+      "loop_seams": {
+        "Idle": {
+          "seam_deg": 0.056,
+          "pass": true
+        },
+        "Run": {
+          "seam_deg": 0.056,
+          "pass": true
+        },
+        "Walk": {
+          "seam_deg": 0.056,
+          "pass": true
+        },
+        "Dance": {
+          "seam_deg": 0.056,
+          "pass": true
+        }
+      }
+    },
+    "pass": true,
+    "bone_count": 35,
+    "action_count": 17
+  },
+  "tripo_convert_soidown": {
+    "character": "tripo_convert_soidown",
+    "file": "/home/hatch/workspace/tripo_convert_soidown_UniRig_Round4_Anims.fbx",
+    "checks": {
+      "bone_count": {
+        "pass": true,
+        "expected": 27,
+        "actual": 27
+      },
+      "actions": {
+        "Idle": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Run": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Attack": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Slash": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Thrust": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Jab": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Cross": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Hook": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Uppercut": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Combo": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Walk": {
+          "pass": true,
+          "frames": [
+            1.0,
+            32.0
+          ],
+          "expected": [
+            1,
+            32
+          ]
+        },
+        "Jump": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Wave": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Bow": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Kick": {
+          "pass": true,
+          "frames": [
+            1.0,
+            30.0
+          ],
+          "expected": [
+            1,
+            30
+          ]
+        },
+        "Dance": {
+          "pass": true,
+          "frames": [
+            1.0,
+            58.0
+          ],
+          "expected": [
+            1,
+            58
+          ]
+        },
+        "Sit": {
+          "pass": true,
+          "frames": [
+            1.0,
+            48.0
+          ],
+          "expected": [
+            1,
+            48
+          ]
+        },
+        "Walk4": {
+          "pass": true,
+          "frames": [
+            1.0,
+            32.0
+          ],
+          "expected": [
+            1,
+            32
+          ]
+        },
+        "Trot": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        },
+        "Gallop": {
+          "pass": true,
+          "frames": [
+            1.0,
+            20.0
+          ],
+          "expected": [
+            1,
+            20
+          ]
+        }
+      },
+      "sword": {
+        "Slash": {
+          "pass": true,
+          "scale": 1.0000001192092896,
+          "expected": 1.0
+        },
+        "Thrust": {
+          "pass": true,
+          "scale": 1.0000001192092896,
+          "expected": 1.0
+        },
+        "Jab": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Cross": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Hook": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Uppercut": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Combo": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        },
+        "Kick": {
+          "pass": true,
+          "scale": 0.0,
+          "expected": 0.0
+        }
+      },
+      "forward": {
+        "Attack": {
+          "pass": true,
+          "forward_m": 0.1561
+        },
+        "Jab": {
+          "pass": true,
+          "forward_m": 0.0975
+        },
+        "Cross": {
+          "pass": true,
+          "forward_m": 0.1569
+        },
+        "Hook": {
+          "pass": true,
+          "forward_m": 0.0661
+        },
+        "Uppercut": {
+          "pass": true,
+          "forward_m": 0.1341
+        },
+        "Slash": {
+          "pass": true,
+          "forward_m": 0.1409
+        },
+        "Thrust": {
+          "pass": true,
+          "forward_m": 0.1522
+        },
+        "Kick": {
+          "pass": true,
+          "forward_m": 0.1244
+        }
+      },
+      "in_place": {
+        "Walk": {
+          "pass": true,
+          "drift_m": 0.0,
+          "dx_m": 0.0,
+          "dz_m": 0.0
+        },
+        "Run": {
+          "pass": true,
+          "drift_m": 0.0,
+          "dx_m": 0.0,
+          "dz_m": 0.0
+        },
+        "Trot": {
+          "pass": true,
+          "drift_m": 0.0,
+          "dx_m": 0.0,
+          "dz_m": 0.0
+        },
+        "Gallop": {
+          "pass": true,
+          "drift_m": 0.0,
+          "dx_m": 0.0,
+          "dz_m": 0.0
+        }
+      },
+      "jump": {
+        "pass": true,
+        "rise_m": 0.15,
+        "return_err_m": 0.0
+      },
+      "run_limb_travel": {
+        "foot": 0.2163,
+        "hand": 0.1662,
+        "pass": true,
+        "ground_min_z_m": 0.0445,
+        "ground_pass": true
+      },
+      "smoothness": {
+        "Idle": {
+          "max_step_deg": 1.83,
+          "pass": true
+        },
+        "Run": {
+          "max_step_deg": 8.86,
+          "pass": true
+        },
+        "Attack": {
+          "max_step_deg": 9.22,
+          "pass": true
+        },
+        "Slash": {
+          "max_step_deg": 5.25,
+          "pass": true
+        },
+        "Thrust": {
+          "max_step_deg": 6.76,
+          "pass": true
+        },
+        "Jab": {
+          "max_step_deg": 15.26,
+          "pass": true
+        },
+        "Cross": {
+          "max_step_deg": 18.66,
+          "pass": true
+        },
+        "Hook": {
+          "max_step_deg": 10.9,
+          "pass": true
+        },
+        "Uppercut": {
+          "max_step_deg": 10.97,
+          "pass": true
+        },
+        "Combo": {
+          "max_step_deg": 11.57,
+          "pass": true
+        },
+        "Walk": {
+          "max_step_deg": 3.05,
+          "pass": true
+        },
+        "Jump": {
+          "max_step_deg": 13.41,
+          "pass": true
+        },
+        "Wave": {
+          "max_step_deg": 9.83,
+          "pass": true
+        },
+        "Bow": {
+          "max_step_deg": 2.82,
+          "pass": true
+        },
+        "Kick": {
+          "max_step_deg": 17.07,
+          "pass": true
+        },
+        "Dance": {
+          "max_step_deg": 3.66,
+          "pass": true
+        },
+        "Sit": {
+          "max_step_deg": 5.55,
+          "pass": true
+        },
+        "Walk4": {
+          "max_step_deg": 4.73,
+          "pass": true
+        },
+        "Trot": {
+          "max_step_deg": 7.88,
+          "pass": true
+        },
+        "Gallop": {
+          "max_step_deg": 12.06,
+          "pass": true
+        }
+      },
+      "loop_seams": {
+        "Idle": {
+          "seam_deg": 0.0,
+          "pass": true
+        },
+        "Run": {
+          "seam_deg": 0.0,
+          "pass": true
+        },
+        "Walk": {
+          "seam_deg": 0.0,
+          "pass": true
+        },
+        "Dance": {
+          "seam_deg": 0.0,
+          "pass": true
+        },
+        "Walk4": {
+          "seam_deg": 0.0,
+          "pass": true
+        },
+        "Trot": {
+          "seam_deg": 0.0,
+          "pass": true
+        },
+        "Gallop": {
+          "seam_deg": 0.0,
+          "pass": true
+        }
+      }
+    },
+    "pass": true,
+    "bone_count": 27,
+    "action_count": 20
+  }
+}

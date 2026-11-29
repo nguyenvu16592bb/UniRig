@@ -1,0 +1,219 @@
+{
+  "file": "/home/hatch/workspace/nhanvat1_UniRig_Anims.fbx",
+  "size_bytes": 3032748,
+  "armature": "Armature",
+  "bone_count": 30,
+  "bone_names": [
+    "bone_0",
+    "bone_1",
+    "bone_2",
+    "bone_3",
+    "bone_4",
+    "bone_5",
+    "bone_6",
+    "bone_7",
+    "bone_8",
+    "bone_9",
+    "bone_10",
+    "bone_11",
+    "bone_12",
+    "bone_13",
+    "bone_14",
+    "bone_15",
+    "bone_16",
+    "bone_17",
+    "bone_18",
+    "bone_19",
+    "bone_20",
+    "bone_21",
+    "bone_22",
+    "bone_23",
+    "bone_24",
+    "bone_25",
+    "bone_26",
+    "bone_27",
+    "bone_28",
+    "bone_29"
+  ],
+  "mesh": "tripo_node_3b2897b3-61d2-409d-9b02-f1a416d5c124",
+  "vert_count": 35146,
+  "poly_count": 50000,
+  "bbox_z": [
+    -0.0087,
+    0.9997
+  ],
+  "feet_min_z": -0.0087,
+  "modifiers": [
+    [
+      "Armature",
+      "ARMATURE"
+    ]
+  ],
+  "weighted_verts": 35146,
+  "materials": [
+    "tripo_mat_3b2897b3-61d2-409d-9b02-f1a416d5c124"
+  ],
+  "images": [
+    {
+      "name": "nhanvat1_glb_basecolor.png",
+      "packed": true,
+      "filepath": "/home/hatch/workspace/nhanvat1_UniRig_Anims.fbm/nhanvat1_glb_basecolor.png",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "nhanvat1_glb_normal.png",
+      "packed": true,
+      "filepath": "/home/hatch/workspace/nhanvat1_UniRig_Anims.fbm/nhanvat1_glb_normal.png",
+      "size": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "actions": {
+    "Attack": {
+      "fbx_name": "Armature|Armature|Attack",
+      "frames": [
+        1,
+        58
+      ],
+      "fcurves": 309
+    },
+    "Idle": {
+      "fbx_name": "Armature|Armature|Idle",
+      "frames": [
+        1,
+        58
+      ],
+      "fcurves": 309
+    },
+    "Run": {
+      "fbx_name": "Armature|Armature|Run",
+      "frames": [
+        1,
+        20
+      ],
+      "fcurves": 309
+    }
+  },
+  "checks": {
+    "run_f0": {
+      "hips_y": -0.0566,
+      "Lankle_y": -0.1058,
+      "Lankle_z": 0.0421,
+      "Rankle_y": -0.0722,
+      "Rankle_z": 0.0376,
+      "Ltoe_y": -0.1697,
+      "Ltoe_z": 0.0435,
+      "Rtoe_y": -0.1315,
+      "Rtoe_z": 0.0151
+    },
+    "run_f5": {
+      "hips_y": -0.0566,
+      "Lankle_y": -0.0463,
+      "Lankle_z": 0.0422,
+      "Rankle_y": -0.1511,
+      "Rankle_z": 0.0586,
+      "Ltoe_y": -0.1067,
+      "Ltoe_z": 0.0255,
+      "Rtoe_y": -0.214,
+      "Rtoe_z": 0.0703
+    },
+    "run_f10": {
+      "hips_y": -0.0566,
+      "Lankle_y": -0.0581,
+      "Lankle_z": 0.0374,
+      "Rankle_y": -0.1112,
+      "Rankle_z": 0.0427,
+      "Ltoe_y": -0.1149,
+      "Ltoe_z": 0.0096,
+      "Rtoe_y": -0.1751,
+      "Rtoe_z": 0.0437
+    },
+    "run_f15": {
+      "hips_y": -0.0566,
+      "Lankle_y": -0.1531,
+      "Lankle_z": 0.0597,
+      "Rankle_y": -0.0398,
+      "Rankle_z": 0.0418,
+      "Ltoe_y": -0.2158,
+      "Ltoe_z": 0.0723,
+      "Rtoe_y": -0.0989,
+      "Rtoe_z": 0.0214
+    },
+    "run_f19": {
+      "hips_y": -0.0566,
+      "Lankle_y": -0.1154,
+      "Lankle_z": 0.0436,
+      "Rankle_y": -0.0445,
+      "Rankle_z": 0.0382,
+      "Ltoe_y": -0.1794,
+      "Ltoe_z": 0.0436,
+      "Rtoe_y": -0.0982,
+      "Rtoe_z": 0.0056
+    },
+    "atk_f0": {
+      "chest_y": -0.0492,
+      "Rhand_y": -0.0528,
+      "Rhand_x": 0.2821,
+      "Rhand_z": 0.3826,
+      "Lhand_y": -0.0482,
+      "Rhand_fwd": -0.0036
+    },
+    "atk_f12": {
+      "chest_y": -0.0493,
+      "Rhand_y": -0.1777,
+      "Rhand_x": 0.2158,
+      "Rhand_z": 0.376,
+      "Lhand_y": 0.0805,
+      "Rhand_fwd": -0.1285
+    },
+    "atk_f24": {
+      "chest_y": -0.0493,
+      "Rhand_y": 0.1758,
+      "Rhand_x": 0.1653,
+      "Rhand_z": 0.5314,
+      "Lhand_y": -0.1812,
+      "Rhand_fwd": 0.2251
+    },
+    "atk_f36": {
+      "chest_y": -0.0493,
+      "Rhand_y": 0.1784,
+      "Rhand_x": 0.1578,
+      "Rhand_z": 0.5352,
+      "Lhand_y": -0.1863,
+      "Rhand_fwd": 0.2277
+    },
+    "atk_f57": {
+      "chest_y": -0.0492,
+      "Rhand_y": -0.0508,
+      "Rhand_x": 0.2826,
+      "Rhand_z": 0.3835,
+      "Lhand_y": -0.0491,
+      "Rhand_fwd": -0.0016
+    },
+    "idle_hips_z": {
+      "0": 0.2598,
+      "7": 0.2598,
+      "14": 0.2598,
+      "21": 0.2598,
+      "28": 0.2598,
+      "35": 0.2598,
+      "42": 0.2598,
+      "49": 0.2598,
+      "57": 0.2598
+    },
+    "idle_f0_mesh_min_z": -0.0087,
+    "idle_f0_mesh_max_z": 0.9991,
+    "run_mesh_min_z": {
+      "0": -0.0062,
+      "5": -0.0015,
+      "10": -0.0058,
+      "15": -0.0005,
+      "19": -0.0046
+    }
+  }
+}

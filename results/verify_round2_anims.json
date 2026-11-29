@@ -1,0 +1,410 @@
+{
+  "file": "/tmp/nhanvat1_Round2_Anims.fbx",
+  "size_bytes": 5892252,
+  "armature": "Armature",
+  "bone_count": 31,
+  "bone_names": [
+    "bone_0",
+    "bone_1",
+    "bone_10",
+    "bone_11",
+    "bone_12",
+    "bone_13",
+    "bone_14",
+    "bone_15",
+    "bone_16",
+    "bone_17",
+    "bone_18",
+    "bone_19",
+    "bone_2",
+    "bone_20",
+    "bone_21",
+    "bone_22",
+    "bone_23",
+    "bone_24",
+    "bone_25",
+    "bone_26",
+    "bone_27",
+    "bone_28",
+    "bone_29",
+    "bone_3",
+    "bone_4",
+    "bone_5",
+    "bone_6",
+    "bone_7",
+    "bone_8",
+    "bone_9",
+    "bone_sword"
+  ],
+  "mesh": "tripo_node_3b2897b3-61d2-409d-9b02-f1a416d5c124",
+  "vert_count": 35146,
+  "sword": "Sword",
+  "sword_verts": 37,
+  "actions": {
+    "Attack": {
+      "frames": [
+        1,
+        58
+      ],
+      "fcurves": 319
+    },
+    "Bow": {
+      "frames": [
+        1,
+        48
+      ],
+      "fcurves": 319
+    },
+    "Combo": {
+      "frames": [
+        1,
+        58
+      ],
+      "fcurves": 319
+    },
+    "Cross": {
+      "frames": [
+        1,
+        20
+      ],
+      "fcurves": 319
+    },
+    "Hook": {
+      "frames": [
+        1,
+        30
+      ],
+      "fcurves": 319
+    },
+    "Idle": {
+      "frames": [
+        1,
+        58
+      ],
+      "fcurves": 319
+    },
+    "Jab": {
+      "frames": [
+        1,
+        20
+      ],
+      "fcurves": 319
+    },
+    "Jump": {
+      "frames": [
+        1,
+        30
+      ],
+      "fcurves": 319
+    },
+    "Run": {
+      "frames": [
+        1,
+        20
+      ],
+      "fcurves": 319
+    },
+    "Slash": {
+      "frames": [
+        1,
+        48
+      ],
+      "fcurves": 319
+    },
+    "Thrust": {
+      "frames": [
+        1,
+        48
+      ],
+      "fcurves": 319
+    },
+    "Uppercut": {
+      "frames": [
+        1,
+        30
+      ],
+      "fcurves": 319
+    },
+    "Walk": {
+      "frames": [
+        1,
+        32
+      ],
+      "fcurves": 319
+    },
+    "Wave": {
+      "frames": [
+        1,
+        48
+      ],
+      "fcurves": 319
+    }
+  },
+  "checks": {
+    "Attack_f24_fwd": 0.163,
+    "Jab_f10_fwd": 0.1774,
+    "Cross_f10_fwd": 0.1889,
+    "Hook_f14_fwd": 0.0531,
+    "Uppercut_f14_fwd": 0.1575,
+    "Combo_f16_fwd": 0.1782,
+    "Combo_f32_fwd": 0.1937,
+    "Combo_f48_fwd": 0.0508,
+    "Thrust_f24_fwd": 0.1885,
+    "Slash_f0_sword": {
+      "hand_to_sword_min_m": 0.0528,
+      "sword_bbox_diag_m": 0.5211,
+      "tip": [
+        -0.051,
+        0.3327,
+        0.0146
+      ]
+    },
+    "Slash_f8_sword": {
+      "hand_to_sword_min_m": 0.0528,
+      "sword_bbox_diag_m": 0.5206,
+      "tip": [
+        -0.0153,
+        0.4009,
+        0.1348
+      ]
+    },
+    "Slash_f16_sword": {
+      "hand_to_sword_min_m": 0.0528,
+      "sword_bbox_diag_m": 0.5224,
+      "tip": [
+        -0.1762,
+        0.2496,
+        -0.0391
+      ]
+    },
+    "Slash_f24_sword": {
+      "hand_to_sword_min_m": 0.0528,
+      "sword_bbox_diag_m": 0.5083,
+      "tip": [
+        -0.0725,
+        0.0034,
+        -0.1898
+      ]
+    },
+    "Slash_f32_sword": {
+      "hand_to_sword_min_m": 0.0528,
+      "sword_bbox_diag_m": 0.5103,
+      "tip": [
+        -0.0405,
+        0.0708,
+        -0.1786
+      ]
+    },
+    "Slash_f40_sword": {
+      "hand_to_sword_min_m": 0.0528,
+      "sword_bbox_diag_m": 0.5177,
+      "tip": [
+        0.03,
+        0.3304,
+        -0.0139
+      ]
+    },
+    "Slash_f47_sword": {
+      "hand_to_sword_min_m": 0.0528,
+      "sword_bbox_diag_m": 0.521,
+      "tip": [
+        -0.0483,
+        0.3334,
+        0.0147
+      ]
+    },
+    "Thrust_f0_sword": {
+      "hand_to_sword_min_m": 0.0528,
+      "sword_bbox_diag_m": 0.5211,
+      "tip": [
+        -0.051,
+        0.3327,
+        0.0146
+      ]
+    },
+    "Thrust_f8_sword": {
+      "hand_to_sword_min_m": 0.0528,
+      "sword_bbox_diag_m": 0.5178,
+      "tip": [
+        -0.0075,
+        0.4167,
+        0.1876
+      ]
+    },
+    "Thrust_f16_sword": {
+      "hand_to_sword_min_m": 0.0528,
+      "sword_bbox_diag_m": 0.516,
+      "tip": [
+        -0.0029,
+        0.2864,
+        -0.0747
+      ]
+    },
+    "Thrust_f24_sword": {
+      "hand_to_sword_min_m": 0.0528,
+      "sword_bbox_diag_m": 0.5179,
+      "tip": [
+        0.0806,
+        0.3404,
+        -0.099
+      ]
+    },
+    "Thrust_f32_sword": {
+      "hand_to_sword_min_m": 0.0528,
+      "sword_bbox_diag_m": 0.518,
+      "tip": [
+        0.0808,
+        0.342,
+        -0.0982
+      ]
+    },
+    "Thrust_f40_sword": {
+      "hand_to_sword_min_m": 0.0528,
+      "sword_bbox_diag_m": 0.5191,
+      "tip": [
+        -0.0436,
+        0.3096,
+        -0.0426
+      ]
+    },
+    "Thrust_f47_sword": {
+      "hand_to_sword_min_m": 0.0528,
+      "sword_bbox_diag_m": 0.5211,
+      "tip": [
+        -0.0513,
+        0.3326,
+        0.0144
+      ]
+    },
+    "Jab_f10_sword_hidden": 0.0,
+    "Cross_f10_sword_hidden": 0.0,
+    "Hook_f14_sword_hidden": 0.0,
+    "Uppercut_f14_sword_hidden": 0.0,
+    "Combo_f32_sword_hidden": 0.0,
+    "Walk_hips_drift": {
+      "x_range_m": 0.0,
+      "y_range_m": 0.0,
+      "z_values": [
+        0.2598,
+        0.2598,
+        0.2598,
+        0.2598,
+        0.2598
+      ]
+    },
+    "Run_hips_drift": {
+      "x_range_m": 0.0,
+      "y_range_m": 0.0,
+      "z_values": [
+        0.2598,
+        0.2598,
+        0.2598,
+        0.2598,
+        0.2598
+      ]
+    },
+    "jump_hips_z": {
+      "1": 0.2598,
+      "8": 0.1798,
+      "15": 0.4098,
+      "22": 0.2098,
+      "30": 0.2598
+    },
+    "Walk_hips_bob_z": [
+      0.2598,
+      0.2604,
+      0.2621,
+      0.2645,
+      0.2673,
+      0.2701,
+      0.2725,
+      0.2742,
+      0.2748,
+      0.2742,
+      0.2725,
+      0.2701,
+      0.2673,
+      0.2645,
+      0.2621,
+      0.2604,
+      0.2598,
+      0.2604,
+      0.2621,
+      0.2645,
+      0.2673,
+      0.2701,
+      0.2725,
+      0.2742,
+      0.2748,
+      0.274,
+      0.2718,
+      0.2689,
+      0.2657,
+      0.2628,
+      0.2606,
+      0.2598
+    ],
+    "Run_hips_bob_z": [
+      0.2598,
+      0.2629,
+      0.2704,
+      0.2792,
+      0.2867,
+      0.2898,
+      0.2867,
+      0.2792,
+      0.2704,
+      0.2629,
+      0.2598,
+      0.2629,
+      0.2704,
+      0.2792,
+      0.2867,
+      0.2898,
+      0.2851,
+      0.2748,
+      0.2645,
+      0.2598
+    ],
+    "Idle_seam": {
+      "max_step_deg": 0.366,
+      "seam_pos_deg": 0.0,
+      "frames": [
+        1,
+        58
+      ]
+    },
+    "Run_seam": {
+      "max_step_deg": 8.863,
+      "seam_pos_deg": 0.0,
+      "frames": [
+        1,
+        20
+      ]
+    },
+    "Walk_seam": {
+      "max_step_deg": 3.049,
+      "seam_pos_deg": 0.0,
+      "frames": [
+        1,
+        32
+      ]
+    },
+    "smooth_Attack": 9.224,
+    "smooth_Bow": 2.824,
+    "smooth_Combo": 11.571,
+    "smooth_Cross": 18.656,
+    "smooth_Hook": 10.904,
+    "smooth_Idle": 0.366,
+    "smooth_Jab": 15.264,
+    "smooth_Jump": 13.414,
+    "smooth_Run": 8.863,
+    "smooth_Slash": 5.249,
+    "smooth_Thrust": 6.763,
+    "smooth_Uppercut": 10.975,
+    "smooth_Walk": 3.049,
+    "smooth_Wave": 9.831,
+    "idle_mesh_min_z": -0.0048,
+    "idle_mesh_max_z": 1.0
+  }
+}

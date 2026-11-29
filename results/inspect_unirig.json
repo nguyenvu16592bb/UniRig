@@ -1,0 +1,533 @@
+{
+  "file": "/home/hatch/workspace/UniRig/results/nhanvat1_rigged.glb",
+  "objects": [
+    {
+      "name": "Armature",
+      "type": "ARMATURE"
+    },
+    {
+      "name": "Icosphere",
+      "type": "MESH"
+    },
+    {
+      "name": "tripo_node_3b2897b3-61d2-409d-9b02-f1a416d5c124",
+      "type": "MESH"
+    }
+  ],
+  "armature": "Armature",
+  "bone_count": 30,
+  "bones": [
+    {
+      "name": "bone_0",
+      "parent": null,
+      "head_local": [
+        0.002,
+        -0.0566,
+        0.2324
+      ],
+      "tail_local": [
+        0.002,
+        -0.0566,
+        0.2598
+      ]
+    },
+    {
+      "name": "bone_1",
+      "parent": "bone_0",
+      "head_local": [
+        0.002,
+        -0.0566,
+        0.2598
+      ],
+      "tail_local": [
+        0.002,
+        -0.0566,
+        0.3224
+      ]
+    },
+    {
+      "name": "bone_2",
+      "parent": "bone_1",
+      "head_local": [
+        0.002,
+        -0.0605,
+        0.3223
+      ],
+      "tail_local": [
+        0.002,
+        -0.0605,
+        0.3809
+      ]
+    },
+    {
+      "name": "bone_3",
+      "parent": "bone_2",
+      "head_local": [
+        0.002,
+        -0.0605,
+        0.3809
+      ],
+      "tail_local": [
+        0.002,
+        -0.0488,
+        0.5059
+      ]
+    },
+    {
+      "name": "bone_4",
+      "parent": "bone_3",
+      "head_local": [
+        0.002,
+        -0.0488,
+        0.5059
+      ],
+      "tail_local": [
+        0.002,
+        -0.0451,
+        0.5457
+      ]
+    },
+    {
+      "name": "bone_5",
+      "parent": "bone_4",
+      "head_local": [
+        0.0332,
+        -0.0332,
+        0.4863
+      ],
+      "tail_local": [
+        0.123,
+        -0.0449,
+        0.4707
+      ]
+    },
+    {
+      "name": "bone_6",
+      "parent": "bone_5",
+      "head_local": [
+        0.123,
+        -0.0449,
+        0.4707
+      ],
+      "tail_local": [
+        0.1973,
+        -0.0566,
+        0.4004
+      ]
+    },
+    {
+      "name": "bone_7",
+      "parent": "bone_6",
+      "head_local": [
+        0.1973,
+        -0.0566,
+        0.4004
+      ],
+      "tail_local": [
+        0.2559,
+        -0.0879,
+        0.3535
+      ]
+    },
+    {
+      "name": "bone_8",
+      "parent": "bone_7",
+      "head_local": [
+        0.2559,
+        -0.0879,
+        0.3535
+      ],
+      "tail_local": [
+        0.2842,
+        -0.103,
+        0.3309
+      ]
+    },
+    {
+      "name": "bone_9",
+      "parent": "bone_8",
+      "head_local": [
+        0.291,
+        -0.0957,
+        0.334
+      ],
+      "tail_local": [
+        0.3145,
+        -0.1035,
+        0.3184
+      ]
+    },
+    {
+      "name": "bone_10",
+      "parent": "bone_9",
+      "head_local": [
+        0.3145,
+        -0.1035,
+        0.3184
+      ],
+      "tail_local": [
+        0.3379,
+        -0.1113,
+        0.3027
+      ]
+    },
+    {
+      "name": "bone_11",
+      "parent": "bone_8",
+      "head_local": [
+        0.2598,
+        -0.1191,
+        0.3301
+      ],
+      "tail_local": [
+        0.2637,
+        -0.1309,
+        0.3145
+      ]
+    },
+    {
+      "name": "bone_12",
+      "parent": "bone_11",
+      "head_local": [
+        0.2637,
+        -0.1309,
+        0.3145
+      ],
+      "tail_local": [
+        0.2676,
+        -0.1426,
+        0.2988
+      ]
+    },
+    {
+      "name": "bone_13",
+      "parent": "bone_4",
+      "head_local": [
+        -0.0293,
+        -0.0332,
+        0.4863
+      ],
+      "tail_local": [
+        -0.1191,
+        -0.0449,
+        0.4707
+      ]
+    },
+    {
+      "name": "bone_14",
+      "parent": "bone_13",
+      "head_local": [
+        -0.1191,
+        -0.0449,
+        0.4707
+      ],
+      "tail_local": [
+        -0.1934,
+        -0.0566,
+        0.4004
+      ]
+    },
+    {
+      "name": "bone_15",
+      "parent": "bone_14",
+      "head_local": [
+        -0.1934,
+        -0.0566,
+        0.4004
+      ],
+      "tail_local": [
+        -0.252,
+        -0.0879,
+        0.3535
+      ]
+    },
+    {
+      "name": "bone_16",
+      "parent": "bone_15",
+      "head_local": [
+        -0.252,
+        -0.0879,
+        0.3535
+      ],
+      "tail_local": [
+        -0.2803,
+        -0.103,
+        0.3309
+      ]
+    },
+    {
+      "name": "bone_17",
+      "parent": "bone_16",
+      "head_local": [
+        -0.2871,
+        -0.0957,
+        0.334
+      ],
+      "tail_local": [
+        -0.3105,
+        -0.1035,
+        0.3184
+      ]
+    },
+    {
+      "name": "bone_18",
+      "parent": "bone_17",
+      "head_local": [
+        -0.3105,
+        -0.1035,
+        0.3184
+      ],
+      "tail_local": [
+        -0.334,
+        -0.1113,
+        0.3027
+      ]
+    },
+    {
+      "name": "bone_19",
+      "parent": "bone_16",
+      "head_local": [
+        -0.2559,
+        -0.1191,
+        0.3301
+      ],
+      "tail_local": [
+        -0.2598,
+        -0.1309,
+        0.3145
+      ]
+    },
+    {
+      "name": "bone_20",
+      "parent": "bone_19",
+      "head_local": [
+        -0.2598,
+        -0.1309,
+        0.3145
+      ],
+      "tail_local": [
+        -0.2637,
+        -0.1426,
+        0.2988
+      ]
+    },
+    {
+      "name": "bone_21",
+      "parent": "bone_4",
+      "head_local": [
+        0.002,
+        -0.0449,
+        0.5527
+      ],
+      "tail_local": [
+        0.002,
+        -0.0416,
+        0.5926
+      ]
+    },
+    {
+      "name": "bone_22",
+      "parent": "bone_1",
+      "head_local": [
+        0.0645,
+        -0.0566,
+        0.2324
+      ],
+      "tail_local": [
+        0.0801,
+        -0.0645,
+        0.123
+      ]
+    },
+    {
+      "name": "bone_23",
+      "parent": "bone_22",
+      "head_local": [
+        0.0801,
+        -0.0645,
+        0.123
+      ],
+      "tail_local": [
+        0.0918,
+        -0.0527,
+        0.0371
+      ]
+    },
+    {
+      "name": "bone_24",
+      "parent": "bone_23",
+      "head_local": [
+        0.0918,
+        -0.0527,
+        0.0371
+      ],
+      "tail_local": [
+        0.1035,
+        -0.1074,
+        0.0059
+      ]
+    },
+    {
+      "name": "bone_25",
+      "parent": "bone_24",
+      "head_local": [
+        0.1035,
+        -0.1074,
+        0.0059
+      ],
+      "tail_local": [
+        0.1152,
+        -0.1621,
+        -0.0254
+      ]
+    },
+    {
+      "name": "bone_26",
+      "parent": "bone_1",
+      "head_local": [
+        -0.0605,
+        -0.0566,
+        0.2324
+      ],
+      "tail_local": [
+        -0.0762,
+        -0.0645,
+        0.123
+      ]
+    },
+    {
+      "name": "bone_27",
+      "parent": "bone_26",
+      "head_local": [
+        -0.0762,
+        -0.0645,
+        0.123
+      ],
+      "tail_local": [
+        -0.0879,
+        -0.0527,
+        0.0371
+      ]
+    },
+    {
+      "name": "bone_28",
+      "parent": "bone_27",
+      "head_local": [
+        -0.0879,
+        -0.0527,
+        0.0371
+      ],
+      "tail_local": [
+        -0.0996,
+        -0.1074,
+        0.0059
+      ]
+    },
+    {
+      "name": "bone_29",
+      "parent": "bone_28",
+      "head_local": [
+        -0.0996,
+        -0.1074,
+        0.0059
+      ],
+      "tail_local": [
+        -0.1113,
+        -0.1621,
+        -0.0254
+      ]
+    }
+  ],
+  "mesh": "tripo_node_3b2897b3-61d2-409d-9b02-f1a416d5c124",
+  "vert_count": 35146,
+  "poly_count": 50000,
+  "bbox": {
+    "x": [
+      -0.3293,
+      0.3293
+    ],
+    "y": [
+      -0.2321,
+      0.2321
+    ],
+    "z": [
+      -0.0,
+      1.0
+    ]
+  },
+  "height": 1.0,
+  "feet_min_z": -0.0,
+  "vertex_groups": {
+    "bone_14": 4237,
+    "bone_13": 3648,
+    "bone_6": 4083,
+    "bone_5": 3674,
+    "bone_1": 7364,
+    "bone_26": 3400,
+    "bone_0": 3645,
+    "bone_28": 1920,
+    "bone_27": 2534,
+    "bone_2": 1840,
+    "bone_22": 3324,
+    "bone_23": 2578,
+    "bone_21": 13891,
+    "bone_4": 7205,
+    "bone_24": 1857,
+    "bone_3": 4139,
+    "bone_15": 801,
+    "bone_7": 804,
+    "bone_8": 798,
+    "bone_25": 1079,
+    "bone_29": 957,
+    "bone_16": 365,
+    "bone_11": 598,
+    "bone_19": 496,
+    "bone_17": 370,
+    "bone_9": 317,
+    "bone_20": 400,
+    "bone_18": 384,
+    "bone_10": 379,
+    "bone_12": 372
+  },
+  "weighted_verts": 35146,
+  "unweighted_verts": 0,
+  "avg_weight_total": 1.0,
+  "modifiers": [
+    {
+      "name": "Armature",
+      "type": "ARMATURE",
+      "object": "Armature"
+    }
+  ],
+  "materials": [
+    "tripo_mat_3b2897b3-61d2-409d-9b02-f1a416d5c124"
+  ],
+  "images": [
+    {
+      "name": "nhanvat1_glb_basecolor",
+      "size": [
+        1024,
+        1024
+      ],
+      "packed": true
+    },
+    {
+      "name": "nhanvat1_glb_rm",
+      "size": [
+        1024,
+        1024
+      ],
+      "packed": true
+    },
+    {
+      "name": "nhanvat1_glb_normal",
+      "size": [
+        1024,
+        1024
+      ],
+      "packed": true
+    }
+  ],
+  "actions": [],
+  "animation_data_actions": {}
+}
